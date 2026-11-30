@@ -167,7 +167,7 @@ PAGES = [
     },
     {
         "key": 'art-hr-director', "path": '/insights/how-to-become-hr-director-uae/', "nav": 'How to become an HR director in the UAE and the Gulf',
-        "title": 'How to Become an HR Director in the UAE and Gulf: A Practical Guide',
+        "title": 'How to Become an HR Director in the UAE and Gulf',
         "desc": 'What gets HR managers appointed to director roles in the UAE and GCC, the common routes, the mistakes that hold people back, and a 12-month plan.',
     },
     {
@@ -177,12 +177,12 @@ PAGES = [
     },
     {
         "key": 'art-imposter', "path": '/insights/imposter-syndrome-after-promotion/', "nav": 'Imposter syndrome after a promotion',
-        "title": 'Imposter Syndrome After a Promotion: Why It Happens and What Helps',
+        "title": 'Imposter Syndrome After a Promotion: What Helps',
         "desc": 'Why imposter feelings often peak in a new senior role, what the research says, and practical steps that help, from an executive coach in Dubai.',
     },
     {
         "key": 'art-boss', "path": '/insights/how-to-manage-a-difficult-boss/', "nav": 'How to manage a difficult boss',
-        "title": 'How to Manage a Difficult Boss: A Practical Guide for Gulf Leaders',
+        "title": 'How to Manage a Difficult Boss: A Guide for Gulf Leaders',
         "desc": "How to work with a difficult manager: understand what drives them, raise it the right way in a Gulf workplace, what to say, and when it's time to leave.",
     },
     {
@@ -365,7 +365,7 @@ PAGES_AR = [
     },
     {
         "key": 'art-hr-director', "path": '/ar/insights/how-to-become-hr-director-uae/', "nav": 'كيف تصبح مدير إدارة موارد بشرية في الإمارات والخليج',
-        "title": 'كيف تصبح مدير موارد بشرية في الإمارات والخليج: الطريق إلى منصب مدير الإدارة',
+        "title": 'كيف تصبح مدير موارد بشرية في الإمارات والخليج',
         "desc": 'كيف تصبح مدير الموارد البشرية على مستوى الإدارة في الإمارات والخليج: ما الذي يحسم التعيين، والمسارات الشائعة، والأخطاء التي تؤخرهم، وخطة لاثني عشر شهراً.',
     },
     {
@@ -955,7 +955,7 @@ def build():
     open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(html)
     # Redirect stubs for the old site's extensionless URLs
     # .php pages too: a folder named e.g. about.php answers 200 with a canonical, so search engines pass the old page on instead of dropping it as a 404
-    for old_path, target in list(OLD_REDIRECTS.items()) + [(k, v) for k, v in OLD_FILES.items() if k.endswith('.php') and k != '/404.php']:
+    for old_path, target in list(OLD_REDIRECTS.items()) + [(k, v) for k, v in OLD_FILES.items() if k.endswith(('.php', '.pdf'))]:
         d = os.path.join(ROOT, old_path.strip("/")); os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(
             f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>'
