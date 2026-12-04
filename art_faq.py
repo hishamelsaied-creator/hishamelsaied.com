@@ -58,4 +58,60 @@ ART_FAQ = {
             ("متى أترك العمل بسبب مدير صعب؟", "حين تكون قد حاولت بصدق تحسين العلاقة عدة أشهر دون أن يتغير شيء، أو حين يتجاوز السلوك حدود الأخلاق أو القانون. واجعل رحيلك باختيارك، وسمعتك سليمة."),
         ],
     },
+    "art-peers": {
+        "en": [
+            ("How do you manage former peers after a promotion?", "Name the change openly in your first team meeting, meet each person one to one in the first two weeks, speak early to anyone who wanted the job, and agree expectations with your own manager. Then make decisions that are visibly fair, and handle the first challenge to your authority calmly and in private."),
+            ("Can I stay friends with colleagues I now manage?", "Yes, but the friendship can't decide anything at work. Be careful about what you share socially, spread your time across the whole team, and deal with a friend's performance problem the same way you would with anyone else."),
+            ("What should I do if a former peer resents my promotion?", "Talk to them directly and early. Acknowledge their disappointment, tell them what you value in their work, and ask how you can support their next step. Many people who wanted the role become strong allies when they are treated with respect."),
+            ("What is the biggest challenge for new managers?", "In a Center for Creative Leadership survey of first-time managers, nearly 60 percent named adjusting to managing people and showing authority as their biggest challenge. With former peers, that adjustment is harder because decisions are read against old relationships."),
+        ],
+        "ar": [
+            ("كيف تقود زملاءك السابقين بعد الترقية؟", "سمِّ التغيير بوضوح في أول اجتماع للفريق، والتقِ كل شخص على انفراد خلال أول أسبوعين، وتحدث مبكراً مع من كان يريد المنصب، واتفق على التوقعات مع مديرك. ثم اتخذ قرارات عادلة يراها الجميع، وتعامل مع أول تحدٍّ لسلطتك بهدوء وعلى انفراد."),
+            ("هل أستطيع أن أبقى صديقاً لزملاء صرت أديرهم؟", "نعم، لكن يجب ألا تحسم الصداقة أي شيء في العمل. انتبه لما تقوله في الجلسات الاجتماعية، ووزّع وقتك على الفريق كله، وتعامل مع تراجع أداء صديق كما تتعامل مع أي شخص آخر."),
+            ("ماذا أفعل إن كان زميل سابق مستاءً من ترقيتي؟", "تحدث معه مباشرة ومبكراً. اعترف بخيبة أمله، وأخبره بما تقدّره في عمله، واسأله كيف تدعم خطوته القادمة. كثير ممن أرادوا المنصب يصبحون حلفاء أقوياء حين يُعامَلون باحترام."),
+            ("ما أكبر تحدٍّ يواجه المديرين الجدد؟", "في استطلاع لمركز القيادة الإبداعية شمل مديرين لأول مرة، ذكر قرابة ٦٠ في المئة أن التأقلم مع إدارة الأشخاص وإظهار السلطة هو أكبر تحدٍّ. ومع الزملاء السابقين يصعب هذا التأقلم لأن القرارات تُقرأ في ضوء العلاقات القديمة."),
+        ],
+    },
+    "art-delegation": {
+        "en": [
+            ("What are the levels of delegation?", "A simple four-level model works well: look into it and report back; recommend options and I decide; decide and tell me; and decide on your own. Agreeing the level out loud for each piece of work removes most delegation frustration."),
+            ("Why do senior leaders find it hard to delegate?", "Common reasons are believing it is faster to do it yourself, believing nobody does it as well, fear of being exposed if something goes wrong, enjoying the work that got you promoted, and guilt about an overloaded team."),
+            ("Does delegation affect business results?", "Gallup's study of 143 Inc. 500 chief executives found that those with high delegator talent ran companies that grew faster and generated 33 percent more revenue than those with limited delegator talent."),
+            ("How do you delegate in a hierarchical culture?", "Be explicit about what people can decide without you, because many will wait for permission otherwise. Introduce your team member to senior stakeholders yourself, and check what formal delegation-of-authority rules allow before handing over sign-off."),
+        ],
+        "ar": [
+            ("ما مستويات التفويض؟", "نموذج بسيط من أربعة مستويات يفيد كثيراً: ابحث وأبلغني؛ أوصِ بالخيارات والقرار لي؛ قرّر وأبلغني؛ قرّر وحدك. والاتفاق الصريح على المستوى لكل عمل يزيل أغلب الإحباط في التفويض."),
+            ("لماذا يصعب التفويض على كبار القادة؟", "من الأسباب الشائعة: الاعتقاد بأن إنجازه بنفسك أسرع، وأن لا أحد يؤديه مثلك، والخوف من الانكشاف إن حدث خطأ، والاستمتاع بالعمل الذي رُقّيت بسببه، والشعور بالذنب تجاه فريق مثقل."),
+            ("هل يؤثر التفويض على نتائج العمل؟", "وجدت دراسة غالوب لـ ١٤٣ رئيساً تنفيذياً من قائمة Inc. 500 أن أصحاب الموهبة العالية في التفويض قادوا شركات نمت أسرع وحققت إيرادات أعلى بنسبة ٣٣ في المئة ممن لديهم موهبة محدودة فيه."),
+            ("كيف تفوّض في ثقافة عمل هرمية؟", "كن صريحاً فيما يستطيع الناس أن يقرروه دونك، لأن كثيرين سينتظرون الإذن إن لم تفعل. قدّم عضو فريقك لأصحاب المصلحة الكبار بنفسك، وتحقق مما تسمح به لوائح تفويض الصلاحيات قبل تفويض التوقيع."),
+        ],
+    },
+    "art-multicultural": {
+        "en": [
+            ("What is cultural intelligence (CQ)?", "Cultural intelligence is the ability to work effectively across cultures. Research led by Soon Ang and Linn Van Dyne describes four parts: drive, knowledge, strategy (noticing and questioning your own assumptions) and action (adjusting what you say and do)."),
+            ("How do you lead a multicultural team in the UAE?", "Agree ways of working openly, make it safe to disagree in private as well as in public, check understanding rather than agreement, rotate who speaks first in meetings, watch for favouritism, and keep one performance standard while adjusting your style."),
+            ("Can cultural intelligence be learned?", "Yes. CQ is a set of capabilities rather than a fixed trait, and it can be developed through training, coaching and deliberate practice in diverse settings."),
+            ("How many nationalities work in the UAE?", "The UAE is home to more than 200 nationalities, and expatriates make up most of the workforce, which makes leading across cultures a daily part of management."),
+        ],
+        "ar": [
+            ("ما هو الذكاء الثقافي (CQ)؟", "الذكاء الثقافي هو القدرة على العمل بفاعلية عبر الثقافات. وتصفه الأبحاث التي قادتها سون أنغ ولين فان داين بأربعة أجزاء: الدافع، والمعرفة، والاستراتيجية (الانتباه لافتراضاتك ومساءلتها)، والفعل (تعديل ما تقوله وتفعله)."),
+            ("كيف تقود فريقاً متعدد الثقافات في الإمارات؟", "اتفق مع فريقك على طريقة العمل بشكل علني، واجعل الاختلاف آمناً على انفراد كما في العلن، وتحقق من الفهم لا من الموافقة، وغيّر من يتكلم أولاً في الاجتماعات، وانتبه للمحاباة، وحافظ على معيار أداء واحد مع تعديل أسلوبك."),
+            ("هل يمكن تعلّم الذكاء الثقافي؟", "نعم. الذكاء الثقافي مجموعة قدرات لا سمة ثابتة، ويمكن تطويره بالتدريب والكوتشينج والممارسة المقصودة في بيئات متنوعة."),
+            ("كم جنسية تعمل في الإمارات؟", "تضم الإمارات أكثر من ٢٠٠ جنسية، ويشكّل الوافدون أغلب القوى العاملة، ما يجعل القيادة عبر الثقافات جزءاً يومياً من الإدارة."),
+        ],
+    },
+    "art-icf": {
+        "en": [
+            ("What is the difference between ACC, PCC and MCC?", "They are the three ICF credentials. ACC requires at least 60 hours of coach training and 100 hours of coaching experience; PCC requires 125 hours of training and 500 hours of experience; MCC requires 200 hours of training, 2,500 hours of experience and a current or previous PCC."),
+            ("How do I check if a coach is ICF credentialed?", "Search for the coach by name in the ICF's public online directory of credentialed coaches. Note that ICF membership, or completing an ICF-accredited training programme, is not the same as holding an ICF credential."),
+            ("Do ICF credentials expire?", "Yes. ICF credentials must be renewed every three years, with 40 credits of continuing coach education in each renewal cycle."),
+            ("Is coaching regulated in the UAE?", "No professional body regulates coaching in the UAE, so anyone can call themselves a coach. A recognised credential such as an ICF PCC or MCC is one of the few objective checks available when hiring one."),
+        ],
+        "ar": [
+            ("ما الفرق بين ACC وPCC وMCC؟", "هي شهادات الاتحاد الدولي للكوتشينج الثلاث. تتطلب ACC ما لا يقل عن ٦٠ ساعة تدريب و١٠٠ ساعة خبرة، وتتطلب PCC ما لا يقل عن ١٢٥ ساعة تدريب و٥٠٠ ساعة خبرة، وتتطلب MCC ما لا يقل عن ٢٠٠ ساعة تدريب و٢٥٠٠ ساعة خبرة مع شهادة PCC حالية أو سابقة."),
+            ("كيف أتحقق من أن الكوتش معتمد من ICF؟", "ابحث عن اسم الكوتش في الدليل الإلكتروني العام للكوتشز المعتمدين لدى الاتحاد. ولاحظ أن عضوية الاتحاد أو إتمام برنامج تدريبي معتمد منه ليسا مثل الحصول على شهادته."),
+            ("هل تنتهي صلاحية شهادات ICF؟", "نعم. يجب تجديد شهادات الاتحاد كل ثلاث سنوات، مع ٤٠ ساعة من التعليم المستمر في الكوتشينج في كل دورة تجديد."),
+            ("هل الكوتشينج مهنة منظَّمة في الإمارات؟", "لا تنظّم الكوتشينج في الإمارات جهة مهنية، لذا يستطيع أي شخص أن يسمّي نفسه كوتشاً. والشهادة المعترف بها مثل ICF PCC أو MCC من الوسائل الموضوعية القليلة للتحقق عند الاختيار."),
+        ],
+    },
 }

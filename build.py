@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25"}
+ART_DATES = {"art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04"}
 
 PAGES = [
     {
@@ -184,6 +184,26 @@ PAGES = [
         "key": 'art-boss', "path": '/insights/how-to-manage-a-difficult-boss/', "nav": 'How to manage a difficult boss',
         "title": 'How to Manage a Difficult Boss: A Guide for Gulf Leaders',
         "desc": "How to work with a difficult manager: understand what drives them, raise it the right way in a Gulf workplace, what to say, and when it's time to leave.",
+    },
+    {
+        "key": 'art-peers', "path": '/insights/managing-former-peers-after-promotion/', "nav": 'Promoted above your former peers',
+        "title": 'Managing Former Peers After a Promotion: A Practical Guide',
+        "desc": 'How to lead people who used to be your colleagues: the first two weeks, friendship and fairness, Gulf workplace nuances, and how to handle the first test.',
+    },
+    {
+        "key": 'art-delegation', "path": '/insights/how-to-delegate-senior-leaders/', "nav": 'How to delegate when you step up',
+        "title": 'How to Delegate as a New Director or Senior Leader',
+        "desc": 'Why capable leaders hold on to work, the four levels of delegation, how to hand over outcomes, and what changes when delegating in Gulf organisations.',
+    },
+    {
+        "key": 'art-multicultural', "path": '/insights/leading-multicultural-teams-uae/', "nav": 'Leading multicultural teams in the UAE',
+        "title": 'Leading Multicultural Teams in the UAE: What Works',
+        "desc": 'What cultural intelligence research shows, where diverse teams in the UAE and Gulf trip up, and six practical things leaders can do this month.',
+    },
+    {
+        "key": 'art-icf', "path": '/insights/icf-acc-pcc-mcc-coach-credentials/', "nav": 'ICF coach credentials explained: ACC, PCC and MCC',
+        "title": 'ICF Credentials Explained: What ACC, PCC and MCC Mean',
+        "desc": 'What ICF coach credentials require, how to check a coach in the UAE is credentialed, and what a credential does not tell you when hiring a coach.',
     },
     {
         "key": "resources", "path": "/resources/", "nav": "Resources",
@@ -382,6 +402,26 @@ PAGES_AR = [
         "key": 'art-boss', "path": '/ar/insights/how-to-manage-a-difficult-boss/', "nav": 'كيف تتعامل مع مدير صعب',
         "title": 'كيف تتعامل مع مدير صعب: دليل عملي للقادة في الخليج',
         "desc": 'كيف تعمل مع مدير صعب: افهم ما يحرّكه، واطرح الأمر بالطريقة الصحيحة في بيئة العمل الخليجية، وماذا تقول، ومتى يحين وقت الرحيل.',
+    },
+    {
+        "key": 'art-peers', "path": '/ar/insights/managing-former-peers-after-promotion/', "nav": 'حين تُرقّى لتقود زملاءك السابقين',
+        "title": 'كيف تقود زملاءك السابقين بعد الترقية: دليل عملي',
+        "desc": 'كيف تقود من كانوا زملاءك بالأمس: أول أسبوعين، والصداقة والعدل، وخصوصية بيئة العمل الخليجية، وكيف تتعامل مع أول اختبار لسلطتك.',
+    },
+    {
+        "key": 'art-delegation', "path": '/ar/insights/how-to-delegate-senior-leaders/', "nav": 'كيف تفوّض حين تنتقل إلى دور أكبر',
+        "title": 'كيف تفوّض كمدير جديد أو قائد في منصب أعلى',
+        "desc": 'لماذا يتمسك القادة الأكفاء بالعمل، ومستويات التفويض الأربعة، وكيف تسلّم النتائج لا المهام، وما الذي يختلف في التفويض داخل المؤسسات الخليجية.',
+    },
+    {
+        "key": 'art-multicultural', "path": '/ar/insights/leading-multicultural-teams-uae/', "nav": 'قيادة الفرق متعددة الثقافات في الإمارات',
+        "title": 'قيادة الفرق متعددة الثقافات في الإمارات: ما الذي ينجح',
+        "desc": 'ماذا تقول أبحاث الذكاء الثقافي، وأين تتعثر الفرق المتنوعة في الإمارات والخليج، وست خطوات عملية يستطيع القادة اتخاذها هذا الشهر.',
+    },
+    {
+        "key": 'art-icf', "path": '/ar/insights/icf-acc-pcc-mcc-coach-credentials/', "nav": 'شهادات الكوتشينج من ICF: ACC وPCC وMCC',
+        "title": 'شهادات ICF للكوتشينج: ماذا تعني ACC وPCC وMCC',
+        "desc": 'ما تتطلبه شهادات الكوتشينج من الاتحاد الدولي للكوتشينج، وكيف تتحقق من شهادة الكوتش في الإمارات، وما الذي لا تخبرك به الشهادة عند الاختيار.',
     },
     {
         "key": "resources", "path": "/ar/resources/", "nav": "المصادر",
@@ -688,6 +728,10 @@ def graph(page, ar=False):
             "art-imposter": [("Prevalence, predictors, and treatment of impostor syndrome: a systematic review", "https://pmc.ncbi.nlm.nih.gov/articles/PMC7174434/", "Journal of General Internal Medicine")],
             "art-boss": [("Managing your boss", "https://hbr.org/2005/01/managing-your-boss", "Harvard Business Review")],
             "art-hr-director": [("Credible activism key HR skill, study concludes (2007 HR Competency Study)", "https://www.shrm.org/topics-tools/news/credible-activism-key-hr-skill-study-concludes", "SHRM"), ("Competencies for HR professionals who deliver outcomes", "https://deepblue.lib.umich.edu/handle/2027.42/138377", "Employment Relations Today")],
+            "art-peers": [("Becoming the boss", "https://hbr.org/2007/01/becoming-the-boss", "Harvard Business Review"), ("Transitioning from peer to manager", "https://www.shrm.org/topics-tools/news/managing-smart/transitioning-from-peer-to-manager", "SHRM")],
+            "art-delegation": [("Delegating: a huge management challenge for entrepreneurs", "https://news.gallup.com/businessjournal/182414/delegating-huge-management-challenge-entrepreneurs.aspx", "Gallup")],
+            "art-multicultural": [("Cultural intelligence and work-related outcomes: a meta-analytic examination of joint effects and incremental predictive validity", "https://ideas.repec.org/a/eee/worbus/v56y2021i4s1090951621000213.html", "Journal of World Business"), ("Cultural intelligence: its measurement and effects on cultural judgment and decision making, cultural adaptation and task performance", "https://www.cambridge.org/core/journals/management-and-organization-review/article/cultural-intelligence-its-measurement-and-effects-on-cultural-judgment-and-decision-making-cultural-adaptation-and-task-performance/EEB4216A0F254559FF78DACC4F93762D", "Management and Organization Review")],
+            "art-icf": [("ICF credentials: experience requirements", "https://coachingfederation.org/credentialing/prepare-for-icf-credential-application/experience-requirements/", "International Coaching Federation"), ("ICF credential renewal requirements", "https://coachingfederation.org/credentialing/renew-your-credential/", "International Coaching Federation")],
             "art-presence": [("Executive presence: key findings", "https://coqual.org/wp-content/uploads/2020/09/26_executivepresence_keyfindings-1.pdf", "Coqual (Center for Talent Innovation)")],
         }
         art_node = g[-1]
@@ -695,7 +739,7 @@ def graph(page, ar=False):
             g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ART_FAQ[k]["ar" if ar else "en"]]})
         if k in CITES:
-            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
+            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "International Coaching Federation") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
         if k == "art-numbers":
             art_node["citation"] = [
                 {"@type": "CreativeWork", "name": "2025 ICF Global Coaching Study", "url": "https://coachingfederation.org/research/global-coaching-study", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}},
