@@ -14,6 +14,9 @@ jobs:
   lighthouse:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -79,6 +82,18 @@ jobs:
             curl -sS -o /dev/null -m 20 -w "$u %{http_code} -> %{redirect_url} %{time_total}s\n" "$u"
           done | tee http.txt
           curl -sSI https://hishamelsaied.com/ | tee -a http.txt
+      - name: Every sitemap page and every outbound link
+        shell: bash {0}
+        run: |
+          : > links.txt
+          grep -o '<loc>[^<]*' site/sitemap.xml | sed 's/<loc>//' | sort -u | while read u; do
+            echo "$(curl -s -o /dev/null -m 20 -w '%{http_code}' "$u") PAGE $u" >> links.txt
+          done
+          grep -rhoE 'href="https?://[^"#]+' site --include=index.html | sed 's/href="//' | grep -v 'hishamelsaied.com' | sed 's/&amp;/\&/g' | sort -u | while read u; do
+            c=$(curl -s -o /dev/null -m 20 -L -A "Mozilla/5.0 (compatible; site-check)" -w '%{http_code}' "$u")
+            echo "$c OUT $u" >> links.txt
+          done
+          echo "Not 200:"; grep -v '^200 ' links.txt || echo none
       - name: Save results to the measure-results branch
         shell: bash {0}
         run: |
@@ -86,5 +101,5 @@ jobs:
           git init -q res && cd res
           git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
           git fetch -q --depth=1 origin measure-results && git checkout -q -b measure-results FETCH_HEAD || git checkout -q --orphan measure-results
-          mkdir -p "$L" && cp ../summary.json ../http.txt ../old404.txt "$L/"
+          mkdir -p "$L" && cp ../summary.json ../http.txt ../old404.txt ../links.txt "$L/"
           git add -A && git -c user.name="Hisham Elsaied" -c user.email="hisham@hishamelsaied.com" commit -qm "Measurement: $L" && git push -q origin HEAD:measure-results
