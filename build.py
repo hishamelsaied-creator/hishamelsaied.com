@@ -32,8 +32,8 @@ PAGES = [
     },
     {
         "key": "coaching", "path": "/coaching/", "nav": "Coaching",
-        "title": "Executive Coaching for HR Managers and Directors | Dubai, UAE",
-        "desc": "Coaching for HR managers and directors stepping into a bigger role or feeling stuck. ICF PCC coach in Dubai, across the GCC, in Arabic and English.",
+        "title": "Executive Coach in the UAE | Coaching for Leaders and HR",
+        "desc": "Executive coaching in the UAE for senior leaders and HR directors in a bigger role or feeling stuck. ICF PCC coach in Dubai, in Arabic and English.",
     },
     {
         "key": "organisations", "path": "/coaching-for-organisations/", "nav": "For organisations",
@@ -42,8 +42,8 @@ PAGES = [
     },
     {
         "key": "speaking", "path": "/speaking/", "nav": "Speaking and workshops",
-        "title": "Leadership and HR Speaker in the UAE, GCC and Europe",
-        "desc": "Keynotes, masterclasses and workshops on leading people, HR capability and talent. Bilingual speaker based in Dubai, speaking across the GCC and Europe.",
+        "title": "Keynote Speaker in Dubai | Leadership and HR Speaker",
+        "desc": "Keynote speaker in Dubai for leadership and HR events: keynotes, masterclasses and workshops on leading people, HR capability and talent, in Arabic and English.",
     },
     {
         "key": "media", "path": "/media/", "nav": "Media",
@@ -57,13 +57,13 @@ PAGES = [
     },
     {
         "key": "arabic-coach", "path": "/arabic-speaking-executive-coach-uae/", "nav": "Arabic-speaking coach",
-        "title": "Arabic-Speaking Executive Coach in Dubai, UAE | Hisham Elsaied",
+        "title": "Arabic-Speaking Executive Coach in Dubai | Hisham Elsaied",
         "desc": "ICF PCC executive coach in Dubai who coaches in Arabic and English. For HR leaders and senior leaders across the UAE, Saudi Arabia and the Gulf.",
     },
     {
         "key": "loc-abu-dhabi", "path": "/executive-coach-abu-dhabi/", "nav": "Executive coach in Abu Dhabi",
-        "title": "Executive Coach in Abu Dhabi | Hisham Elsaied, ICF PCC",
-        "desc": "Executive coaching for HR leaders and senior leaders in Abu Dhabi, in person and online, in Arabic and English. ICF PCC coach with 20 years in HR.",
+        "title": "Executive and Leadership Coach in Abu Dhabi | ICF PCC",
+        "desc": "Executive and leadership coaching in Abu Dhabi for senior leaders and HR leaders, in person and online, in Arabic and English. ICF PCC coach, 20 years in HR.",
     },
     {
         "key": "loc-saudi", "path": "/executive-coach-saudi-arabia/", "nav": "Executive coach in Saudi Arabia",
@@ -82,8 +82,8 @@ PAGES = [
     },
     {
         "key": "ai-speaker", "path": "/ai-leadership-keynote-speaker/", "nav": "AI and leadership keynote speaker",
-        "title": "AI and Leadership Keynote Speaker | Dubai, UAE and GCC",
-        "desc": "Keynotes and masterclasses on AI, leadership and HR for conferences in the UAE and GCC, in Arabic and English. By the author of The Moving Line.",
+        "title": "AI Keynote Speaker in Dubai | AI and Leadership Talks",
+        "desc": "AI keynote speaker in Dubai for conferences and leadership events across the UAE and GCC. Talks on AI, leadership and HR in Arabic and English.",
     },
     {
         "key": "self-check", "path": "/hr-self-check/", "nav": "HR self-check",
@@ -270,8 +270,8 @@ PAGES_AR = [
     },
     {
         "key": "coaching", "path": "/ar/coaching/", "nav": "الكوتشينج",
-        "title": "الكوتشينج التنفيذي لمديري الموارد البشرية | دبي، الإمارات",
-        "desc": "كوتشينج فردي لمديري ومديرات الموارد البشرية في دور جديد أو تحت ضغط. مدرب تنفيذي معتمد ICF PCC في دبي، يعمل في دول الخليج بالعربية والإنجليزية.",
+        "title": "كوتش تنفيذي في الإمارات | الكوتشينج التنفيذي في دبي",
+        "desc": "كوتشينج تنفيذي في الإمارات لكبار القادة ومديري الموارد البشرية في دور أكبر أو تحت ضغط. كوتش معتمد ICF PCC في دبي، بالعربية والإنجليزية.",
     },
     {
         "key": "organisations", "path": "/ar/coaching-for-organisations/", "nav": "للمؤسسات",
@@ -280,8 +280,8 @@ PAGES_AR = [
     },
     {
         "key": "speaking", "path": "/ar/speaking/", "nav": "المحاضرات وورش العمل",
-        "title": "متحدث في القيادة والموارد البشرية | الإمارات والخليج وأوروبا",
-        "desc": "كلمات رئيسية ومحاضرات وورش عمل حول قيادة الأفراد وقدرات الموارد البشرية والمواهب والتقييم. متحدث ثنائي اللغة مقيم في دبي، يتحدث في الخليج وأوروبا.",
+        "title": "متحدث رئيسي في دبي | القيادة والموارد البشرية",
+        "desc": "متحدث رئيسي في دبي لفعاليات القيادة والموارد البشرية: كلمات رئيسية ومحاضرات وورش عمل عن قيادة الأفراد وقدرات الموارد البشرية والمواهب، بالعربية والإنجليزية.",
     },
     {
         "key": "media", "path": "/ar/media/", "nav": "الإعلام",
@@ -300,8 +300,8 @@ PAGES_AR = [
     },
     {
         "key": "loc-abu-dhabi", "path": "/ar/executive-coach-abu-dhabi/", "nav": "كوتش تنفيذي في أبوظبي",
-        "title": "كوتش ومدرب تنفيذي في أبوظبي | هشام السعيد",
-        "desc": "كوتشينج تنفيذي لقادة الموارد البشرية وكبار القادة في أبوظبي، حضورياً وعبر الإنترنت، بالعربية والإنجليزية. كوتش معتمد ICF PCC بخبرة ٢٠ عاماً في الموارد البشرية.",
+        "title": "كوتش تنفيذي وقيادي في أبوظبي | هشام السعيد",
+        "desc": "كوتشينج تنفيذي وقيادي في أبوظبي لكبار القادة وقادة الموارد البشرية، حضورياً وعن بُعد، بالعربية والإنجليزية. كوتش معتمد ICF PCC بخبرة ٢٠ عاماً.",
     },
     {
         "key": "loc-saudi", "path": "/ar/executive-coach-saudi-arabia/", "nav": "كوتش تنفيذي في السعودية",
@@ -320,8 +320,8 @@ PAGES_AR = [
     },
     {
         "key": "ai-speaker", "path": "/ar/ai-leadership-keynote-speaker/", "nav": "متحدث عن الذكاء الاصطناعي والقيادة",
-        "title": "متحدث رئيسي عن الذكاء الاصطناعي والقيادة | دبي والخليج",
-        "desc": "محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة والموارد البشرية للمؤتمرات في الإمارات ودول الخليج، بالعربية والإنجليزية.",
+        "title": "متحدث عن الذكاء الاصطناعي في دبي | محاضرات رئيسية",
+        "desc": "متحدث رئيسي عن الذكاء الاصطناعي في دبي لمؤتمرات وفعاليات القيادات في الإمارات والخليج، عن القيادة والموارد البشرية في عصره، بالعربية والإنجليزية.",
     },
     {
         "key": "self-check", "path": "/ar/hr-self-check/", "nav": "تقييم ذاتي لقادة الموارد البشرية",
@@ -509,6 +509,7 @@ FAQ_AR = [
     ("هل يمكن لمؤسستي أن تتحمل التكلفة؟", "نعم. كثير من عملائي ترعاهم جهات عملهم، وآخرون يدفعون بأنفسهم."),
     ("كم تستغرق مدة الكوتشينج؟", "يعتمد ذلك على ما تريد تغييره. نتفق على المدة بعد المحادثة الأولى."),
     ("كم تبلغ التكلفة؟", "لأن كل برنامج مصمم حسب الحاجة، أشارك الرسوم بعد المحادثة الأولى."),
+    ("أين أجد كوتشاً تنفيذياً في الإمارات؟", "أنا كوتش تنفيذي معتمد ICF PCC مقيم في دبي. أعمل مع كبار القادة ومديري الموارد البشرية في أنحاء الإمارات، حضورياً في دبي وأبوظبي، وعبر الإنترنت في دول الخليج، بالعربية والإنجليزية."),
     ("هل تعمل مع العاملين في الموارد البشرية فقط؟", "مديرو ومديرات الموارد البشرية هم من أعمل معهم أكثر، كما أعمل مع قيادات عليا في الجهات الحكومية والشركات في دول الخليج."),
 ]
 
@@ -518,20 +519,31 @@ FAQ = [
     ("Can my organisation pay for coaching?", "Yes. Many clients are sponsored by their employer and others pay themselves."),
     ("How long does a coaching engagement last?", "It depends on what you want to change. We agree the length after the first conversation."),
     ("What does executive coaching cost?", "Each engagement is tailored, so fees are shared after the first conversation."),
+    ("Where can I find an executive coach in the UAE?", "I'm an ICF PCC executive coach based in Dubai. I work with senior leaders and HR directors across the UAE, in person in Dubai and Abu Dhabi and online across the GCC, in Arabic and English."),
     ("Do you only coach HR people?", "HR managers and directors are who I work with most. I also coach senior leaders in government and corporate roles across the GCC."),
 ]
 
 
+def visible_faq(name):
+    """Question/answer pairs exactly as shown on the page, so the FAQ schema can't drift from it."""
+    import html as _h
+    t = open(os.path.join(SRC, name), encoding="utf-8").read()
+    return [(_h.unescape(re.sub(r"<[^>]+>", "", q)).strip(), _h.unescape(re.sub(r"<[^>]+>", "", a)).strip())
+            for q, a in re.findall(r"<details[^>]*><summary>(.*?)</summary><p>(.*?)</p></details>", t, re.S)]
+
+
 LOC_FAQ = {
     "loc-abu-dhabi": {
-        "en": [("Is there an executive coach who works with leaders in Abu Dhabi?", "Yes. Hisham Elsaied is an ICF Professional Certified Coach (PCC) based in Dubai who coaches HR leaders and senior leaders in Abu Dhabi, in person and online, in Arabic and English."),
+        "en": [("Is there an executive or leadership coach in Abu Dhabi?", "Yes. Hisham Elsaied is an ICF Professional Certified Coach (PCC) based in Dubai who coaches HR leaders and senior leaders in Abu Dhabi, in person and online, in Arabic and English."),
                ("Do you coach in person in Abu Dhabi?", "Yes. Sessions can be in person in Abu Dhabi or Dubai, or online. Many clients mix the two."),
                ("Can my organisation pay for the coaching?", "Yes. Many clients are sponsored by their employer. Goals are agreed in a three-way meeting at the start, and the content of sessions stays confidential under the ICF Code of Ethics."),
+               ("What is the difference between executive coaching and leadership coaching?", "The terms overlap. Executive coaching usually means one-to-one coaching for senior leaders on their own goals, such as a bigger role, senior stakeholders or a career decision. Leadership coaching is often used for leaders at any level working on how they lead their people. Hisham offers both in Abu Dhabi."),
                ("Which sectors do your Abu Dhabi clients work in?", "Mostly government and semi-government entities, energy and utilities, and finance, plus multinational companies with offices in Abu Dhabi."),
                ("How do I start?", "Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.")],
-        "ar": [("هل يوجد كوتش تنفيذي يعمل مع القادة في أبوظبي؟", "نعم. هشام السعيد كوتش محترف معتمد من الاتحاد الدولي للكوتشينج (ICF PCC)، مقيم في دبي، ويعمل مع قادة الموارد البشرية وكبار القادة في أبوظبي حضورياً وعبر الإنترنت، بالعربية والإنجليزية."),
+        "ar": [("هل يوجد كوتش تنفيذي وقيادي يعمل مع القادة في أبوظبي؟", "نعم. هشام السعيد كوتش محترف معتمد من الاتحاد الدولي للكوتشينج (ICF PCC)، مقيم في دبي، ويعمل مع قادة الموارد البشرية وكبار القادة في أبوظبي حضورياً وعبر الإنترنت، بالعربية والإنجليزية."),
                ("هل تُعقد الجلسات حضورياً في أبوظبي؟", "نعم. يمكن أن تكون الجلسات حضورياً في أبوظبي أو دبي، أو عبر الإنترنت، وكثير من العملاء يجمعون بين الاثنين."),
                ("هل يمكن لجهة عملي أن تتحمل التكلفة؟", "نعم. كثير من العملاء ترعاهم جهات عملهم. يُتفق على الأهداف في لقاء ثلاثي في البداية، ويبقى محتوى الجلسات سرياً وفق ميثاق أخلاقيات ICF."),
+               ("ما الفرق بين الكوتشينج التنفيذي والكوتشينج القيادي؟", "المصطلحان متداخلان. الكوتشينج التنفيذي يعني عادة كوتشينج فردياً لكبار القادة على أهدافهم الخاصة، مثل دور أكبر أو أصحاب مصلحة كبار أو قرار مهني. أما الكوتشينج القيادي فيُستخدم غالباً لقادة في أي مستوى يعملون على طريقة قيادتهم لفرقهم. ويقدّم هشام الاثنين في أبوظبي."),
                ("في أي قطاعات يعمل عملاؤك في أبوظبي؟", "أغلبهم في الجهات الحكومية وشبه الحكومية، وقطاعات الطاقة والمرافق والمال، إضافة إلى شركات متعددة الجنسيات لها مكاتب في أبوظبي."),
                ("كيف أبدأ؟", "يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.")],
     },
@@ -552,7 +564,7 @@ LOC_AREA = {"loc-abu-dhabi": [{"@type": "City", "name": "Abu Dhabi"}, {"@type": 
             "loc-saudi": [{"@type": "City", "name": "Riyadh"}, {"@type": "City", "name": "Jeddah"}, {"@type": "Country", "name": "Saudi Arabia"}]}
 
 # Topic landing pages (same template as the location pages): FAQ and Service data.
-TOPIC_PAGES = {'new-leaders': {'en': [('Is there a leadership coach for new directors and general managers in Dubai?', 'Yes. Hisham Elsaied is an ICF Professional Certified Coach (PCC) based in Dubai who coaches first-time directors, heads of function and general managers across the UAE and the GCC, in Arabic and English.'), ('When is the best time to start coaching after a promotion?', 'As early as you can, ideally in the first three months, while relationships and first impressions are still forming. It is still useful later if the job is not going the way you expected.'), ("I'm not in HR. Do you coach leaders in other functions?", 'Yes. HR leaders are who Hisham works with most, and he also coaches general managers, heads of department and first-time executives in government and corporate roles.'), ('Can my organisation pay for the coaching?', 'Yes. Many clients are sponsored by their employer. Goals are agreed in a three-way meeting at the start, and the content of sessions stays confidential under the ICF Code of Ethics.'), ('How do I start?', 'Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.')], 'ar': [('هل يوجد كوتش أو مدرب قيادات لمديري الإدارات الجدد والمديرين العامين في دبي؟', 'نعم. هشام السعيد كوتش محترف معتمد من الاتحاد الدولي للكوتشينج (ICF PCC)، مقيم في دبي، ويعمل مع من يتولون منصب مدير إدارة أو رئيس قطاع أو مدير عام لأول مرة في الإمارات ودول الخليج، بالعربية والإنجليزية.'), ('ما أفضل وقت لبدء الكوتشينج بعد الترقية؟', 'في أقرب وقت ممكن، والأفضل خلال الأشهر الثلاثة الأولى، حين تكون العلاقات والانطباعات الأولى في طور التشكل. ويبقى مفيداً بعد ذلك إن لم تسر الأمور كما توقعت.'), ('لا أعمل في الموارد البشرية. هل تعمل مع قادة في مجالات أخرى؟', 'نعم. قادة الموارد البشرية هم أكثر من يعمل معهم هشام، ويعمل كذلك مع مديرين عامين ورؤساء إدارات ومن يتولون منصباً تنفيذياً لأول مرة في الجهات الحكومية والشركات.'), ('هل يمكن لجهة عملي أن تتحمل التكلفة؟', 'نعم. كثير من العملاء ترعاهم جهات عملهم. يُتفق على الأهداف في لقاء ثلاثي في البداية، ويبقى محتوى الجلسات سرياً وفق ميثاق أخلاقيات ICF.'), ('كيف أبدأ؟', 'يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.')], 'svc': ('Leadership coaching for new directors and general managers', 'كوتشينج قيادي لمديري الإدارات الجدد والمديرين العامين', 'Executive coaching', 'كوتشينج تنفيذي')}, 'hr-career': {'en': [('Is there a career coach for HR professionals in Dubai?', 'Yes. Hisham Elsaied is a former regional HR director and ICF Professional Certified Coach (PCC) based in Dubai. He coaches HR professionals across the UAE and the GCC on career moves into manager, business partner and director roles, in Arabic and English.'), ('What is the MOVE framework?', 'MOVE™ is a career framework Hisham Elsaied built to help people work out where they want to go, check it is realistic, and make the move. More than 200 professionals have used it to reach leadership roles.'), ('Do I need a full coaching programme for one career decision?', 'No. For one decision, such as a job offer or a promotion conversation, there is a single 60-minute one-to-one session, online, in Arabic or English.'), ('Do you coach HR professionals outside the UAE?', 'Yes. Sessions run online as well as in person, so HR professionals anywhere in the GCC can work with him.'), ('How do I start?', 'Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.')], 'ar': [('هل يوجد كوتش أو مدرب مهني لمتخصصي الموارد البشرية في دبي؟', 'نعم. هشام السعيد مدير إقليمي سابق للموارد البشرية وكوتش محترف معتمد (ICF PCC) مقيم في دبي. يعمل مع متخصصي الموارد البشرية في الإمارات ودول الخليج على الانتقال إلى مناصب مدير أو شريك أعمال أو مدير إدارة، بالعربية والإنجليزية.'), ('ما هو إطار MOVE؟', 'MOVE™ إطار مهني طوّره هشام السعيد لمساعدة الأشخاص على رسم وجهتهم، واختبارها على أرض الواقع، ثم تنفيذ الخطوة. استخدمه أكثر من ٢٠٠ مهني للوصول إلى أدوار قيادية.'), ('هل أحتاج إلى برنامج كوتشينج كامل من أجل قرار مهني واحد؟', 'لا. للقرار الواحد، مثل عرض وظيفي أو حديث عن ترقية، توجد جلسة فردية واحدة مدتها ٦٠ دقيقة عبر الإنترنت، بالعربية أو الإنجليزية.'), ('هل تعمل مع متخصصي الموارد البشرية خارج الإمارات؟', 'نعم. الجلسات تُعقد عبر الإنترنت كما تُعقد حضورياً، فيستطيع أي متخصص موارد بشرية في دول الخليج العمل معه.'), ('كيف أبدأ؟', 'يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.')], 'svc': ('Career coaching for HR professionals', 'كوتشينج مهني لمتخصصي الموارد البشرية', 'Career coaching', 'كوتشينج مهني')}, 'ai-speaker': {'en': [('Who speaks about AI and leadership at conferences in Dubai and the GCC?', 'Hisham Elsaied is a Dubai-based speaker and author who gives keynotes and masterclasses on AI, leadership and HR in Arabic and English. Recent talks include "With AI, who sets the pace?" at HRSE Dubai 2026 and a masterclass at the ETHRWorld NexTech HR Summit Middle East 2026.'), ('Can the talk be delivered in Arabic?', 'Yes. Hisham speaks in Arabic, English, or both in the same session.'), ('How long is a keynote?', 'A keynote runs 20 to 45 minutes. A masterclass runs 60 to 90 minutes, and a workshop is a half day or a full day.'), ('Is this a technical talk about AI tools?', 'No. The talks are for leaders and HR teams. They are about people, pace, productivity and accountability, and they do not teach a particular tool.'), ('How do I book Hisham to speak?', 'Send a short enquiry through the contact page with the date, the audience and the format you have in mind.')], 'ar': [('من يتحدث عن الذكاء الاصطناعي والقيادة في مؤتمرات دبي ودول الخليج؟', 'هشام السعيد متحدث ومؤلف مقيم في دبي، يقدّم محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة والموارد البشرية بالعربية والإنجليزية. من محاضراته الحديثة «مع الذكاء الاصطناعي، من يحدد الإيقاع؟» في مؤتمر HRSE دبي ٢٠٢٦، ومحاضرة متخصصة في قمة ETHRWorld NexTech للموارد البشرية في الشرق الأوسط ٢٠٢٦.'), ('هل يمكن تقديم المحاضرة بالعربية؟', 'نعم. يتحدث هشام بالعربية أو الإنجليزية أو بكلتيهما في الجلسة نفسها.'), ('كم مدة المحاضرة الرئيسية؟', 'المحاضرة الرئيسية من ٢٠ إلى ٤٥ دقيقة، والمحاضرة المتخصصة من ٦٠ إلى ٩٠ دقيقة، وورشة العمل نصف يوم أو يوم كامل.'), ('هل هي محاضرة تقنية عن أدوات الذكاء الاصطناعي؟', 'لا. المحاضرات موجهة للقادة وفرق الموارد البشرية، وتدور حول الناس والإيقاع والإنتاجية والمساءلة، ولا تشرح أداة بعينها.'), ('كيف أدعو هشام للتحدث؟', 'أرسل استفساراً قصيراً من صفحة التواصل تذكر فيه التاريخ والجمهور والصيغة التي تفكر فيها.')], 'svc': ('Keynotes and masterclasses on AI and leadership', 'محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة', 'Keynote speaking', 'محاضرات رئيسية')}}
+TOPIC_PAGES = {'new-leaders': {'en': [('Is there a leadership coach for new directors and general managers in Dubai?', 'Yes. Hisham Elsaied is an ICF Professional Certified Coach (PCC) based in Dubai who coaches first-time directors, heads of function and general managers across the UAE and the GCC, in Arabic and English.'), ('When is the best time to start coaching after a promotion?', 'As early as you can, ideally in the first three months, while relationships and first impressions are still forming. It is still useful later if the job is not going the way you expected.'), ("I'm not in HR. Do you coach leaders in other functions?", 'Yes. HR leaders are who Hisham works with most, and he also coaches general managers, heads of department and first-time executives in government and corporate roles.'), ('Can my organisation pay for the coaching?', 'Yes. Many clients are sponsored by their employer. Goals are agreed in a three-way meeting at the start, and the content of sessions stays confidential under the ICF Code of Ethics.'), ('How do I start?', 'Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.')], 'ar': [('هل يوجد كوتش أو مدرب قيادات لمديري الإدارات الجدد والمديرين العامين في دبي؟', 'نعم. هشام السعيد كوتش محترف معتمد من الاتحاد الدولي للكوتشينج (ICF PCC)، مقيم في دبي، ويعمل مع من يتولون منصب مدير إدارة أو رئيس قطاع أو مدير عام لأول مرة في الإمارات ودول الخليج، بالعربية والإنجليزية.'), ('ما أفضل وقت لبدء الكوتشينج بعد الترقية؟', 'في أقرب وقت ممكن، والأفضل خلال الأشهر الثلاثة الأولى، حين تكون العلاقات والانطباعات الأولى في طور التشكل. ويبقى مفيداً بعد ذلك إن لم تسر الأمور كما توقعت.'), ('لا أعمل في الموارد البشرية. هل تعمل مع قادة في مجالات أخرى؟', 'نعم. قادة الموارد البشرية هم أكثر من يعمل معهم هشام، ويعمل كذلك مع مديرين عامين ورؤساء إدارات ومن يتولون منصباً تنفيذياً لأول مرة في الجهات الحكومية والشركات.'), ('هل يمكن لجهة عملي أن تتحمل التكلفة؟', 'نعم. كثير من العملاء ترعاهم جهات عملهم. يُتفق على الأهداف في لقاء ثلاثي في البداية، ويبقى محتوى الجلسات سرياً وفق ميثاق أخلاقيات ICF.'), ('كيف أبدأ؟', 'يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.')], 'svc': ('Leadership coaching for new directors and general managers', 'كوتشينج قيادي لمديري الإدارات الجدد والمديرين العامين', 'Executive coaching', 'كوتشينج تنفيذي')}, 'hr-career': {'en': [('Is there a career coach for HR professionals in Dubai?', 'Yes. Hisham Elsaied is a former regional HR director and ICF Professional Certified Coach (PCC) based in Dubai. He coaches HR professionals across the UAE and the GCC on career moves into manager, business partner and director roles, in Arabic and English.'), ('What is the MOVE framework?', 'MOVE™ is a career framework Hisham Elsaied built to help people work out where they want to go, check it is realistic, and make the move. More than 200 professionals have used it to reach leadership roles.'), ('Do I need a full coaching programme for one career decision?', 'No. For one decision, such as a job offer or a promotion conversation, there is a single 60-minute one-to-one session, online, in Arabic or English.'), ('Do you coach HR professionals outside the UAE?', 'Yes. Sessions run online as well as in person, so HR professionals anywhere in the GCC can work with him.'), ('How do I start?', 'Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.')], 'ar': [('هل يوجد كوتش أو مدرب مهني لمتخصصي الموارد البشرية في دبي؟', 'نعم. هشام السعيد مدير إقليمي سابق للموارد البشرية وكوتش محترف معتمد (ICF PCC) مقيم في دبي. يعمل مع متخصصي الموارد البشرية في الإمارات ودول الخليج على الانتقال إلى مناصب مدير أو شريك أعمال أو مدير إدارة، بالعربية والإنجليزية.'), ('ما هو إطار MOVE؟', 'MOVE™ إطار مهني طوّره هشام السعيد لمساعدة الأشخاص على رسم وجهتهم، واختبارها على أرض الواقع، ثم تنفيذ الخطوة. استخدمه أكثر من ٢٠٠ مهني للوصول إلى أدوار قيادية.'), ('هل أحتاج إلى برنامج كوتشينج كامل من أجل قرار مهني واحد؟', 'لا. للقرار الواحد، مثل عرض وظيفي أو حديث عن ترقية، توجد جلسة فردية واحدة مدتها ٦٠ دقيقة عبر الإنترنت، بالعربية أو الإنجليزية.'), ('هل تعمل مع متخصصي الموارد البشرية خارج الإمارات؟', 'نعم. الجلسات تُعقد عبر الإنترنت كما تُعقد حضورياً، فيستطيع أي متخصص موارد بشرية في دول الخليج العمل معه.'), ('كيف أبدأ؟', 'يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.')], 'svc': ('Career coaching for HR professionals', 'كوتشينج مهني لمتخصصي الموارد البشرية', 'Career coaching', 'كوتشينج مهني')}, 'ai-speaker': {'en': [('Who can give an AI keynote in Dubai for a leadership or HR event?', 'Hisham Elsaied is a Dubai-based speaker and author who gives keynotes and masterclasses on AI, leadership and HR in Arabic and English. Recent talks include "With AI, who sets the pace?" at HRSE Dubai 2026 and a masterclass at the ETHRWorld NexTech HR Summit Middle East 2026.'), ('Can the talk be delivered in Arabic?', 'Yes. Hisham speaks in Arabic, English, or both in the same session.'), ('How long is a keynote?', 'A keynote runs 20 to 45 minutes. A masterclass runs 60 to 90 minutes, and a workshop is a half day or a full day.'), ('Is this a technical talk about AI tools?', 'No. The talks are for leaders and HR teams. They are about people, pace, productivity and accountability, and they do not teach a particular tool.'), ('How do I book Hisham to speak?', 'Send a short enquiry through the contact page with the date, the audience and the format you have in mind.')], 'ar': [('من يقدّم محاضرات رئيسية عن الذكاء الاصطناعي والقيادة في دبي؟', 'هشام السعيد متحدث ومؤلف مقيم في دبي، يقدّم محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة والموارد البشرية بالعربية والإنجليزية. من محاضراته الحديثة «مع الذكاء الاصطناعي، من يحدد الإيقاع؟» في مؤتمر HRSE دبي ٢٠٢٦، ومحاضرة متخصصة في قمة ETHRWorld NexTech للموارد البشرية في الشرق الأوسط ٢٠٢٦.'), ('هل يمكن تقديم المحاضرة بالعربية؟', 'نعم. يتحدث هشام بالعربية أو الإنجليزية أو بكلتيهما في الجلسة نفسها.'), ('كم مدة المحاضرة الرئيسية؟', 'المحاضرة الرئيسية من ٢٠ إلى ٤٥ دقيقة، والمحاضرة المتخصصة من ٦٠ إلى ٩٠ دقيقة، وورشة العمل نصف يوم أو يوم كامل.'), ('هل هي محاضرة تقنية عن أدوات الذكاء الاصطناعي؟', 'لا. المحاضرات موجهة للقادة وفرق الموارد البشرية، وتدور حول الناس والإيقاع والإنتاجية والمساءلة، ولا تشرح أداة بعينها.'), ('كيف أدعو هشام للتحدث؟', 'أرسل استفساراً قصيراً من صفحة التواصل تذكر فيه التاريخ والجمهور والصيغة التي تفكر فيها.')], 'svc': ('Keynotes and masterclasses on AI and leadership', 'محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة', 'Keynote speaking', 'محاضرات رئيسية')}}
 for _k, _v in TOPIC_PAGES.items():
     LOC_FAQ[_k] = {"en": _v["en"], "ar": _v["ar"]}
 GCC_AREA = [{"@type": "Country", "name": n} for n in ("United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain")]
@@ -698,15 +710,15 @@ def graph(page, ar=False):
     k = page["key"]
     if k == "coaching":
         if ar:
-            g.append(service("الكوتشينج التنفيذي لمديري ومديرات الموارد البشرية",
+            g.append(service("الكوتشينج التنفيذي في الإمارات للقادة ومديري الموارد البشرية",
                              "كوتشينج فردي لمديري ومديرات الموارد البشرية في دور جديد أو تحت ضغط: الحضور أمام القيادات العليا، والتفكير الاستراتيجي، والتأثير، والظهور، وقرارات المسار المهني.",
                              page["path"], "كوتشينج تنفيذي"))
-            faq = FAQ_AR
+            faq = visible_faq("ar/coaching.html")
         else:
-            g.append(service("Executive coaching for HR managers and directors",
+            g.append(service("Executive coaching in the UAE for leaders and HR directors",
                              "One-to-one executive coaching for HR managers and directors stepping into a bigger role or feeling stuck: presence with senior leaders, strategic thinking, influence, visibility and career decisions.",
                              page["path"], "Executive coaching"))
-            faq = FAQ
+            faq = visible_faq("coaching.html")
         g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     if k == "organisations":
