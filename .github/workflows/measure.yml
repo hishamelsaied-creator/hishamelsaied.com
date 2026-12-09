@@ -30,7 +30,7 @@ jobs:
           for p in $PAGES; do
             slug=$(echo "$p" | tr '/' '_')
             for i in 1 2 3; do
-              lighthouse "https://hishamelsaied.com$p" --quiet --chrome-flags="--headless=new --no-sandbox" \
+              lighthouse "https://hishamelsaied.com$p" --quiet --chrome-flags="--headless=new --no-sandbox" --blocked-url-patterns="*cloudflareinsights.com*" \
                 --only-categories=performance,seo,accessibility,best-practices \
                 --output=json --output-path="out/${slug}_$i.json" || true
             done
