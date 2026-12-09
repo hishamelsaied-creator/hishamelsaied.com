@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04"}
+ART_DATES = {"art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
 
 PAGES = [
     {
@@ -204,6 +204,26 @@ PAGES = [
         "key": 'art-icf', "path": '/insights/icf-acc-pcc-mcc-coach-credentials/', "nav": 'ICF coach credentials explained: ACC, PCC and MCC',
         "title": 'ICF Credentials Explained: What ACC, PCC and MCC Mean',
         "desc": 'What ICF coach credentials require, how to check a coach in the UAE is credentialed, and what a credential does not tell you when hiring a coach.',
+    },
+    {
+        "key": 'art-coaching-process', "path": '/insights/what-to-expect-executive-coaching/', "nav": 'What to expect from executive coaching',
+        "title": 'What to Expect From Executive Coaching, Step by Step',
+        "desc": 'How executive coaching works from the first call to the last session: goals, confidentiality, feedback, what happens in a session, and how to make the most of it.',
+    },
+    {
+        "key": 'art-hogan', "path": '/insights/hogan-assessment-explained/', "nav": 'Hogan assessments explained: HPI, HDS and MVPI',
+        "title": 'Hogan Assessments Explained: HPI, HDS and MVPI',
+        "desc": 'What the Hogan HPI, HDS and MVPI measure, the eleven derailers, how to read your report, and how organisations in the Gulf can use Hogan well.',
+    },
+    {
+        "key": 'art-seat-table', "path": '/insights/hr-seat-at-the-table/', "nav": 'How HR leaders earn a seat at the table',
+        "title": 'How HR Leaders Earn a Seat at the Table',
+        "desc": 'What CEOs want from their HR leader, why capable HR leaders miss out on influence, and six ways to build credibility with the executive team in the Gulf.',
+    },
+    {
+        "key": 'art-director-promo', "path": '/insights/how-to-get-promoted-to-director/', "nav": 'How to get promoted to director',
+        "title": 'How to Get Promoted to Director: What Changes',
+        "desc": 'What decision-makers look for in a new director, the shifts from manager to senior leader, a twelve-month plan, and how promotions work in Gulf organisations.',
     },
     {
         "key": "resources", "path": "/resources/", "nav": "Resources",
@@ -422,6 +442,26 @@ PAGES_AR = [
         "key": 'art-icf', "path": '/ar/insights/icf-acc-pcc-mcc-coach-credentials/', "nav": 'شهادات الكوتشينج من ICF: ACC وPCC وMCC',
         "title": 'شهادات ICF للكوتشينج: ماذا تعني ACC وPCC وMCC',
         "desc": 'ما تتطلبه شهادات الكوتشينج من الاتحاد الدولي للكوتشينج، وكيف تتحقق من شهادة الكوتش في الإمارات، وما الذي لا تخبرك به الشهادة عند الاختيار.',
+    },
+    {
+        "key": 'art-coaching-process', "path": '/ar/insights/what-to-expect-executive-coaching/', "nav": 'ماذا تتوقع من الكوتشينج التنفيذي',
+        "title": 'ماذا تتوقع من الكوتشينج التنفيذي: خطوة بخطوة',
+        "desc": 'كيف يعمل الكوتشينج التنفيذي من المكالمة الأولى حتى الجلسة الأخيرة: الأهداف والسرية والملاحظات، وما يحدث في الجلسة، وكيف تستفيد منه أقصى استفادة.',
+    },
+    {
+        "key": 'art-hogan', "path": '/ar/insights/hogan-assessment-explained/', "nav": 'تقييمات Hogan بوضوح: HPI وHDS وMVPI',
+        "title": 'تقييمات Hogan بوضوح: مقاييس HPI وHDS وMVPI',
+        "desc": 'ما الذي تقيسه مقاييس Hogan الثلاثة، وأنماط العرقلة الأحد عشر، وكيف تقرأ تقريرك، وكيف تستخدم المؤسسات في الخليج تقييمات Hogan بشكل جيد.',
+    },
+    {
+        "key": 'art-seat-table', "path": '/ar/insights/hr-seat-at-the-table/', "nav": 'كيف يكسب قادة الموارد البشرية مقعدهم على طاولة القرار',
+        "title": 'كيف يكسب قادة الموارد البشرية مقعداً على طاولة القرار',
+        "desc": 'ما الذي يريده الرؤساء التنفيذيون من قائد الموارد البشرية، ولماذا يفقد قادة أكفاء تأثيرهم، وست خطوات لبناء المصداقية مع الفريق التنفيذي في الخليج.',
+    },
+    {
+        "key": 'art-director-promo', "path": '/ar/insights/how-to-get-promoted-to-director/', "nav": 'كيف تُرقّى إلى منصب مدير إدارة',
+        "title": 'كيف تُرقّى إلى منصب مدير إدارة: ما الذي يتغير',
+        "desc": 'ما الذي يبحث عنه أصحاب القرار في مدير الإدارة الجديد، والتحولات من مدير إلى قائد أول، وخطة لاثني عشر شهراً، وكيف تجري الترقيات في المؤسسات الخليجية.',
     },
     {
         "key": "resources", "path": "/ar/resources/", "nav": "المصادر",
@@ -718,7 +758,7 @@ def graph(page, ar=False):
         g.append({"@type": "Article", "headline": page["title"], "description": page["desc"], "inLanguage": "ar" if ar else "en",
                   "author": {"@id": PERSON_ID}, "publisher": {"@id": PERSON_ID}, "datePublished": ART_DATES.get(k, "2026-11-15"),
                   "dateModified": gitdate(k, ar), "isPartOf": {"@id": SITE + ("/ar/#website" if ar else "/#website")},
-                  "image": SITE + "/img/og-image.jpg", "mainEntityOfPage": SITE + page["path"]})
+                  "image": {"@type": "ImageObject", "url": SITE + "/img/" + og_img(page, ar), "width": 1200, "height": 630}, "mainEntityOfPage": SITE + page["path"]})
         CITES = {
             "art-evidence": [("What can we know about the effectiveness of coaching? A meta-analysis based only on randomized controlled trials", "https://research.vu.nl/en/publications/what-can-we-know-about-the-effectiveness-of-coaching-a-meta-analy/", "Academy of Management Learning and Education"),
                              ("The effectiveness of workplace coaching: a meta-analysis of learning and performance outcomes from coaching", "https://research.aston.ac.uk/en/publications/the-effectiveness-of-workplace-coaching-a-meta-analysis-of-learni/", "Journal of Occupational and Organizational Psychology"),
@@ -733,6 +773,10 @@ def graph(page, ar=False):
             "art-delegation": [("Delegating: a huge management challenge for entrepreneurs", "https://news.gallup.com/businessjournal/182414/delegating-huge-management-challenge-entrepreneurs.aspx", "Gallup")],
             "art-multicultural": [("Cultural intelligence and work-related outcomes: a meta-analytic examination of joint effects and incremental predictive validity", "https://ideas.repec.org/a/eee/worbus/v56y2021i4s1090951621000213.html", "Journal of World Business"), ("Cultural intelligence: its measurement and effects on cultural judgment and decision making, cultural adaptation and task performance", "https://www.cambridge.org/core/journals/management-and-organization-review/article/cultural-intelligence-its-measurement-and-effects-on-cultural-judgment-and-decision-making-cultural-adaptation-and-task-performance/EEB4216A0F254559FF78DACC4F93762D", "Management and Organization Review")],
             "art-icf": [("ICF credentials: experience requirements", "https://coachingfederation.org/credentialing/prepare-for-icf-credential-application/experience-requirements/", "International Coaching Federation"), ("ICF credential renewal requirements", "https://coachingfederation.org/credentialing/renew-your-credential/", "International Coaching Federation")],
+            "art-hogan": [("Hogan Assessments Bibliography 2025", "https://www.hoganassessments.com/wp-content/uploads/2025/01/HAS_Bibliography_2025.pdf", "Hogan Assessment Systems")],
+            "art-seat-table": [("People before strategy: a new role for the CHRO", "https://hbr.org/2015/07/people-before-strategy-a-new-role-for-the-chro", "Harvard Business Review")],
+            "art-director-promo": [("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review")],
+            "art-coaching-process": [("The relationship between working alliance and client outcomes in coaching: a meta-analysis", "https://fis.leuphana.de/en/publications/the-relationship-between-working-alliance-and-client-outcomes-in-/", "Human Relations")],
             "art-presence": [("Executive presence: key findings", "https://coqual.org/wp-content/uploads/2020/09/26_executivepresence_keyfindings-1.pdf", "Coqual (Center for Talent Innovation)")],
         }
         art_node = g[-1]
@@ -740,7 +784,7 @@ def graph(page, ar=False):
             g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ART_FAQ[k]["ar" if ar else "en"]]})
         if k in CITES:
-            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "International Coaching Federation") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
+            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "International Coaching Federation", "Hogan Assessment Systems") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
         if k == "art-numbers":
             art_node["citation"] = [
                 {"@type": "CreativeWork", "name": "2025 ICF Global Coaching Study", "url": "https://coachingfederation.org/research/global-coaching-study", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}},
@@ -873,6 +917,25 @@ FOOTER_AR = """<footer class="site-footer">
 OG = {"speaking": "og-speaking.jpg", "about": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
 
 
+def og_img(page, ar=False):
+    """Share image file under /img/: a title card for articles, else the page's photo."""
+    if page["key"].startswith("art-"):
+        slug = page["path"].strip("/").split("/")[-1]
+        return f"og/{'ar-' if ar else ''}{slug}.jpg"
+    return OG.get(page["key"], "og-image.jpg")
+
+
+def make_og_cards():
+    from og_cards import make_card, card_title
+    for ar, pages in ((False, PAGES), (True, PAGES_AR)):
+        for page in pages:
+            if not page["key"].startswith("art-"):
+                continue
+            out = os.path.join(ROOT, "img", og_img(page, ar))
+            if card_title(out) != page["nav"]:
+                make_card(page["nav"], out, ar=ar)
+
+
 FONT_CSS = """@font-face{font-family:"Fraunces";font-style:normal;font-weight:400 600;font-display:swap;src:url(/assets/fonts/fraunces.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"DM Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(/assets/fonts/dm-sans.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Noto Kufi Arabic";font-style:normal;font-weight:100 900;font-display:swap;src:url(/assets/fonts/noto-kufi-arabic.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
@@ -919,16 +982,17 @@ def head(page, ar=False):
 <meta property="og:title" content="{page["title"]}">
 <meta property="og:description" content="{page["desc"]}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/img/{OG.get(page["key"], "og-image.jpg")}">
+<meta property="og:image" content="{SITE}/img/{og_img(page, ar)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{'هشام السعيد، كوتش تنفيذي ومتحدث في دبي' if ar else 'Hisham Elsaied, executive coach and speaker in Dubai'}">
+<meta property="og:image:alt" content="{(page["nav"] + (' | هشام السعيد' if ar else ' | Hisham Elsaied')) if page["key"].startswith("art-") else ('هشام السعيد، كوتش تنفيذي ومتحدث في دبي' if ar else 'Hisham Elsaied, executive coach and speaker in Dubai')}">
+<link rel="alternate" type="application/rss+xml" title="{'مقالات هشام السعيد' if ar else 'Hisham Elsaied: Insights'}" href="{SITE}{'/ar/feed.xml' if ar else '/feed.xml'}">
 <meta property="og:locale" content="{'ar_AE' if ar else 'en_AE'}">
 <meta property="og:locale:alternate" content="{'en_AE' if ar else 'ar_AE'}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{page["title"]}">
 <meta name="twitter:description" content="{page["desc"]}">
-<meta name="twitter:image" content="{SITE}/img/{OG.get(page["key"], "og-image.jpg")}">
+<meta name="twitter:image" content="{SITE}/img/{og_img(page, ar)}">
 <meta name="geo.region" content="AE-DU">
 <meta name="geo.placename" content="Dubai">
 <meta name="theme-color" content="#0a1424">
@@ -956,8 +1020,85 @@ OLD_FILES = {"/about.php": "/about/", "/blog.php": "/insights/", "/contact.php":
              "/guide-to-find-the-right-coach.pdf": "/insights/how-to-choose-an-executive-coach-uae/"}
 
 
+# Topic groups for the "Keep reading" links at the end of each article (first listed = closest)
+ART_TOPICS = {
+    "transitions": ["art-first-gm", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
+    "hr": ["art-hr-director", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
+    "coaching": ["art-choose-coach", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
+    "assessment": ["art-hogan", "art-presence", "art-feedback", "art-coaching-process"],
+    "teams": ["art-psych-safety", "art-feedback", "art-multicultural", "art-boss", "art-presence"],
+    "ai": ["art-ai-leaders", "art-ceo-ai", "art-ai-coaching", "art-future-of-work"],
+}
+
+
+def _blurbs(ar):
+    f = os.path.join(SRC, "ar" if ar else "", "insights.html")
+    out = {}
+    for href, txt in re.findall(r'<a href="([^"]+)"><span class="x-tag">[^<]*</span><h3>.*?</h3><p>(.*?)</p></a>', open(f, encoding="utf-8").read()):
+        out[href] = txt
+    return out
+
+
+def related_keys(key, body):
+    picks = []
+    for topic, keys in ART_TOPICS.items():
+        if key in keys:
+            picks += [k for k in keys if k != key]
+    for keys in ART_TOPICS.values():
+        picks += [k for k in keys if k != key]
+    seen, out = set(), []
+    pages = {p["key"]: p for p in PAGES}
+    for k in picks:
+        if k in seen or k not in pages:
+            continue
+        seen.add(k)
+        if pages[k]["path"] in body:
+            continue
+        out.append(k)
+        if len(out) == 3:
+            break
+    return out
+
+
+def add_related(body, page, ar):
+    pages = {p["key"]: p for p in (PAGES_AR if ar else PAGES)}
+    blurbs = _blurbs(ar)
+    keys = related_keys(page["key"], body.replace("/ar/insights/", "/insights/"))
+    links = "".join(f'<a href="{pages[k]["path"]}"><b>{pages[k]["nav"]}</b><span>{blurbs.get(pages[k]["path"], "")}</span></a>' for k in keys)
+    block = (f'        <div class="x-toolbox x-related"><span class="label">{"اقرأ أيضاً" if ar else "Keep reading"}</span>{links}</div>\n\n')
+    marker = '        <p class="note">'
+    i = body.rfind(marker)
+    return body[:i] + block + body[i:] if i != -1 else body
+
+
+def write_feeds():
+    import html as _h
+    from email.utils import format_datetime
+    import datetime as _dt
+    for ar, pages in ((False, PAGES), (True, PAGES_AR)):
+        arts = [p for p in pages if p["key"].startswith("art-")]
+        arts.sort(key=lambda p: (ART_DATES.get(p["key"], "2026-11-15"), p["key"]), reverse=True)
+        items = []
+        for p in arts:
+            d = _dt.datetime.strptime(ART_DATES.get(p["key"], "2026-11-15"), "%Y-%m-%d").replace(hour=8, tzinfo=_dt.timezone.utc)
+            items.append(f"<item><title>{_h.escape(p['nav'])}</title><link>{SITE}{p['path']}</link><guid isPermaLink=\"true\">{SITE}{p['path']}</guid>"
+                         f"<description>{_h.escape(p['desc'])}</description><pubDate>{format_datetime(d)}</pubDate>"
+                         f"<enclosure url=\"{SITE}/img/{og_img(p, ar)}\" type=\"image/jpeg\" length=\"{os.path.getsize(os.path.join(ROOT, 'img', og_img(p, ar)))}\"/></item>")
+        home = SITE + ("/ar/insights/" if ar else "/insights/")
+        feed = SITE + ("/ar/feed.xml" if ar else "/feed.xml")
+        title = "مقالات هشام السعيد" if ar else "Hisham Elsaied: Insights"
+        desc = "مقالات عن القيادة والكوتشينج والموارد البشرية في الخليج، بقلم هشام السعيد." if ar else "Articles on leadership, coaching and HR in the Gulf by Hisham Elsaied, executive coach in Dubai."
+        xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+               f"<title>{title}</title><link>{home}</link><description>{desc}</description><language>{'ar' if ar else 'en'}</language><lastBuildDate>{format_datetime(_dt.datetime.now(_dt.timezone.utc))}</lastBuildDate>"
+               f'<atom:link href="{feed}" rel="self" type="application/rss+xml"/>' + "".join(items) + "</channel></rss>\n")
+        os.makedirs(os.path.join(ROOT, "ar"), exist_ok=True)
+        open(os.path.join(ROOT, "ar" if ar else "", "feed.xml"), "w", encoding="utf-8").write(xml)
+
+
 def build():
     os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
+    make_og_cards()
+    write_feeds()
     css = open(os.path.join(SRC, "site.css"), encoding="utf-8").read()
     css = re.sub(r"\.page \{[^}]*\}\n\.page\.active \{[^}]*\}\n", "", css)
     css += "\n.foot-note { margin-top: 10px; max-width: 46ch; font-size: 0.92rem; color: var(--mist); }\n"
@@ -975,6 +1116,8 @@ def build():
             if page["key"] in ART_FAQ:
                 import html as _h2
                 body = body.replace("__AFAQ__", "\n".join(f'        <details{" open" if i == 0 else ""}><summary>{_h2.escape(q)}</summary><p>{_h2.escape(a)}</p></details>' for i, (q, a) in enumerate(ART_FAQ[page["key"]]["ar" if ar else "en"])))
+            if page["key"].startswith("art-"):
+                body = add_related(body, page, ar)
             html = head(page, ar) + header(page, ar) + "\n\n<main>\n" + body.rstrip() + "\n</main>\n\n" + (FOOTER_AR if ar else FOOTER) + \
                 f'\n\n<script src="/assets/site.js?v={UPDATED}" defer></script>{BEACON}\n</body>\n</html>\n'
             out = os.path.join(ROOT, page["path"].strip("/"), "index.html")

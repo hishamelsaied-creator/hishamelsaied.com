@@ -114,4 +114,60 @@ ART_FAQ = {
             ("هل الكوتشينج مهنة منظَّمة في الإمارات؟", "لا تنظّم الكوتشينج في الإمارات جهة مهنية، لذا يستطيع أي شخص أن يسمّي نفسه كوتشاً. والشهادة المعترف بها مثل ICF PCC أو MCC من الوسائل الموضوعية القليلة للتحقق عند الاختيار."),
         ],
     },
+    "art-coaching-process": {
+        "en": [
+            ("How long does executive coaching usually last?", "Engagements commonly run for three to six months, with sessions every two to four weeks. Many of my own engagements run for about three months, which is long enough for colleagues to notice a change."),
+            ("What happens in an executive coaching session?", "You bring a real, current situation, such as a difficult stakeholder, a decision or a board presentation. The coach helps you think it through, mainly by asking questions, noticing patterns and challenging assumptions, and you leave with one or two specific things to try."),
+            ("Is executive coaching confidential if my company pays?", "It should be. Agree in writing at the start what, if anything, the sponsor will hear. Usually that is limited to progress against agreed goals, and only with your agreement."),
+            ("How do I get the most from coaching?", "Bring real situations, be honest about what isn't working, do the work between sessions, and ask colleagues for feedback. Research finds the quality of the coach and client relationship is closely linked to results."),
+        ],
+        "ar": [
+            ("كم تستمر رحلة الكوتشينج التنفيذي عادة؟", "تمتد في الغالب من ثلاثة إلى ستة أشهر، بجلسة كل أسبوعين إلى أربعة أسابيع. وفي ممارستي تمتد أغلب الرحلات نحو ثلاثة أشهر، وهي مدة كافية ليلاحظ الزملاء التغيير."),
+            ("ماذا يحدث في جلسة الكوتشينج التنفيذي؟", "تحضر موقفاً حقيقياً تواجهه الآن، مثل صاحب مصلحة صعب أو قرار أو عرض أمام مجلس الإدارة. يساعدك الكوتش على التفكير فيه، غالباً بطرح الأسئلة وملاحظة الأنماط وتحدي الافتراضات، وتخرج بأمر أو أمرين محددين تجربهما."),
+            ("هل الكوتشينج سري إن كانت شركتي هي من يدفع؟", "يجب أن يكون كذلك. اتفقوا كتابياً في البداية على ما سيصل إلى الجهة الراعية إن وُجد، وفي العادة يقتصر على التقدم نحو الأهداف المتفق عليها، وبموافقتك فقط."),
+            ("كيف أستفيد من الكوتشينج أقصى استفادة؟", "أحضر مواقف حقيقية، وكن صريحاً فيما لا ينجح، وقم بالعمل بين الجلسات، واطلب الملاحظات من زملائك. وتجد الأبحاث أن جودة العلاقة بين الكوتش والعميل ترتبط ارتباطاً وثيقاً بالنتائج."),
+        ],
+    },
+    "art-hogan": {
+        "en": [
+            ("What is the difference between the Hogan HPI, HDS and MVPI?", "The HPI describes your everyday personality at work, how you come across on a good day. The HDS describes eleven derailing patterns that can appear under pressure. The MVPI describes your core values and motives, and the culture you are likely to create as a leader."),
+            ("What are the eleven Hogan derailers?", "The Hogan Development Survey measures Excitable, Skeptical, Cautious, Reserved, Leisurely, Bold, Mischievous, Colorful, Imaginative, Diligent and Dutiful. They often grow out of strengths that are overused under stress, fatigue or boredom."),
+            ("Can you fail a Hogan assessment?", "No. Hogan assessments have no pass or fail. They describe tendencies, and whether a score helps or hinders depends on the role. They should never be the only basis for a hiring or promotion decision."),
+            ("Who can debrief a Hogan report?", "A practitioner certified by Hogan should take you through the results. Reports shared without a conversation are easily misread and can cause needless worry."),
+        ],
+        "ar": [
+            ("ما الفرق بين مقاييس Hogan الثلاثة HPI وHDS وMVPI؟", "يصف HPI شخصيتك اليومية في العمل وكيف تبدو في يومك العادي. ويصف HDS أحد عشر نمطاً قد تعرقلك تحت الضغط. ويصف MVPI قيمك ودوافعك الأساسية والثقافة التي ستبنيها على الأرجح كقائد."),
+            ("ما أنماط العرقلة الأحد عشر في Hogan؟", "يقيس مقياس HDS: الانفعال، والتشكك، والحذر، والتحفظ، والمقاومة الصامتة، والجرأة، والمشاكسة، ولفت الانتباه، والخيال الجامح، والدقة المفرطة، والإذعان. وكثيراً ما تنشأ من نقاط قوة يُبالَغ في استخدامها تحت الضغط أو التعب أو الملل."),
+            ("هل يمكن الرسوب في تقييم Hogan؟", "لا. لا يوجد نجاح أو رسوب في تقييمات Hogan، فهي تصف ميولاً، وفائدة الدرجة أو ضررها يعتمد على الدور. ولا ينبغي أن تكون وحدها أساس قرار توظيف أو ترقية."),
+            ("من يستطيع مناقشة تقرير Hogan معي؟", "يجب أن يناقش النتائج معك ممارس معتمد من Hogan. فالتقارير التي تُرسل دون حوار يسهل سوء فهمها وقد تسبب قلقاً لا داعي له."),
+        ],
+    },
+    "art-seat-table": {
+        "en": [
+            ("How can HR get a seat at the table?", "By leading with the business rather than HR language, focusing on a few priorities the CEO already cares about, partnering closely with the CFO, bringing clear recommendations, giving honest views privately and early, and delivering reliably on small commitments."),
+            ("What do CEOs want from their HR leader?", "Most want a clear view of whether the right people are in the most important roles, early warning on people risks, and someone who will tell them the truth about the leadership team."),
+            ("What is the G3 in HR?", "The G3 is an idea from Ram Charan, Dominic Barton and Dennis Carey: a core group of the CEO, CFO and chief HR officer working together on strategy, talent and the allocation of money and people."),
+            ("How should HR leaders disagree with the CEO in the Gulf?", "Privately and early, with evidence, a clear alternative and respect for the CEO's position. Challenging a CEO in front of the executive team can close doors in hierarchical settings."),
+        ],
+        "ar": [
+            ("كيف تحصل الموارد البشرية على مقعد على طاولة القرار؟", "بالحديث بلغة العمل لا بلغة الموارد البشرية، والتركيز على أولويات قليلة تهم الرئيس التنفيذي أصلاً، والشراكة الوثيقة مع المدير المالي، وتقديم توصيات واضحة، وإبداء الرأي الصريح على انفراد ومبكراً، والوفاء بالالتزامات الصغيرة."),
+            ("ماذا يريد الرئيس التنفيذي من قائد الموارد البشرية؟", "يريد أغلبهم رؤية واضحة لما إذا كان الأشخاص المناسبون في الأدوار الأهم، وإنذاراً مبكراً بالمخاطر المتعلقة بالكوادر، وشخصاً يقول لهم الحقيقة عن الفريق القيادي."),
+            ("ما المقصود بمجموعة G3 في الموارد البشرية؟", "فكرة طرحها رام تشاران ودومينيك بارتون ودينيس كاري: مجموعة أساسية تضم الرئيس التنفيذي والمدير المالي ورئيس الموارد البشرية، تعمل معاً على الاستراتيجية والمواهب وتوزيع المال والأشخاص."),
+            ("كيف يعترض قائد الموارد البشرية على الرئيس التنفيذي في الخليج؟", "على انفراد ومبكراً، مع الدليل وبديل واضح واحترام لمكانة الرئيس التنفيذي. فالاعتراض عليه أمام الفريق التنفيذي قد يغلق الأبواب في البيئات الهرمية."),
+        ],
+    },
+    "art-director-promo": {
+        "en": [
+            ("How do I get promoted to director?", "Show you can work at the next level before the role opens: think beyond your function, set direction, build relationships across the organisation, develop a successor, and ask decision-makers directly what they need to see from you."),
+            ("What is the difference between a senior manager and a director?", "A senior manager is judged mainly on delivering results in their area. A director is judged more on how they connect their area to the whole organisation, set direction and lead other leaders."),
+            ("Why do strong performers get passed over for director roles?", "Common reasons are a narrow view of their own function, no obvious successor, limited relationships with senior leaders outside their line, and doubts about judgement under pressure."),
+            ("What should I do if I was passed over for promotion?", "Ask for a specific conversation about what was missing, listen without arguing, then decide whether you can close the gap where you are within a reasonable time or whether your next step is elsewhere."),
+        ],
+        "ar": [
+            ("كيف أُرقّى إلى منصب مدير إدارة؟", "أظهر قدرتك على العمل في المستوى التالي قبل أن يُفتح المنصب: فكّر أبعد من إدارتك، وحدّد الاتجاه، وابنِ علاقات عبر المؤسسة، وطوّر من يخلفك، واسأل أصحاب القرار مباشرة عما يحتاجون أن يروه منك."),
+            ("ما الفرق بين المدير الأول ومدير الإدارة؟", "يُقيَّم المدير الأول أساساً على تحقيق النتائج في مجاله، أما مدير الإدارة فيُقيَّم أكثر على ربط مجاله بالمؤسسة كلها، وتحديد الاتجاه، وقيادة قادة آخرين."),
+            ("لماذا تتجاوز الترقية أصحاب الأداء القوي؟", "من الأسباب الشائعة: نظرة ضيقة على إدارتهم، وغياب خليفة واضح، وعلاقات محدودة مع كبار القادة خارج خطهم الإداري، والشك في حسن تقديرهم تحت الضغط."),
+            ("ماذا أفعل إن تجاوزتني الترقية؟", "اطلب محادثة محددة عما كان ينقصك، واستمع دون جدال، ثم قرر هل تستطيع سدّ الفجوة حيث أنت في وقت معقول، أم أن خطوتك التالية في مكان آخر."),
+        ],
+    },
 }
