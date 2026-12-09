@@ -208,7 +208,7 @@ PAGES = [
     {
         "key": 'art-coaching-process', "path": '/insights/what-to-expect-executive-coaching/', "nav": 'What to expect from executive coaching',
         "title": 'What to Expect From Executive Coaching, Step by Step',
-        "desc": 'How executive coaching works from the first call to the last session: goals, confidentiality, feedback, what happens in a session, and how to make the most of it.',
+        "desc": 'How executive coaching works from first call to last session: goals, confidentiality, feedback, what happens in a session, and how to make the most of it.',
     },
     {
         "key": 'art-hogan', "path": '/insights/hogan-assessment-explained/', "nav": 'Hogan assessments explained: HPI, HDS and MVPI',
