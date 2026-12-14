@@ -36,7 +36,7 @@
 <script>if(location.protocol==="http:"&&location.hostname==="hishamelsaied.com")location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
 <link rel="preload" href="/assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/noto-kufi-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=20a83f2c84">
+<link rel="stylesheet" href="/assets/site.css?v=2174f2a25e">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -71,6 +71,21 @@
       }
      ],
      "skills": "Executive coaching, leadership coaching, HR leadership, coaching in Arabic and English"
+    },
+    {
+     "@type": "Occupation",
+     "name": "Corporate trainer",
+     "occupationLocation": [
+      {
+       "@type": "City",
+       "name": "Dubai"
+      },
+      {
+       "@type": "Country",
+       "name": "United Arab Emirates"
+      }
+     ],
+     "skills": "Leadership training, management training, HR training, cultural intelligence training, training in Arabic and English"
     },
     {
      "@type": "Occupation",
@@ -111,8 +126,8 @@
     "https://hishamelsaied.com/img/ph-nice-qa.jpg",
     "https://hishamelsaied.com/img/ph-speak-blue.jpg"
    ],
-   "jobTitle": "كوتش تنفيذي ومستشار في تطوير القيادات",
-   "description": "كوتش تنفيذي مقيم في دبي ومدير إقليمي سابق للموارد البشرية. يعمل مع مديري ومديرات الموارد البشرية في دول الخليج، ويتحدث في القيادة وقدرات الموارد البشرية والمواهب والتقييم، بالعربية والإنجليزية.",
+   "jobTitle": "كوتش تنفيذي ومدرب ومستشار في تطوير القيادات",
+   "description": "كوتش تنفيذي مقيم في دبي ومدير إقليمي سابق للموارد البشرية. يعمل مع مديري ومديرات الموارد البشرية في دول الخليج، ويقدّم برامج تدريبية للمؤسسات، ويتحدث في القيادة وقدرات الموارد البشرية والمواهب والتقييم، بالعربية والإنجليزية.",
    "email": "mailto:hisham@hishamelsaied.com",
    "address": {
     "@type": "PostalAddress",
@@ -126,6 +141,9 @@
    "knowsAbout": [
     "Executive coaching",
     "Leadership development",
+    "Leadership training",
+    "Corporate training",
+    "HR training",
     "Manager to leader transition",
     "Executive presence",
     "Strategic HR",
@@ -135,6 +153,8 @@
     "Assessment centres",
     "Hogan assessments",
     "Cultural intelligence",
+    "Cultural intelligence training",
+    "Interviewing and selection",
     "AI in HR",
     "Executive coaching in the Middle East",
     "History of artificial intelligence"
@@ -398,6 +418,7 @@
     <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">القائمة</button>
     <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
       <a href="/ar/coaching/" aria-current="page">الكوتشينج</a>
+      <a href="/ar/training/">التدريب</a>
       <a href="/ar/coaching-for-organisations/">للمؤسسات</a>
       <a href="/ar/speaking/">المحاضرات</a>
       <a href="/ar/media/">الإعلام</a>
@@ -550,12 +571,13 @@
 <footer class="site-footer">
   <div class="wrap">
     <div>
-      <a class="brand" href="/ar/"><b>هشام السعيد</b><span>كوتش تنفيذي &nbsp;·&nbsp; دبي، الإمارات</span></a>
-      <p class="foot-note">كوتشينج تنفيذي وكلمات رئيسية وورش عمل في الإمارات والسعودية وعُمان والكويت وقطر والبحرين. بالعربية والإنجليزية.</p>
+      <a class="brand" href="/ar/"><b>هشام السعيد</b><span>كوتش تنفيذي ومدرب &nbsp;·&nbsp; دبي، الإمارات</span></a>
+      <p class="foot-note">كوتشينج تنفيذي وبرامج تدريبية للمؤسسات وكلمات رئيسية وورش عمل في الإمارات والسعودية وعُمان والكويت وقطر والبحرين. بالعربية والإنجليزية.</p>
     </div>
     <div class="foot-links">
       <a href="/ar/about/">نبذة عني</a>
       <a href="/ar/coaching/">الكوتشينج</a>
+      <a href="/ar/training/">التدريب</a>
       <a href="/ar/speaking/">المحاضرات وورش العمل</a>
       <a href="/ar/media/">الإعلام</a>
       <a href="/ar/books/">الكتب</a>
@@ -568,6 +590,11 @@
       <a href="/ar/leadership-coach-new-directors-general-managers/">كوتشينج للمديرين الجدد</a>
       <a href="/ar/career-coach-hr-professionals/">كوتشينج مهني للموارد البشرية</a>
       <a href="/ar/ai-leadership-keynote-speaker/">متحدث عن الذكاء الاصطناعي</a>
+      <a href="/ar/leadership-training-uae/">تدريب القيادات</a>
+      <a href="/ar/hr-training-uae/">تدريب الموارد البشرية</a>
+      <a href="/ar/arabic-speaking-corporate-trainer-uae/">مدرب عربي للشركات</a>
+      <a href="/ar/leadership-training-saudi-arabia/">التدريب في السعودية</a>
+      <a href="/ar/cultural-intelligence-training-uae/">تدريب الذكاء الثقافي</a>
       <a href="/ar/hr-self-check/">تقييم ذاتي</a>
       <a href="/ar/contact/">تواصل معي</a>
       <a href="/" hreflang="en" lang="en">English</a>
@@ -576,7 +603,7 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=20a83f2c84" defer></script>
+<script src="/assets/site.js?v=2174f2a25e" defer></script>
 <script type="module" defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d1a2b371a36f49f2816c70159565f88a"}'></script>
 </body>
 </html>

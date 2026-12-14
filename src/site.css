@@ -273,6 +273,9 @@ summary { font-size: 1.2rem; font-weight: 600; }
 .x-proof .lg { color: var(--night); border-color: var(--ivory-line); font-weight: 500; opacity: .85; }
 
 .x-doors { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.x-doors.x-three { grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.x-three .x-door { min-height: 460px; }
+.x-three .x-door > div { inset-inline: 26px; }
 .x-door { position: relative; display: block; text-decoration: none; min-height: 500px; overflow: hidden; border-radius: 2px; background: var(--navy); }
 .x-door img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s; }
 .x-door:hover img { transform: scale(1.04); }
@@ -370,7 +373,7 @@ summary { font-size: 1.2rem; font-weight: 600; }
   .x-prow { flex-direction: column; align-items: flex-start; }
   .x-prow .label { padding: 16px 28px 0; width: auto; }
   .x-prow .marquee { width: 100%; }
-  .x-doors, .x-two, .x-speak-grid, .x-check-grid { grid-template-columns: 1fr; }
+  .x-doors, .x-doors.x-three, .x-two, .x-speak-grid, .x-check-grid { grid-template-columns: 1fr; }
   .x-shelf { grid-template-columns: 1fr; gap: 56px; }
   .x-topics { grid-template-columns: 1fr 1fr; }
   .x-topic { border-inline-start: 0; padding-inline-start: 0; border-bottom: 1px solid var(--navy-line); padding-bottom: 26px; }

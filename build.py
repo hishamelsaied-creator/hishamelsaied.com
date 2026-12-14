@@ -27,8 +27,8 @@ ART_DATES = {"art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-
 PAGES = [
     {
         "key": "home", "path": "/", "nav": None,
-        "title": "Hisham Elsaied | Executive Coach in Dubai for HR Leaders",
-        "desc": "Executive coach in Dubai for HR managers and directors, and senior leaders in a new or bigger role. ICF PCC, FCIPD. Arabic and English.",
+        "title": "Hisham Elsaied | Executive Coach and Trainer in Dubai",
+        "desc": "Executive coach and corporate trainer in Dubai for HR leaders and senior leaders. One-to-one coaching and in-house training across the GCC. ICF PCC, FCIPD. Arabic and English.",
     },
     {
         "key": "coaching", "path": "/coaching/", "nav": "Coaching",
@@ -84,6 +84,36 @@ PAGES = [
         "key": "ai-speaker", "path": "/ai-leadership-keynote-speaker/", "nav": "AI and leadership keynote speaker",
         "title": "AI Keynote Speaker in Dubai | AI and Leadership Talks",
         "desc": "AI keynote speaker in Dubai for conferences and leadership events across the UAE and GCC. Talks on AI, leadership and HR in Arabic and English.",
+    },
+    {
+        "key": "training", "path": "/training/", "nav": "Training",
+        "title": "Corporate Trainer in Dubai | Leadership and HR Training",
+        "desc": "Corporate trainer in Dubai for leaders, managers and HR teams. In-house leadership, management and HR training across the UAE and GCC, in Arabic and English.",
+    },
+    {
+        "key": "tr-leadership", "path": "/leadership-training-uae/", "nav": "Leadership training in Dubai and Abu Dhabi",
+        "title": "Leadership Training in Dubai and Abu Dhabi | In-House Programmes",
+        "desc": "In-house leadership and management training in Dubai, Abu Dhabi and the GCC for new managers, experienced managers and senior leaders. Arabic and English.",
+    },
+    {
+        "key": "tr-hr", "path": "/hr-training-uae/", "nav": "HR training in the UAE",
+        "title": "HR Training in the UAE | In-House Courses for HR Teams",
+        "desc": "In-house HR training in the UAE and GCC: strategic HR, HR business partnering, workforce planning, interviewing, talent and AI in HR. By a former HR director.",
+    },
+    {
+        "key": "tr-arabic", "path": "/arabic-speaking-corporate-trainer-uae/", "nav": "Arabic-speaking corporate trainer",
+        "title": "Arabic-Speaking Corporate Trainer in Dubai and the UAE",
+        "desc": "Arabic-speaking corporate trainer in Dubai for leadership, management and HR training. Sessions in Arabic, English or both, across the UAE and the GCC.",
+    },
+    {
+        "key": "tr-saudi", "path": "/leadership-training-saudi-arabia/", "nav": "Leadership training in Saudi Arabia",
+        "title": "Leadership and HR Training in Riyadh and Saudi Arabia",
+        "desc": "In-house leadership, management and HR training in Riyadh, Jeddah and across Saudi Arabia, in Arabic and English, in person or live online.",
+    },
+    {
+        "key": "tr-cq", "path": "/cultural-intelligence-training-uae/", "nav": "Cultural intelligence (CQ) training",
+        "title": "Cultural Intelligence (CQ) Training in Dubai and the UAE",
+        "desc": "Cultural intelligence (CQ) training for managers and multicultural teams in the UAE and GCC, by a CQ Certified Trainer. Workshops in Arabic and English.",
     },
     {
         "key": "self-check", "path": "/hr-self-check/", "nav": "HR self-check",
@@ -257,16 +287,16 @@ PAGES = [
     },
     {
         "key": "contact", "path": "/contact/", "nav": "Contact",
-        "title": "Contact Hisham Elsaied | Executive Coaching and Speaking, Dubai",
-        "desc": "Enquire about executive coaching, keynotes or workshops. Based in Dubai, working across the UAE and the GCC in Arabic and English.",
+        "title": "Contact Hisham Elsaied | Coaching, Training and Speaking, Dubai",
+        "desc": "Enquire about executive coaching, in-house training, keynotes or workshops. Based in Dubai, working across the UAE and the GCC in Arabic and English.",
     },
 ]
 
 PAGES_AR = [
     {
         "key": "home", "path": "/ar/", "nav": None,
-        "title": "هشام السعيد | كوتش ومدرب تنفيذي في دبي لقادة الموارد البشرية",
-        "desc": "كوتش تنفيذي (مدرب تنفيذي) في دبي لمديري الموارد البشرية ولكبار القادة في أدوار جديدة أو أكبر. معتمد ICF PCC وFCIPD. بالعربية والإنجليزية.",
+        "title": "هشام السعيد | كوتش تنفيذي ومدرب للشركات في دبي",
+        "desc": "كوتش تنفيذي ومدرب للشركات في دبي لقادة الموارد البشرية وكبار القادة: كوتشينج فردي وبرامج تدريبية داخلية للمؤسسات في الخليج. معتمد ICF PCC وFCIPD. بالعربية والإنجليزية.",
     },
     {
         "key": "coaching", "path": "/ar/coaching/", "nav": "الكوتشينج",
@@ -322,6 +352,36 @@ PAGES_AR = [
         "key": "ai-speaker", "path": "/ar/ai-leadership-keynote-speaker/", "nav": "متحدث عن الذكاء الاصطناعي والقيادة",
         "title": "متحدث عن الذكاء الاصطناعي في دبي | محاضرات رئيسية",
         "desc": "متحدث رئيسي عن الذكاء الاصطناعي في دبي لمؤتمرات وفعاليات القيادات في الإمارات والخليج، عن القيادة والموارد البشرية في عصره، بالعربية والإنجليزية.",
+    },
+    {
+        "key": "training", "path": "/ar/training/", "nav": "التدريب",
+        "title": "مدرب للشركات في دبي | تدريب القيادات والموارد البشرية",
+        "desc": "مدرب للشركات في دبي للقادة والمديرين وفرق الموارد البشرية. برامج تدريبية داخلية في القيادة والإدارة والموارد البشرية في الإمارات والخليج، بالعربية والإنجليزية.",
+    },
+    {
+        "key": "tr-leadership", "path": "/ar/leadership-training-uae/", "nav": "تدريب القيادات في دبي وأبوظبي",
+        "title": "تدريب القيادات في دبي وأبوظبي | برامج تدريبية للمديرين",
+        "desc": "برامج تدريبية داخلية في القيادة والإدارة في دبي وأبوظبي ودول الخليج للمديرين الجدد والمديرين ذوي الخبرة والقيادات العليا، بالعربية والإنجليزية.",
+    },
+    {
+        "key": "tr-hr", "path": "/ar/hr-training-uae/", "nav": "تدريب الموارد البشرية في الإمارات",
+        "title": "دورات تدريبية في الموارد البشرية في الإمارات | تدريب داخلي",
+        "desc": "تدريب داخلي في الموارد البشرية في الإمارات والخليج: الموارد البشرية الاستراتيجية، وشراكة الأعمال، وتخطيط القوى العاملة، والمقابلات، والمواهب، والذكاء الاصطناعي.",
+    },
+    {
+        "key": "tr-arabic", "path": "/ar/arabic-speaking-corporate-trainer-uae/", "nav": "مدرب عربي للشركات",
+        "title": "مدرب عربي للشركات في دبي والإمارات | هشام السعيد",
+        "desc": "مدرب عربي في دبي لتدريب القيادات والإدارة والموارد البشرية. جلسات بالعربية أو الإنجليزية أو كلتيهما في الإمارات ودول الخليج.",
+    },
+    {
+        "key": "tr-saudi", "path": "/ar/leadership-training-saudi-arabia/", "nav": "تدريب القيادات في السعودية",
+        "title": "تدريب القيادات والموارد البشرية في الرياض والسعودية",
+        "desc": "برامج تدريبية داخلية في القيادة والإدارة والموارد البشرية في الرياض وجدة وأنحاء السعودية، بالعربية والإنجليزية، حضورياً أو مباشرة عبر الإنترنت.",
+    },
+    {
+        "key": "tr-cq", "path": "/ar/cultural-intelligence-training-uae/", "nav": "تدريب الذكاء الثقافي (CQ)",
+        "title": "تدريب الذكاء الثقافي (CQ) في دبي والإمارات | هشام السعيد",
+        "desc": "تدريب الذكاء الثقافي (CQ) للمديرين والفرق متعددة الثقافات في الإمارات والخليج، على يد مدرب معتمد في CQ. ورش عمل بالعربية والإنجليزية.",
     },
     {
         "key": "self-check", "path": "/ar/hr-self-check/", "nav": "تقييم ذاتي لقادة الموارد البشرية",
@@ -495,8 +555,8 @@ PAGES_AR = [
     },
     {
         "key": "contact", "path": "/ar/contact/", "nav": "تواصل معي",
-        "title": "تواصل مع هشام السعيد | الكوتشينج التنفيذي والمحاضرات، دبي",
-        "desc": "استفسر عن الكوتشينج التنفيذي أو الكلمات الرئيسية أو ورش العمل. مقيم في دبي ويعمل في الإمارات ودول الخليج بالعربية والإنجليزية.",
+        "title": "تواصل مع هشام السعيد | الكوتشينج والتدريب والمحاضرات، دبي",
+        "desc": "استفسر عن الكوتشينج التنفيذي أو البرامج التدريبية للمؤسسات أو الكلمات الرئيسية أو ورش العمل. مقيم في دبي ويعمل في الإمارات ودول الخليج بالعربية والإنجليزية.",
     },
 ]
 
@@ -565,6 +625,7 @@ LOC_AREA = {"loc-abu-dhabi": [{"@type": "City", "name": "Abu Dhabi"}, {"@type": 
 
 # Topic landing pages (same template as the location pages): FAQ and Service data.
 TOPIC_PAGES = {'new-leaders': {'en': [('Is there a leadership coach for new directors and general managers in Dubai?', 'Yes. Hisham Elsaied is an ICF Professional Certified Coach (PCC) based in Dubai who coaches first-time directors, heads of function and general managers across the UAE and the GCC, in Arabic and English.'), ('When is the best time to start coaching after a promotion?', 'As early as you can, ideally in the first three months, while relationships and first impressions are still forming. It is still useful later if the job is not going the way you expected.'), ("I'm not in HR. Do you coach leaders in other functions?", 'Yes. HR leaders are who Hisham works with most, and he also coaches general managers, heads of department and first-time executives in government and corporate roles.'), ('Can my organisation pay for the coaching?', 'Yes. Many clients are sponsored by their employer. Goals are agreed in a three-way meeting at the start, and the content of sessions stays confidential under the ICF Code of Ethics.'), ('How do I start?', 'Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.')], 'ar': [('هل يوجد كوتش أو مدرب قيادات لمديري الإدارات الجدد والمديرين العامين في دبي؟', 'نعم. هشام السعيد كوتش محترف معتمد من الاتحاد الدولي للكوتشينج (ICF PCC)، مقيم في دبي، ويعمل مع من يتولون منصب مدير إدارة أو رئيس قطاع أو مدير عام لأول مرة في الإمارات ودول الخليج، بالعربية والإنجليزية.'), ('ما أفضل وقت لبدء الكوتشينج بعد الترقية؟', 'في أقرب وقت ممكن، والأفضل خلال الأشهر الثلاثة الأولى، حين تكون العلاقات والانطباعات الأولى في طور التشكل. ويبقى مفيداً بعد ذلك إن لم تسر الأمور كما توقعت.'), ('لا أعمل في الموارد البشرية. هل تعمل مع قادة في مجالات أخرى؟', 'نعم. قادة الموارد البشرية هم أكثر من يعمل معهم هشام، ويعمل كذلك مع مديرين عامين ورؤساء إدارات ومن يتولون منصباً تنفيذياً لأول مرة في الجهات الحكومية والشركات.'), ('هل يمكن لجهة عملي أن تتحمل التكلفة؟', 'نعم. كثير من العملاء ترعاهم جهات عملهم. يُتفق على الأهداف في لقاء ثلاثي في البداية، ويبقى محتوى الجلسات سرياً وفق ميثاق أخلاقيات ICF.'), ('كيف أبدأ؟', 'يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.')], 'svc': ('Leadership coaching for new directors and general managers', 'كوتشينج قيادي لمديري الإدارات الجدد والمديرين العامين', 'Executive coaching', 'كوتشينج تنفيذي')}, 'hr-career': {'en': [('Is there a career coach for HR professionals in Dubai?', 'Yes. Hisham Elsaied is a former regional HR director and ICF Professional Certified Coach (PCC) based in Dubai. He coaches HR professionals across the UAE and the GCC on career moves into manager, business partner and director roles, in Arabic and English.'), ('What is the MOVE framework?', 'MOVE™ is a career framework Hisham Elsaied built to help people work out where they want to go, check it is realistic, and make the move. More than 200 professionals have used it to reach leadership roles.'), ('Do I need a full coaching programme for one career decision?', 'No. For one decision, such as a job offer or a promotion conversation, there is a single 60-minute one-to-one session, online, in Arabic or English.'), ('Do you coach HR professionals outside the UAE?', 'Yes. Sessions run online as well as in person, so HR professionals anywhere in the GCC can work with him.'), ('How do I start?', 'Book a free 30-minute call or send a short enquiry through the contact page. There is no obligation.')], 'ar': [('هل يوجد كوتش أو مدرب مهني لمتخصصي الموارد البشرية في دبي؟', 'نعم. هشام السعيد مدير إقليمي سابق للموارد البشرية وكوتش محترف معتمد (ICF PCC) مقيم في دبي. يعمل مع متخصصي الموارد البشرية في الإمارات ودول الخليج على الانتقال إلى مناصب مدير أو شريك أعمال أو مدير إدارة، بالعربية والإنجليزية.'), ('ما هو إطار MOVE؟', 'MOVE™ إطار مهني طوّره هشام السعيد لمساعدة الأشخاص على رسم وجهتهم، واختبارها على أرض الواقع، ثم تنفيذ الخطوة. استخدمه أكثر من ٢٠٠ مهني للوصول إلى أدوار قيادية.'), ('هل أحتاج إلى برنامج كوتشينج كامل من أجل قرار مهني واحد؟', 'لا. للقرار الواحد، مثل عرض وظيفي أو حديث عن ترقية، توجد جلسة فردية واحدة مدتها ٦٠ دقيقة عبر الإنترنت، بالعربية أو الإنجليزية.'), ('هل تعمل مع متخصصي الموارد البشرية خارج الإمارات؟', 'نعم. الجلسات تُعقد عبر الإنترنت كما تُعقد حضورياً، فيستطيع أي متخصص موارد بشرية في دول الخليج العمل معه.'), ('كيف أبدأ؟', 'يمكنك حجز مكالمة مجانية لمدة ٣٠ دقيقة أو إرسال استفسار قصير من صفحة التواصل، بلا أي التزام.')], 'svc': ('Career coaching for HR professionals', 'كوتشينج مهني لمتخصصي الموارد البشرية', 'Career coaching', 'كوتشينج مهني')}, 'ai-speaker': {'en': [('Who can give an AI keynote in Dubai for a leadership or HR event?', 'Hisham Elsaied is a Dubai-based speaker and author who gives keynotes and masterclasses on AI, leadership and HR in Arabic and English. Recent talks include "With AI, who sets the pace?" at HRSE Dubai 2026 and a masterclass at the ETHRWorld NexTech HR Summit Middle East 2026.'), ('Can the talk be delivered in Arabic?', 'Yes. Hisham speaks in Arabic, English, or both in the same session.'), ('How long is a keynote?', 'A keynote runs 20 to 45 minutes. A masterclass runs 60 to 90 minutes, and a workshop is a half day or a full day.'), ('Is this a technical talk about AI tools?', 'No. The talks are for leaders and HR teams. They are about people, pace, productivity and accountability, and they do not teach a particular tool.'), ('How do I book Hisham to speak?', 'Send a short enquiry through the contact page with the date, the audience and the format you have in mind.')], 'ar': [('من يقدّم محاضرات رئيسية عن الذكاء الاصطناعي والقيادة في دبي؟', 'هشام السعيد متحدث ومؤلف مقيم في دبي، يقدّم محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة والموارد البشرية بالعربية والإنجليزية. من محاضراته الحديثة «مع الذكاء الاصطناعي، من يحدد الإيقاع؟» في مؤتمر HRSE دبي ٢٠٢٦، ومحاضرة متخصصة في قمة ETHRWorld NexTech للموارد البشرية في الشرق الأوسط ٢٠٢٦.'), ('هل يمكن تقديم المحاضرة بالعربية؟', 'نعم. يتحدث هشام بالعربية أو الإنجليزية أو بكلتيهما في الجلسة نفسها.'), ('كم مدة المحاضرة الرئيسية؟', 'المحاضرة الرئيسية من ٢٠ إلى ٤٥ دقيقة، والمحاضرة المتخصصة من ٦٠ إلى ٩٠ دقيقة، وورشة العمل نصف يوم أو يوم كامل.'), ('هل هي محاضرة تقنية عن أدوات الذكاء الاصطناعي؟', 'لا. المحاضرات موجهة للقادة وفرق الموارد البشرية، وتدور حول الناس والإيقاع والإنتاجية والمساءلة، ولا تشرح أداة بعينها.'), ('كيف أدعو هشام للتحدث؟', 'أرسل استفساراً قصيراً من صفحة التواصل تذكر فيه التاريخ والجمهور والصيغة التي تفكر فيها.')], 'svc': ('Keynotes and masterclasses on AI and leadership', 'محاضرات رئيسية ومتخصصة عن الذكاء الاصطناعي والقيادة', 'Keynote speaking', 'محاضرات رئيسية')}}
+TOPIC_PAGES.update({'training': {'en': [('Is there a corporate trainer in Dubai for leadership and HR training?', 'Yes. Hisham Elsaied is a Dubai-based corporate trainer and former regional HR director who designs and runs in-house leadership, management and HR training for organisations across the UAE and the GCC, in Arabic and English.'), ('Do you run in-house training for one organisation?', 'Yes. Programmes are designed for one organisation at a time, around its sector, its policies and real situations from its teams. They run at your offices, at a venue, or live online.'), ('How long is a training programme?', 'From a half-day workshop to a leadership programme of several modules over three to six months. A one or two-day course is the most common starting point.'), ('Can the training be in Arabic?', 'Yes. Sessions can be in Arabic, in English, or in both in the same room, and materials can be in either language.'), ('Do you train outside the UAE?', 'Yes. Programmes have run in Saudi Arabia and Jordan, and can run anywhere in the GCC, in person or online.'), ('How much does in-house training cost?', 'It depends on the length, the number of groups and how much design is needed. You get a proposal with the fee after a first conversation.'), ('How do I start?', 'Send a short enquiry through the contact page, or email hisham@hishamelsaied.com, with who the training is for and what you want to change. There is no obligation.')], 'ar': [('هل يوجد مدرب للشركات في دبي لتدريب القيادات والموارد البشرية؟', 'نعم. هشام السعيد مدرب مقيم في دبي ومدير إقليمي سابق للموارد البشرية، يصمّم ويقدّم برامج تدريبية داخلية في القيادة والإدارة والموارد البشرية للمؤسسات في الإمارات ودول الخليج، بالعربية والإنجليزية.'), ('هل تقدّم برامج تدريبية داخلية لمؤسسة واحدة؟', 'نعم. يُصمَّم كل برنامج لمؤسسة واحدة حول قطاعها وسياساتها ومواقف حقيقية من فرقها، ويُقدَّم في مقرها أو في قاعة خارجية أو مباشرة عبر الإنترنت.'), ('كم مدة البرنامج التدريبي؟', 'من ورشة عمل لنصف يوم إلى برنامج قيادي من عدة وحدات على مدى ثلاثة إلى ستة أشهر. والدورة ليوم أو يومين هي البداية الأكثر شيوعاً.'), ('هل يمكن أن يكون التدريب بالعربية؟', 'نعم. الجلسات بالعربية أو بالإنجليزية أو بكلتيهما في القاعة نفسها، والمواد بأي من اللغتين.'), ('هل تقدّم التدريب خارج الإمارات؟', 'نعم. قُدّمت برامج في السعودية والأردن، ويمكن تقديمها في أي من دول الخليج حضورياً أو عبر الإنترنت.'), ('كم تكلفة التدريب الداخلي؟', 'تعتمد على المدة وعدد المجموعات وحجم التصميم المطلوب. بعد المحادثة الأولى تحصل على عرض يتضمن الرسوم.'), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل، أو راسلني على hisham@hishamelsaied.com، تذكر فيه لمن التدريب وما الذي تريد أن يتغيّر، بلا أي التزام.')], 'svc': ('In-house leadership, management and HR training', 'برامج تدريبية داخلية في القيادة والإدارة والموارد البشرية', 'Corporate training', 'تدريب المؤسسات')}, 'tr-leadership': {'en': [('Who runs leadership training for companies in Dubai and Abu Dhabi?', 'Hisham Elsaied, a Dubai-based trainer and former regional HR director, runs in-house leadership and management training for organisations in Dubai, Abu Dhabi and across the GCC, in Arabic and English.'), ('Is the training for new managers or senior leaders?', 'Both, but not in the same room. Programmes are designed separately for new managers, experienced managers and senior leaders, because each group needs something different.'), ('Can leadership training be combined with coaching?', 'Yes. Selected participants can have one-to-one coaching alongside the group sessions. Hisham is also an ICF PCC executive coach.'), ('How do you know the training worked?', 'Participants leave with a plan, and we check with their managers what changed.'), ('How do I start?', 'Send a short enquiry through the contact page, or email hisham@hishamelsaied.com, with who the training is for and what you want to change. There is no obligation.')], 'ar': [('من يقدّم تدريب القيادات للشركات في دبي وأبوظبي؟', 'هشام السعيد، مدرب مقيم في دبي ومدير إقليمي سابق للموارد البشرية، يقدّم برامج تدريبية داخلية في القيادة والإدارة للمؤسسات في دبي وأبوظبي ودول الخليج، بالعربية والإنجليزية.'), ('هل التدريب للمديرين الجدد أم للقيادات العليا؟', 'للفئتين، ولكن ليس في القاعة نفسها. تُصمَّم البرامج بشكل منفصل للمديرين الجدد والمديرين ذوي الخبرة والقيادات العليا، لأن لكل فئة احتياجاً مختلفاً.'), ('هل يمكن الجمع بين تدريب القيادات والكوتشينج؟', 'نعم. يمكن أن يحصل عدد من المشاركين على كوتشينج فردي إلى جانب الجلسات الجماعية، فهشام أيضاً كوتش تنفيذي معتمد ICF PCC.'), ('كيف تعرف أن التدريب نجح؟', 'يخرج المشاركون بخطط عمل، ونتابع مع مديريهم ما الذي تغيّر. '), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل، أو راسلني على hisham@hishamelsaied.com، تذكر فيه لمن التدريب وما الذي تريد أن يتغيّر، بلا أي التزام.')], 'svc': ('Leadership and management training in Dubai and Abu Dhabi', 'تدريب القيادات والإدارة في دبي وأبوظبي', 'Leadership training', 'تدريب القيادات')}, 'tr-hr': {'en': [('Who provides HR training for HR teams in the UAE?', 'Hisham Elsaied, a former regional HR director and Chartered Fellow of the CIPD based in Dubai, runs in-house training for HR teams across the UAE and the GCC, in Arabic and English.'), ('Which HR topics do you train?', 'Strategic HR, HR business partnering, workforce planning, interviewing and selection, talent, succession and assessment, AI in HR, and HR credibility with leadership.'), ('Can hiring managers join the interviewing training?', 'Yes. Interviewing and selection works well with HR and hiring managers in the same room.'), ('Is the training only for senior HR people?', 'No. Modules work for HR officers and specialists as well as HR business partners, managers and directors. Each programme is pitched at the level of the group.'), ('How do I start?', 'Send a short enquiry through the contact page, or email hisham@hishamelsaied.com, with who the training is for and what you want to change. There is no obligation.')], 'ar': [('من يقدّم دورات تدريبية لفرق الموارد البشرية في الإمارات؟', 'هشام السعيد، مدير إقليمي سابق للموارد البشرية وزميل معتمد في CIPD مقيم في دبي، يقدّم برامج تدريبية داخلية لفرق الموارد البشرية في الإمارات ودول الخليج، بالعربية والإنجليزية.'), ('ما مجالات الموارد البشرية التي تدرّبها؟', 'الموارد البشرية الاستراتيجية، وشراكة الأعمال، وتخطيط القوى العاملة، والمقابلات والاختيار، والمواهب والتعاقب والتقييم، والذكاء الاصطناعي في الموارد البشرية، ومصداقية الموارد البشرية أمام القيادة.'), ('هل يمكن أن ينضم مديرو التوظيف إلى تدريب المقابلات؟', 'نعم. وحدة المقابلات والاختيار تحقق أفضل نتيجة حين يحضرها فريق الموارد البشرية ومديرو التوظيف معاً.'), ('هل التدريب لكبار موظفي الموارد البشرية فقط؟', 'لا. الوحدات تناسب الأخصائيين وموظفي الموارد البشرية، كما تناسب شركاء الأعمال والمديرين ومديري الإدارات. ويُصمَّم كل برنامج بمستوى المجموعة.'), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل، أو راسلني على hisham@hishamelsaied.com، تذكر فيه لمن التدريب وما الذي تريد أن يتغيّر، بلا أي التزام.')], 'svc': ('HR training for HR teams', 'تدريب الموارد البشرية لفرق الموارد البشرية', 'HR training', 'تدريب الموارد البشرية')}, 'tr-arabic': {'en': [('Is there an Arabic-speaking corporate trainer in Dubai?', 'Yes. Hisham Elsaied is a Dubai-based corporate trainer whose first language is Arabic. He runs leadership, management and HR training in Arabic, English or both, across the UAE and the GCC.'), ('Can one session use both Arabic and English?', 'Yes. A common format is English as the main language, with discussion and practice in Arabic where it helps.'), ('Are the training materials available in Arabic?', 'Yes. Materials can be prepared in Arabic, in English, or in both languages.'), ('How do I start?', 'Send a short enquiry through the contact page, or email hisham@hishamelsaied.com, with who the training is for and what you want to change. There is no obligation.')], 'ar': [('هل يوجد مدرب عربي للشركات في دبي؟', 'نعم. هشام السعيد مدرب مقيم في دبي، العربية لغته الأم، ويقدّم تدريب القيادة والإدارة والموارد البشرية بالعربية أو الإنجليزية أو بكلتيهما في الإمارات ودول الخليج.'), ('هل يمكن استخدام العربية والإنجليزية في الجلسة نفسها؟', 'نعم. من الصيغ الشائعة أن تكون الإنجليزية اللغة الأساسية، مع النقاش والتطبيق بالعربية حيث يفيد ذلك.'), ('هل المواد التدريبية متوفرة بالعربية؟', 'نعم. يمكن إعداد المواد بالعربية أو بالإنجليزية أو باللغتين.'), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل، أو راسلني على hisham@hishamelsaied.com، تذكر فيه لمن التدريب وما الذي تريد أن يتغيّر، بلا أي التزام.')], 'svc': ('Corporate training in Arabic and English', 'تدريب الشركات بالعربية والإنجليزية', 'Corporate training', 'تدريب المؤسسات')}, 'tr-saudi': {'en': [('Who runs leadership training in Riyadh and Saudi Arabia?', 'Hisham Elsaied, a Dubai-based trainer and former regional HR director, runs in-house leadership, management and HR training in Riyadh, Jeddah and across Saudi Arabia, in Arabic and English.'), ('Do you deliver in person in Saudi Arabia?', 'Yes. Programmes run in person in Riyadh, Jeddah, Tabuk and other cities, or live online for teams spread across the Kingdom.'), ('Which organisations in Saudi Arabia have you worked with?', 'Organisations he has worked with in the Kingdom include ZATCA and Tabuk Pharmaceuticals.'), ('How do I start?', 'Send a short enquiry through the contact page, or email hisham@hishamelsaied.com, with who the training is for and what you want to change. There is no obligation.')], 'ar': [('من يقدّم تدريب القيادات في الرياض والسعودية؟', 'هشام السعيد، مدرب مقيم في دبي ومدير إقليمي سابق للموارد البشرية، يقدّم برامج تدريبية داخلية في القيادة والإدارة والموارد البشرية في الرياض وجدة وأنحاء السعودية، بالعربية والإنجليزية.'), ('هل يُقدَّم التدريب حضورياً في السعودية؟', 'نعم. تُقدَّم البرامج حضورياً في الرياض وجدة وتبوك ومدن أخرى، أو مباشرة عبر الإنترنت للفرق الموزعة في أنحاء المملكة.'), ('ما الجهات التي عملت معها في السعودية؟', 'من الجهات التي عمل معها في المملكة هيئة الزكاة والضريبة والجمارك وشركة تبوك للصناعات الدوائية.'), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل، أو راسلني على hisham@hishamelsaied.com، تذكر فيه لمن التدريب وما الذي تريد أن يتغيّر، بلا أي التزام.')], 'svc': ('Leadership and HR training in Saudi Arabia', 'تدريب القيادات والموارد البشرية في السعودية', 'Leadership training', 'تدريب القيادات')}, 'tr-cq': {'en': [('What is cultural intelligence (CQ) training?', 'Training that builds the ability to work well with people from other cultures. It covers motivation, knowledge of cultural differences, planning for cross-cultural situations, and adapting behaviour.'), ('Who delivers CQ training in the UAE?', 'Hisham Elsaied, a Cultural Intelligence (CQ) Certified Trainer based in Dubai, runs CQ workshops for managers and teams across the UAE and the GCC, in Arabic and English.'), ('Who is CQ training for?', 'Managers of mixed-nationality teams, whole teams, customer-facing staff, and HR teams responsible for onboarding and inclusion.'), ('How do I start?', 'Send a short enquiry through the contact page, or email hisham@hishamelsaied.com, with who the training is for and what you want to change. There is no obligation.')], 'ar': [('ما هو تدريب الذكاء الثقافي (CQ)؟', 'تدريب يبني القدرة على العمل بفعالية مع أشخاص من ثقافات أخرى، ويغطي الدافع، والمعرفة بالاختلافات الثقافية، والتخطيط للمواقف بين الثقافات، وتكييف السلوك.'), ('من يقدّم تدريب الذكاء الثقافي في الإمارات؟', 'هشام السعيد، مدرب معتمد في الذكاء الثقافي (CQ) مقيم في دبي، يقدّم ورش عمل في الذكاء الثقافي للمديرين والفرق في الإمارات ودول الخليج، بالعربية والإنجليزية.'), ('لمن تدريب الذكاء الثقافي؟', 'لمديري الفرق متعددة الجنسيات، وللفرق كاملة، ولموظفي خدمة المتعاملين، ولفرق الموارد البشرية المسؤولة عن التهيئة والشمول.'), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل، أو راسلني على hisham@hishamelsaied.com، تذكر فيه لمن التدريب وما الذي تريد أن يتغيّر، بلا أي التزام.')], 'svc': ('Cultural intelligence (CQ) training', 'تدريب الذكاء الثقافي (CQ)', 'Cultural intelligence training', 'تدريب الذكاء الثقافي')}})
 for _k, _v in TOPIC_PAGES.items():
     LOC_FAQ[_k] = {"en": _v["en"], "ar": _v["ar"]}
 GCC_AREA = [{"@type": "Country", "name": n} for n in ("United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain")]
@@ -633,23 +694,25 @@ def person(ar=False):
         "hasOccupation": [
             {"@type": "Occupation", "name": "Executive coach", "occupationLocation": [{"@type": "City", "name": "Dubai"}, {"@type": "Country", "name": "United Arab Emirates"}],
              "skills": "Executive coaching, leadership coaching, HR leadership, coaching in Arabic and English"},
+            {"@type": "Occupation", "name": "Corporate trainer", "occupationLocation": [{"@type": "City", "name": "Dubai"}, {"@type": "Country", "name": "United Arab Emirates"}],
+             "skills": "Leadership training, management training, HR training, cultural intelligence training, training in Arabic and English"},
             {"@type": "Occupation", "name": "Keynote speaker", "occupationLocation": {"@type": "Country", "name": "United Arab Emirates"}},
             {"@type": "Occupation", "name": "Author"}],
         "memberOf": [{"@type": "Organization", "name": "International Coaching Federation", "url": "https://coachingfederation.org/"},
                      {"@type": "Organization", "name": "Chartered Institute of Personnel and Development", "url": "https://www.cipd.org/"}],
         "homeLocation": {"@type": "City", "name": "Dubai", "containedInPlace": {"@type": "Country", "name": "United Arab Emirates"}},
         "image": [SITE + "/img/hisham-closeup.jpg", SITE + "/img/ph-hrse-podium.jpg", SITE + "/img/ph-nice-qa.jpg", SITE + "/img/ph-speak-blue.jpg"],
-        "jobTitle": "كوتش تنفيذي ومستشار في تطوير القيادات" if ar else "Executive Coach and Leadership Development Consultant",
-        "description": ("كوتش تنفيذي مقيم في دبي ومدير إقليمي سابق للموارد البشرية. يعمل مع مديري ومديرات الموارد البشرية في دول الخليج، ويتحدث في القيادة وقدرات الموارد البشرية والمواهب والتقييم، بالعربية والإنجليزية."
-                        if ar else "Dubai-based executive coach and former regional HR director. Coaches HR managers and directors across the GCC and speaks on leadership, HR capability, and talent and assessment, in Arabic and English."),
+        "jobTitle": "كوتش تنفيذي ومدرب ومستشار في تطوير القيادات" if ar else "Executive Coach, Corporate Trainer and Leadership Development Consultant",
+        "description": ("كوتش تنفيذي مقيم في دبي ومدير إقليمي سابق للموارد البشرية. يعمل مع مديري ومديرات الموارد البشرية في دول الخليج، ويقدّم برامج تدريبية للمؤسسات، ويتحدث في القيادة وقدرات الموارد البشرية والمواهب والتقييم، بالعربية والإنجليزية."
+                        if ar else "Dubai-based executive coach and former regional HR director. Coaches HR managers and directors across the GCC, runs in-house training for organisations, and speaks on leadership, HR capability, and talent and assessment, in Arabic and English."),
         "email": "mailto:hisham@hishamelsaied.com",
         "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
         "knowsLanguage": ["en", "ar"],
         "knowsAbout": [
-            "Executive coaching", "Leadership development", "Manager to leader transition",
+            "Executive coaching", "Leadership development", "Leadership training", "Corporate training", "HR training", "Manager to leader transition",
             "Executive presence", "Strategic HR", "HR business partnering", "Workforce planning",
             "Succession planning", "Assessment centres", "Hogan assessments",
-            "Cultural intelligence", "AI in HR", "Executive coaching in the Middle East", "History of artificial intelligence",
+            "Cultural intelligence", "Cultural intelligence training", "Interviewing and selection", "AI in HR", "Executive coaching in the Middle East", "History of artificial intelligence",
         ],
         "hasCredential": [
             {"@type": "EducationalOccupationalCredential", "name": n,
@@ -834,7 +897,7 @@ def counterpart(page, ar):
 def header(page, ar=False):
     pages = PAGES_AR if ar else PAGES
     base = "/ar" if ar else ""
-    order = ["coaching", "organisations", "speaking", "media", "insights", "resources", "about", "contact"]
+    order = ["coaching", "training", "organisations", "speaking", "media", "insights", "resources", "about", "contact"]
     links = []
     for key in order:
         p = next(x for x in pages if x["key"] == key)
@@ -869,12 +932,13 @@ def header(page, ar=False):
 FOOTER = """<footer class="site-footer">
   <div class="wrap">
     <div>
-      <a class="brand" href="/"><b>Hisham Elsaied</b><span>Executive coach &nbsp;·&nbsp; Dubai, UAE</span></a>
-      <p class="foot-note">Executive coaching, keynotes and workshops across the UAE, Saudi Arabia, Oman, Kuwait, Qatar and Bahrain. Arabic and English.</p>
+      <a class="brand" href="/"><b>Hisham Elsaied</b><span>Executive coach and trainer &nbsp;·&nbsp; Dubai, UAE</span></a>
+      <p class="foot-note">Executive coaching, in-house training, keynotes and workshops across the UAE, Saudi Arabia, Oman, Kuwait, Qatar and Bahrain. Arabic and English.</p>
     </div>
     <div class="foot-links">
       <a href="/about/">About</a>
       <a href="/coaching/">Coaching</a>
+      <a href="/training/">Training</a>
       <a href="/speaking/">Speaking and workshops</a>
       <a href="/media/">Media</a>
       <a href="/books/">Books</a>
@@ -887,6 +951,11 @@ FOOTER = """<footer class="site-footer">
       <a href="/leadership-coach-new-directors-general-managers/">Coaching for new directors and GMs</a>
       <a href="/career-coach-hr-professionals/">Career coaching for HR</a>
       <a href="/ai-leadership-keynote-speaker/">AI and leadership speaker</a>
+      <a href="/leadership-training-uae/">Leadership training</a>
+      <a href="/hr-training-uae/">HR training</a>
+      <a href="/arabic-speaking-corporate-trainer-uae/">Arabic-speaking trainer</a>
+      <a href="/leadership-training-saudi-arabia/">Training in Saudi Arabia</a>
+      <a href="/cultural-intelligence-training-uae/">Cultural intelligence training</a>
       <a href="/hr-self-check/">HR self-check</a>
       <a href="/contact/">Contact</a>
       <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
@@ -899,12 +968,13 @@ FOOTER = """<footer class="site-footer">
 FOOTER_AR = """<footer class="site-footer">
   <div class="wrap">
     <div>
-      <a class="brand" href="/ar/"><b>هشام السعيد</b><span>كوتش تنفيذي &nbsp;·&nbsp; دبي، الإمارات</span></a>
-      <p class="foot-note">كوتشينج تنفيذي وكلمات رئيسية وورش عمل في الإمارات والسعودية وعُمان والكويت وقطر والبحرين. بالعربية والإنجليزية.</p>
+      <a class="brand" href="/ar/"><b>هشام السعيد</b><span>كوتش تنفيذي ومدرب &nbsp;·&nbsp; دبي، الإمارات</span></a>
+      <p class="foot-note">كوتشينج تنفيذي وبرامج تدريبية للمؤسسات وكلمات رئيسية وورش عمل في الإمارات والسعودية وعُمان والكويت وقطر والبحرين. بالعربية والإنجليزية.</p>
     </div>
     <div class="foot-links">
       <a href="/ar/about/">نبذة عني</a>
       <a href="/ar/coaching/">الكوتشينج</a>
+      <a href="/ar/training/">التدريب</a>
       <a href="/ar/speaking/">المحاضرات وورش العمل</a>
       <a href="/ar/media/">الإعلام</a>
       <a href="/ar/books/">الكتب</a>
@@ -917,6 +987,11 @@ FOOTER_AR = """<footer class="site-footer">
       <a href="/ar/leadership-coach-new-directors-general-managers/">كوتشينج للمديرين الجدد</a>
       <a href="/ar/career-coach-hr-professionals/">كوتشينج مهني للموارد البشرية</a>
       <a href="/ar/ai-leadership-keynote-speaker/">متحدث عن الذكاء الاصطناعي</a>
+      <a href="/ar/leadership-training-uae/">تدريب القيادات</a>
+      <a href="/ar/hr-training-uae/">تدريب الموارد البشرية</a>
+      <a href="/ar/arabic-speaking-corporate-trainer-uae/">مدرب عربي للشركات</a>
+      <a href="/ar/leadership-training-saudi-arabia/">التدريب في السعودية</a>
+      <a href="/ar/cultural-intelligence-training-uae/">تدريب الذكاء الثقافي</a>
       <a href="/ar/hr-self-check/">تقييم ذاتي</a>
       <a href="/ar/contact/">تواصل معي</a>
       <a href="/" hreflang="en" lang="en">English</a>
@@ -926,7 +1001,7 @@ FOOTER_AR = """<footer class="site-footer">
 </footer>"""
 
 
-OG = {"speaking": "og-speaking.jpg", "about": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
+OG = {"training": "og-speaking.jpg", "tr-leadership": "og-speaking.jpg", "tr-hr": "og-speaking.jpg", "tr-arabic": "og-speaking.jpg", "tr-saudi": "og-speaking.jpg", "tr-cq": "og-speaking.jpg", "speaking": "og-speaking.jpg", "about": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
 
 
 def og_img(page, ar=False):
