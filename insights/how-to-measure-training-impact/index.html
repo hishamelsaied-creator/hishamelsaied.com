@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Measure Training Impact: Kirkpatrick's Four Levels in Practice</title>
+<meta name="description" content="A practical way to measure whether training changed behaviour at work, using Kirkpatrick's four levels, manager ratings and a simple three-month check.">
+<meta name="author" content="Hisham Elsaied">
+<link rel="canonical" href="https://hishamelsaied.com/insights/how-to-measure-training-impact/">
+<link rel="alternate" hreflang="en" href="https://hishamelsaied.com/insights/how-to-measure-training-impact/">
+<link rel="alternate" hreflang="ar" href="https://hishamelsaied.com/ar/insights/how-to-measure-training-impact/">
+<link rel="alternate" hreflang="x-default" href="https://hishamelsaied.com/insights/how-to-measure-training-impact/">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hisham Elsaied">
+<meta property="og:title" content="How to Measure Training Impact: Kirkpatrick's Four Levels in Practice">
+<meta property="og:description" content="A practical way to measure whether training changed behaviour at work, using Kirkpatrick's four levels, manager ratings and a simple three-month check.">
+<meta property="og:url" content="https://hishamelsaied.com/insights/how-to-measure-training-impact/">
+<meta property="og:image" content="https://hishamelsaied.com/img/og/how-to-measure-training-impact.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="How to measure training impact | Hisham Elsaied">
+<link rel="alternate" type="application/rss+xml" title="Hisham Elsaied: Insights" href="https://hishamelsaied.com/feed.xml">
+<meta property="og:locale" content="en_AE">
+<meta property="og:locale:alternate" content="ar_AE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Measure Training Impact: Kirkpatrick's Four Levels in Practice">
+<meta name="twitter:description" content="A practical way to measure whether training changed behaviour at work, using Kirkpatrick's four levels, manager ratings and a simple three-month check.">
+<meta name="twitter:image" content="https://hishamelsaied.com/img/og/how-to-measure-training-impact.jpg">
+<meta name="geo.region" content="AE-DU">
+<meta name="geo.placename" content="Dubai">
+<meta name="theme-color" content="#0a1424">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<script>if(location.protocol==="http:"&&location.hostname==="hishamelsaied.com")location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
+<link rel="preload" href="/assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=2174f2a25e">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://hishamelsaied.com/#person",
+   "name": "Hisham Elsaied",
+   "alternateName": [
+    "هشام السعيد",
+    "Hisham El Saied",
+    "Hisham El-Saied",
+    "Hesham Elsaied",
+    "Hesham El Saied"
+   ],
+   "givenName": "Hisham",
+   "familyName": "Elsaied",
+   "url": "https://hishamelsaied.com/",
+   "mainEntityOfPage": "https://hishamelsaied.com/about/",
+   "hasOccupation": [
+    {
+     "@type": "Occupation",
+     "name": "Executive coach",
+     "occupationLocation": [
+      {
+       "@type": "City",
+       "name": "Dubai"
+      },
+      {
+       "@type": "Country",
+       "name": "United Arab Emirates"
+      }
+     ],
+     "skills": "Executive coaching, leadership coaching, HR leadership, coaching in Arabic and English"
+    },
+    {
+     "@type": "Occupation",
+     "name": "Corporate trainer",
+     "occupationLocation": [
+      {
+       "@type": "City",
+       "name": "Dubai"
+      },
+      {
+       "@type": "Country",
+       "name": "United Arab Emirates"
+      }
+     ],
+     "skills": "Leadership training, management training, HR training, cultural intelligence training, training in Arabic and English"
+    },
+    {
+     "@type": "Occupation",
+     "name": "Keynote speaker",
+     "occupationLocation": {
+      "@type": "Country",
+      "name": "United Arab Emirates"
+     }
+    },
+    {
+     "@type": "Occupation",
+     "name": "Author"
+    }
+   ],
+   "memberOf": [
+    {
+     "@type": "Organization",
+     "name": "International Coaching Federation",
+     "url": "https://coachingfederation.org/"
+    },
+    {
+     "@type": "Organization",
+     "name": "Chartered Institute of Personnel and Development",
+     "url": "https://www.cipd.org/"
+    }
+   ],
+   "homeLocation": {
+    "@type": "City",
+    "name": "Dubai",
+    "containedInPlace": {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    }
+   },
+   "image": [
+    "https://hishamelsaied.com/img/hisham-closeup.jpg",
+    "https://hishamelsaied.com/img/ph-hrse-podium.jpg",
+    "https://hishamelsaied.com/img/ph-nice-qa.jpg",
+    "https://hishamelsaied.com/img/ph-speak-blue.jpg"
+   ],
+   "jobTitle": "Executive Coach, Corporate Trainer and Leadership Development Consultant",
+   "description": "Dubai-based executive coach and former regional HR director. Coaches HR managers and directors across the GCC, runs in-house training for organisations, and speaks on leadership, HR capability, and talent and assessment, in Arabic and English.",
+   "email": "mailto:hisham@hishamelsaied.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dubai",
+    "addressCountry": "AE"
+   },
+   "knowsLanguage": [
+    "en",
+    "ar"
+   ],
+   "knowsAbout": [
+    "Executive coaching",
+    "Leadership development",
+    "Leadership training",
+    "Corporate training",
+    "HR training",
+    "Manager to leader transition",
+    "Executive presence",
+    "Strategic HR",
+    "HR business partnering",
+    "Workforce planning",
+    "Succession planning",
+    "Assessment centres",
+    "Hogan assessments",
+    "Cultural intelligence",
+    "Cultural intelligence training",
+    "Interviewing and selection",
+    "AI in HR",
+    "Executive coaching in the Middle East",
+    "History of artificial intelligence"
+   ],
+   "hasCredential": [
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "ICF Professional Certified Coach (PCC)",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "International Coaching Federation"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Chartered Fellow (FCIPD)",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Chartered Institute of Personnel and Development"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Fellow Certified Practitioner (FCPHR)",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Australian HR Institute"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Hogan Certified Assessor",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Hogan Assessments"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "Cultural Intelligence (CQ) Certified Trainer",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Cultural Intelligence Center"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "MBTI Certified Practitioner",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "The Myers-Briggs Company"
+     }
+    }
+   ],
+   "award": [
+    "Top 100 Global Power Leaders in HR, White Page International (2023)",
+    "CIPD award winner",
+    "Top 20 HR Influencers in the UAE 2025 (Favikon)"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/hishamelsaied/",
+    "https://x.com/hishamelsaied",
+    "https://informaconnect.com/hr-summit-expo/speakers/hisham-elsaied-fcipd/"
+   ]
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://hishamelsaied.com/#business",
+   "name": "Hisham Elsaied, Executive Coaching",
+   "alternateName": "هشام السعيد، كوتشينج تنفيذي",
+   "url": "https://hishamelsaied.com/",
+   "image": "https://hishamelsaied.com/img/og-image.jpg",
+   "description": "Executive coaching for HR managers and directors, plus keynotes, masterclasses and workshops for leaders and HR teams. Dubai, UAE and the wider GCC. Arabic and English.",
+   "founder": {
+    "@id": "https://hishamelsaied.com/#person"
+   },
+   "email": "hisham@hishamelsaied.com",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Dubai",
+    "addressCountry": "AE"
+   },
+   "areaServed": [
+    {
+     "@type": "Country",
+     "name": "United Arab Emirates"
+    },
+    {
+     "@type": "Country",
+     "name": "Saudi Arabia"
+    },
+    {
+     "@type": "Country",
+     "name": "Oman"
+    },
+    {
+     "@type": "Country",
+     "name": "Kuwait"
+    },
+    {
+     "@type": "Country",
+     "name": "Qatar"
+    },
+    {
+     "@type": "Country",
+     "name": "Bahrain"
+    }
+   ],
+   "availableLanguage": [
+    "English",
+    "Arabic"
+   ],
+   "knowsAbout": [
+    "Executive coaching",
+    "Leadership training",
+    "HR capability",
+    "Talent assessment",
+    "الكوتشينج التنفيذي",
+    "تدريب القيادات",
+    "الموارد البشرية"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://hishamelsaied.com/#website",
+   "url": "https://hishamelsaied.com/",
+   "name": "Hisham Elsaied",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://hishamelsaied.com/#person"
+   }
+  },
+  {
+   "@type": "Article",
+   "headline": "How to Measure Training Impact: Kirkpatrick's Four Levels in Practice",
+   "description": "A practical way to measure whether training changed behaviour at work, using Kirkpatrick's four levels, manager ratings and a simple three-month check.",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://hishamelsaied.com/#person"
+   },
+   "publisher": {
+    "@id": "https://hishamelsaied.com/#person"
+   },
+   "datePublished": "2026-12-14",
+   "dateModified": "2026-12-14",
+   "isPartOf": {
+    "@id": "https://hishamelsaied.com/#website"
+   },
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://hishamelsaied.com/img/og/how-to-measure-training-impact.jpg",
+    "width": 1200,
+    "height": 630
+   },
+   "mainEntityOfPage": "https://hishamelsaied.com/insights/how-to-measure-training-impact/",
+   "citation": [
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Transfer of training: a meta-analytic review",
+     "url": "https://doi.org/10.1177/0149206309352880",
+     "publisher": {
+      "@type": "Organization",
+      "name": "Journal of Management"
+     }
+    },
+    {
+     "@type": "ScholarlyArticle",
+     "name": "Leadership training design, delivery, and implementation: a meta-analysis",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/28749153/",
+     "publisher": {
+      "@type": "Organization",
+      "name": "Journal of Applied Psychology"
+     }
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What are Kirkpatrick's four levels?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reaction (did participants find it useful), learning (did they gain the knowledge and skills), behaviour (are they doing things differently at work) and results (did that make a difference to the organisation)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you measure behaviour change after training?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Agree a few specific behaviours before the training, ask participants' managers to rate them before and about three months after, and add one or two colleagues where possible."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Are training feedback forms enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. They show whether people liked the session, not whether anything changed at work."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long after training should you measure impact?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check in after about 30 days and measure behaviour again after around three months, when people have had time to apply what they learned."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://hishamelsaied.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How to measure training impact",
+     "item": "https://hishamelsaied.com/insights/how-to-measure-training-impact/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><b>Hisham Elsaied</b><span>FCIPD &nbsp;·&nbsp; ICF PCC</span></a>
+    <a class="btn book-m" href="https://app.cronofy.com/add_to_calendar/scheduling/ZOT6eIZc" target="_blank" rel="noopener">Free call</a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/coaching/">Coaching</a>
+      <a href="/training/">Training</a>
+      <a href="/coaching-for-organisations/">Organisations</a>
+      <a href="/speaking/">Speaking</a>
+      <a href="/media/">Media</a>
+      <a href="/insights/">Insights</a>
+      <a href="/resources/">Resources</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+      <a class="nav-ai" href="/#ask-hisham"><b>Ask Hisham</b><small>AI coach · soon</small></a>
+      <a class="lang" href="/ar/insights/how-to-measure-training-impact/" hreflang="ar" lang="ar">العربية</a>
+      <a class="li" href="https://www.linkedin.com/in/hishamelsaied/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+      <a class="btn" href="https://app.cronofy.com/add_to_calendar/scheduling/ZOT6eIZc" target="_blank" rel="noopener">Book a free call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="dark hero" style="padding-bottom:72px">
+    <div class="wrap stack">
+      <span class="label">Insights &nbsp;·&nbsp; For HR and L&amp;D</span>
+      <h1>How to measure training impact: a practical guide to Kirkpatrick's four levels</h1>
+      <p class="lead">Most organisations measure whether people enjoyed the training. Far fewer check whether anything changed at work. You don't need a big budget to do the second.</p>
+    </div>
+  </section>
+
+  <section class="light">
+    <div class="wrap">
+      <article class="prose">
+        <p class="meta">By Hisham Elsaied, corporate trainer and former regional HR director, Dubai &nbsp;·&nbsp; December 2026</p>
+
+        <p><b>In short:</b> use Kirkpatrick's four levels, reaction, learning, behaviour and results, but plan them backwards. Start with the result the business wants, decide which behaviours would produce it, and agree before the training how you will check those behaviours. Ask managers and colleagues, not just participants, and check again a few months later.</p>
+
+        <h2>The four levels</h2>
+        <p>Donald Kirkpatrick's model is one of the most widely used ways to evaluate training. It looks at four things:</p>
+        <ol>
+          <li><b>Reaction.</b> Did participants find the training useful and engaging?</li>
+          <li><b>Learning.</b> Did they gain the knowledge and skills it aimed to teach?</li>
+          <li><b>Behaviour.</b> Are they doing things differently back at work?</li>
+          <li><b>Results.</b> Did that change make a difference the organisation cares about?</li>
+        </ol>
+        <p>Most organisations stop at level one, the feedback form at the end of the day. It tells you whether people liked the trainer and the venue. It tells you very little about whether the training worked.</p>
+
+        <h2>Plan it backwards</h2>
+        <p>The most useful thing you can do is design the evaluation before the training, starting at level four:</p>
+        <ol>
+          <li><b>Results.</b> What should improve? Fewer escalations, faster hiring decisions, lower turnover in a team, better engagement scores.</li>
+          <li><b>Behaviour.</b> What would managers need to do differently for that to happen? Hold weekly one-to-ones, give feedback within a week, run structured interviews.</li>
+          <li><b>Learning.</b> What do they need to know or practise to do that?</li>
+          <li><b>Reaction.</b> What would tell you early that the training is landing?</li>
+        </ol>
+        <p>Once the behaviours are written down, the training can be designed around them, and you know exactly what to check afterwards.</p>
+
+        <h2>Why the work environment matters as much as the training</h2>
+        <p>Whether training gets used depends heavily on what happens after it. A meta-analysis by Blume and colleagues of 89 studies on training transfer, published in the Journal of Management, looked at what predicts whether people use their training at work. Alongside the participant and the training itself, the work environment, such as support from managers, was one of the predictors. The authors also found that studies measuring everything through the same source, usually the participants themselves, tended to overstate the links.</p>
+        <p>Two practical lessons follow. Involve managers before and after the training. And don't rely only on participants to tell you whether they changed.</p>
+
+        <h2>A simple approach that works</h2>
+        <ol>
+          <li><b>Before:</b> agree three behaviours with the sponsor. Ask each participant's manager to rate them on those behaviours on a simple scale.</li>
+          <li><b>During:</b> each participant writes an action plan for using the training in the next month.</li>
+          <li><b>After 30 days:</b> a short check-in between participant and manager about the plan.</li>
+          <li><b>After three months:</b> the manager, and ideally one or two colleagues, rate the same behaviours again.</li>
+          <li><b>Where you can:</b> look at one business measure linked to the behaviours, such as team turnover or time to hire.</li>
+        </ol>
+        <p>This costs very little and gives you something real to report to leadership. It also tells you whether to run the programme again as it is, change it, or stop.</p>
+
+        <h2>Common mistakes</h2>
+        <ul>
+          <li>Treating satisfaction scores as proof of impact.</li>
+          <li>Deciding how to measure only after the training has finished.</li>
+          <li>Asking participants alone whether they changed.</li>
+          <li>Measuring once, the day after, when nothing has had time to change.</li>
+          <li>Promising leadership a financial return you can't show.</li>
+        </ul>
+
+        <p>See also <a href="/insights/does-leadership-training-work/">what the research says about leadership training</a> and <a href="/insights/how-to-choose-a-corporate-trainer-uae/">how to choose a corporate trainer</a>.</p>
+
+        <h2>Common questions</h2>
+        <div class="art-faq">
+        <details open><summary>What are Kirkpatrick&#x27;s four levels?</summary><p>Reaction (did participants find it useful), learning (did they gain the knowledge and skills), behaviour (are they doing things differently at work) and results (did that make a difference to the organisation).</p></details>
+        <details><summary>How do you measure behaviour change after training?</summary><p>Agree a few specific behaviours before the training, ask participants&#x27; managers to rate them before and about three months after, and add one or two colleagues where possible.</p></details>
+        <details><summary>Are training feedback forms enough?</summary><p>No. They show whether people liked the session, not whether anything changed at work.</p></details>
+        <details><summary>How long after training should you measure impact?</summary><p>Check in after about 30 days and measure behaviour again after around three months, when people have had time to apply what they learned.</p></details>
+        </div>
+
+        <div class="x-toolbox x-related"><span class="label">Keep reading</span><a href="/insights/coaching-mentoring-or-training/"><b>Coaching, mentoring or training: which do you need?</b><span>They're often mixed up and bought for the wrong reason. A simple way to tell which one fits.</span></a><a href="/insights/leading-multicultural-teams-uae/"><b>Leading multicultural teams in the UAE</b><span>What cultural intelligence research shows, where teams trip, and six moves for this month.</span></a><a href="/insights/why-feedback-backfires/"><b>Why a third of feedback makes performance worse</b><span>The research most managers haven't heard of, and five checks before you give feedback.</span></a></div>
+
+        <p class="note">I build evaluation into every <a href="/training/">training programme I design</a> for organisations in the UAE and the GCC. <a href="/contact/">Tell me what you're planning</a> or email <a href="mailto:hisham@hishamelsaied.com">hisham@hishamelsaied.com</a>.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><b>Hisham Elsaied</b><span>Executive coach and trainer &nbsp;·&nbsp; Dubai, UAE</span></a>
+      <p class="foot-note">Executive coaching, in-house training, keynotes and workshops across the UAE, Saudi Arabia, Oman, Kuwait, Qatar and Bahrain. Arabic and English.</p>
+    </div>
+    <div class="foot-links">
+      <a href="/about/">About</a>
+      <a href="/coaching/">Coaching</a>
+      <a href="/training/">Training</a>
+      <a href="/speaking/">Speaking and workshops</a>
+      <a href="/media/">Media</a>
+      <a href="/books/">Books</a>
+      <a href="/coaching-for-organisations/">For organisations</a>
+      <a href="/insights/">Insights</a>
+      <a href="/resources/">Free resources</a>
+      <a href="/arabic-speaking-executive-coach-uae/">Arabic-speaking coach</a>
+      <a href="/executive-coach-abu-dhabi/">Coach in Abu Dhabi</a>
+      <a href="/executive-coach-saudi-arabia/">Coach in Saudi Arabia</a>
+      <a href="/leadership-coach-new-directors-general-managers/">Coaching for new directors and GMs</a>
+      <a href="/career-coach-hr-professionals/">Career coaching for HR</a>
+      <a href="/ai-leadership-keynote-speaker/">AI and leadership speaker</a>
+      <a href="/leadership-training-uae/">Leadership training</a>
+      <a href="/hr-training-uae/">HR training</a>
+      <a href="/arabic-speaking-corporate-trainer-uae/">Arabic-speaking trainer</a>
+      <a href="/leadership-training-saudi-arabia/">Training in Saudi Arabia</a>
+      <a href="/cultural-intelligence-training-uae/">Cultural intelligence training</a>
+      <a href="/hr-self-check/">HR self-check</a>
+      <a href="/contact/">Contact</a>
+      <a href="/ar/" hreflang="ar" lang="ar">العربية</a>
+      <a class="li" href="https://www.linkedin.com/in/hishamelsaied/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/site.js?v=2174f2a25e" defer></script>
+<script type="module" defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d1a2b371a36f49f2816c70159565f88a"}'></script>
+</body>
+</html>

@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
+ART_DATES = {"art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
 
 PAGES = [
     {
@@ -254,6 +254,21 @@ PAGES = [
         "key": 'art-director-promo', "path": '/insights/how-to-get-promoted-to-director/', "nav": 'How to get promoted to director',
         "title": 'How to Get Promoted to Director: What Changes',
         "desc": 'What decision-makers look for in a new director, the shifts from manager to senior leader, a twelve-month plan, and how promotions work in Gulf organisations.',
+    },
+    {
+        "key": 'art-choose-trainer', "path": '/insights/how-to-choose-a-corporate-trainer-uae/', "nav": 'How to choose a corporate trainer in the UAE',
+        "title": 'How to Choose a Corporate Trainer in the UAE: 8 Questions',
+        "desc": 'Eight questions to ask before hiring a corporate trainer in Dubai or the UAE: needs analysis, experience, practice, language, follow-up and measuring impact.',
+    },
+    {
+        "key": 'art-leadership-training', "path": '/insights/does-leadership-training-work/', "nav": 'Does leadership training work?',
+        "title": 'Does Leadership Training Work? What the Research Says',
+        "desc": 'What a meta-analysis of 300+ studies shows about leadership training, the design choices that make it work, and what changes for programmes in the Gulf.',
+    },
+    {
+        "key": 'art-training-impact', "path": '/insights/how-to-measure-training-impact/', "nav": 'How to measure training impact',
+        "title": "How to Measure Training Impact: Kirkpatrick's Four Levels in Practice",
+        "desc": "A practical way to measure whether training changed behaviour at work, using Kirkpatrick's four levels, manager ratings and a simple three-month check.",
     },
     {
         "key": "resources", "path": "/resources/", "nav": "Resources",
@@ -522,6 +537,21 @@ PAGES_AR = [
         "key": 'art-director-promo', "path": '/ar/insights/how-to-get-promoted-to-director/', "nav": 'كيف تُرقّى إلى منصب مدير إدارة',
         "title": 'كيف تُرقّى إلى منصب مدير إدارة: ما الذي يتغير',
         "desc": 'ما الذي يبحث عنه أصحاب القرار في مدير الإدارة الجديد، والتحولات من مدير إلى قائد أول، وخطة لاثني عشر شهراً، وكيف تجري الترقيات في المؤسسات الخليجية.',
+    },
+    {
+        "key": 'art-choose-trainer', "path": '/ar/insights/how-to-choose-a-corporate-trainer-uae/', "nav": 'كيف تختار مدرباً للشركات في الإمارات',
+        "title": 'كيف تختار مدرباً للشركات في الإمارات: ثمانية أسئلة قبل التعاقد',
+        "desc": 'ثمانية أسئلة قبل التعاقد مع مدرب للشركات في دبي أو الإمارات: تحليل الاحتياجات، والخبرة، والتطبيق، واللغة، والمتابعة، وقياس الأثر.',
+    },
+    {
+        "key": 'art-leadership-training', "path": '/ar/insights/does-leadership-training-work/', "nav": 'هل ينجح تدريب القيادات؟',
+        "title": 'هل ينجح تدريب القيادات؟ ماذا تقول الأبحاث',
+        "desc": 'ما الذي يظهره تحليل جامع لأكثر من ٣٠٠ دراسة عن تدريب القيادات، وقرارات التصميم التي تجعله ينجح، وما الذي يختلف في برامج الخليج.',
+    },
+    {
+        "key": 'art-training-impact', "path": '/ar/insights/how-to-measure-training-impact/', "nav": 'كيف تقيس أثر التدريب',
+        "title": 'كيف تقيس أثر التدريب: مستويات كيركباتريك الأربعة عملياً',
+        "desc": 'طريقة عملية لقياس تغيّر السلوك في العمل بعد التدريب، باستخدام مستويات كيركباتريك الأربعة وتقييم المديرين ومراجعة بعد ثلاثة أشهر.',
     },
     {
         "key": "resources", "path": "/ar/resources/", "nav": "المصادر",
@@ -850,6 +880,9 @@ def graph(page, ar=False):
             "art-icf": [("ICF credentials: experience requirements", "https://coachingfederation.org/credentialing/prepare-for-icf-credential-application/experience-requirements/", "International Coaching Federation"), ("ICF credential renewal requirements", "https://coachingfederation.org/credentialing/renew-your-credential/", "International Coaching Federation")],
             "art-hogan": [("Hogan Assessments Bibliography 2025", "https://www.hoganassessments.com/wp-content/uploads/2025/01/HAS_Bibliography_2025.pdf", "Hogan Assessment Systems")],
             "art-seat-table": [("People before strategy: a new role for the CHRO", "https://hbr.org/2015/07/people-before-strategy-a-new-role-for-the-chro", "Harvard Business Review")],
+            "art-leadership-training": [("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
+            "art-choose-trainer": [("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
+            "art-training-impact": [("Transfer of training: a meta-analytic review", "https://doi.org/10.1177/0149206309352880", "Journal of Management"), ("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
             "art-director-promo": [("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review")],
             "art-coaching-process": [("The relationship between working alliance and client outcomes in coaching: a meta-analysis", "https://fis.leuphana.de/en/publications/the-relationship-between-working-alliance-and-client-outcomes-in-/", "Human Relations")],
             "art-presence": [("Executive presence: key findings", "https://coqual.org/wp-content/uploads/2020/09/26_executivepresence_keyfindings-1.pdf", "Coqual (Center for Talent Innovation)")],
@@ -1114,6 +1147,7 @@ ART_TOPICS = {
     "coaching": ["art-choose-coach", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
     "assessment": ["art-hogan", "art-presence", "art-feedback", "art-coaching-process"],
     "teams": ["art-psych-safety", "art-feedback", "art-multicultural", "art-boss", "art-presence"],
+    "training": ["art-choose-trainer", "art-leadership-training", "art-training-impact", "art-coaching-mentoring", "art-multicultural", "art-feedback"],
     "ai": ["art-ai-leaders", "art-ceo-ai", "art-ai-coaching", "art-future-of-work"],
 }
 
