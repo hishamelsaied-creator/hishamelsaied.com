@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
+ART_DATES = {"art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
 
 PAGES = [
     {
@@ -267,8 +267,18 @@ PAGES = [
     },
     {
         "key": 'art-training-impact', "path": '/insights/how-to-measure-training-impact/', "nav": 'How to measure training impact',
-        "title": "How to Measure Training Impact: Kirkpatrick's Four Levels in Practice",
+        "title": "Measuring Training Impact: Kirkpatrick's Four Levels in Practice",
         "desc": "A practical way to measure whether training changed behaviour at work, using Kirkpatrick's four levels, manager ratings and a simple three-month check.",
+    },
+    {
+        "key": 'art-hipo', "path": '/insights/how-to-identify-high-potential-employees/', "nav": 'How to identify high-potential employees',
+        "title": 'How to Identify High-Potential Employees: A Practical Guide',
+        "desc": "Why high performers aren't always high potentials, what the research shows, what to look for beyond results, and a fair process for Gulf organisations.",
+    },
+    {
+        "key": 'art-hrbp', "path": '/insights/how-to-become-strategic-hr-business-partner/', "nav": 'How to become a strategic HR business partner',
+        "title": 'How to Become a Strategic HR Business Partner',
+        "desc": 'What an HR business partner does, why so many get stuck in operations, six ways to become more strategic, and what changes for HRBPs in the UAE and the Gulf.',
     },
     {
         "key": "resources", "path": "/resources/", "nav": "Resources",
@@ -552,6 +562,16 @@ PAGES_AR = [
         "key": 'art-training-impact', "path": '/ar/insights/how-to-measure-training-impact/', "nav": 'كيف تقيس أثر التدريب',
         "title": 'كيف تقيس أثر التدريب: مستويات كيركباتريك الأربعة عملياً',
         "desc": 'طريقة عملية لقياس تغيّر السلوك في العمل بعد التدريب، باستخدام مستويات كيركباتريك الأربعة وتقييم المديرين ومراجعة بعد ثلاثة أشهر.',
+    },
+    {
+        "key": 'art-hipo', "path": '/ar/insights/how-to-identify-high-potential-employees/', "nav": 'كيف تحدد الموظفين ذوي الإمكانات العالية',
+        "title": 'كيف تحدد الموظفين ذوي الإمكانات العالية: دليل عملي',
+        "desc": 'لماذا لا يكون أصحاب الأداء العالي دائماً من ذوي الإمكانات العالية، وما تقوله الأبحاث، وما تبحث عنه بعد النتائج، وكيف تبني عملية عادلة في مؤسسات الخليج.',
+    },
+    {
+        "key": 'art-hrbp', "path": '/ar/insights/how-to-become-strategic-hr-business-partner/', "nav": 'كيف تصبح شريك أعمال استراتيجياً في الموارد البشرية',
+        "title": 'كيف تصبح شريك أعمال استراتيجياً في الموارد البشرية',
+        "desc": 'ماذا يفعل شريك الأعمال في الموارد البشرية، ولماذا يعلق كثيرون في العمل التشغيلي، وست طرق لتصبح أكثر استراتيجية، وما الذي يختلف في الإمارات والخليج.',
     },
     {
         "key": "resources", "path": "/ar/resources/", "nav": "المصادر",
@@ -885,6 +905,8 @@ def graph(page, ar=False):
             "art-training-impact": [("Transfer of training: a meta-analytic review", "https://doi.org/10.1177/0149206309352880", "Journal of Management"), ("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
             "art-director-promo": [("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review")],
             "art-coaching-process": [("The relationship between working alliance and client outcomes in coaching: a meta-analysis", "https://fis.leuphana.de/en/publications/the-relationship-between-working-alliance-and-client-outcomes-in-/", "Human Relations")],
+            "art-hipo": [("How to keep your top talent", "https://hbr.org/2010/05/how-to-keep-your-top-talent", "Harvard Business Review"), ("The pearls and perils of identifying potential", "https://ideas.repec.org/a/cup/inorps/v2y2009i04p377-412_00.html", "Industrial and Organizational Psychology"), ("Getting the right people in the hi-po pool", "https://www.shrm.org/executive-network/insights/people-strategy/getting-right-people-hi-po-pool", "SHRM")],
+            "art-hrbp": [("A new mandate for human resources", "https://hbr.org/1998/01/a-new-mandate-for-human-resources", "Harvard Business Review"), ("The evolving strategic role of HR business partners", "https://www.gartner.com/en/human-resources/role/hr-business-partners", "Gartner")],
             "art-presence": [("Executive presence: key findings", "https://coqual.org/wp-content/uploads/2020/09/26_executivepresence_keyfindings-1.pdf", "Coqual (Center for Talent Innovation)")],
         }
         art_node = g[-1]
@@ -892,7 +914,7 @@ def graph(page, ar=False):
             g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ART_FAQ[k]["ar" if ar else "en"]]})
         if k in CITES:
-            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "International Coaching Federation", "Hogan Assessment Systems") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
+            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "Gartner", "International Coaching Federation", "Hogan Assessment Systems") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
         if k == "art-numbers":
             art_node["citation"] = [
                 {"@type": "CreativeWork", "name": "2025 ICF Global Coaching Study", "url": "https://coachingfederation.org/research/global-coaching-study", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}},
@@ -1143,9 +1165,9 @@ OLD_FILES = {"/about.php": "/about/", "/blog.php": "/insights/", "/contact.php":
 # Topic groups for the "Keep reading" links at the end of each article (first listed = closest)
 ART_TOPICS = {
     "transitions": ["art-first-gm", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
-    "hr": ["art-hr-director", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
+    "hr": ["art-hr-director", "art-hrbp", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
     "coaching": ["art-choose-coach", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
-    "assessment": ["art-hogan", "art-presence", "art-feedback", "art-coaching-process"],
+    "assessment": ["art-hogan", "art-hipo", "art-presence", "art-feedback", "art-coaching-process"],
     "teams": ["art-psych-safety", "art-feedback", "art-multicultural", "art-boss", "art-presence"],
     "training": ["art-choose-trainer", "art-leadership-training", "art-training-impact", "art-coaching-mentoring", "art-multicultural", "art-feedback"],
     "ai": ["art-ai-leaders", "art-ceo-ai", "art-ai-coaching", "art-future-of-work"],
