@@ -1,0 +1,203 @@
+{
+ "https://hishamelsaied.com/": {
+  "perf": 97,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2413.0195,
+  "fcp": 1543.0194999999999,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 234554,
+  "fails": [
+   "Defer offscreen images",
+   "Eliminate render-blocking resources",
+   "Improve image delivery",
+   "Largest Contentful Paint",
+   "Largest Contentful Paint element",
+   "Max Potential First Input Delay",
+   "Network dependency tree",
+   "Properly size images",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve images in next-gen formats",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/about/": {
+  "perf": 99,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2103.8185,
+  "fcp": 1533.8184999999999,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 304548,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "Improve image delivery",
+   "LCP request discovery",
+   "Network dependency tree",
+   "Properly size images",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve images in next-gen formats",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/ar/": {
+  "perf": 94,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2784.377,
+  "fcp": 2109.377,
+  "tbt": 0,
+  "cls": 0.00204326909466649,
+  "bytes": 312373,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "First Contentful Paint",
+   "Improve image delivery",
+   "Largest Contentful Paint",
+   "Largest Contentful Paint element",
+   "Network dependency tree",
+   "Properly size images",
+   "Render blocking requests",
+   "Serve images in next-gen formats",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/ar/coaching/": {
+  "perf": 97,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2252.138,
+  "fcp": 1953.433,
+  "tbt": 0,
+  "cls": 0.0029444617184358085,
+  "bytes": 222587,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "First Contentful Paint",
+   "Improve image delivery",
+   "Network dependency tree",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/arabic-speaking-executive-coach-uae/": {
+  "perf": 99,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2106.186,
+  "fcp": 1536.1860000000001,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 178584,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "Improve image delivery",
+   "LCP request discovery",
+   "Network dependency tree",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve images in next-gen formats",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/coaching/": {
+  "perf": 99,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 1955.5320000000002,
+  "fcp": 1535.5320000000002,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 158258,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "Improve image delivery",
+   "Network dependency tree",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/executive-coach-abu-dhabi/": {
+  "perf": 98,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2185.86,
+  "fcp": 1540.8600000000001,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 180671,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "Improve image delivery",
+   "LCP request discovery",
+   "Network dependency tree",
+   "Properly size images",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve images in next-gen formats",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/insights/how-to-choose-an-executive-coach-uae/": {
+  "perf": 99,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 1953.324,
+  "fcp": 1533.324,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 119773,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "Network dependency tree",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ },
+ "https://hishamelsaied.com/speaking/": {
+  "perf": 99,
+  "seo": 100,
+  "a11y": 100,
+  "bp": 100,
+  "lcp": 2105.316,
+  "fcp": 1535.316,
+  "tbt": 0,
+  "cls": 0,
+  "bytes": 422671,
+  "fails": [
+   "Eliminate render-blocking resources",
+   "Improve image delivery",
+   "LCP request discovery",
+   "Network dependency tree",
+   "Properly size images",
+   "Reduce unused CSS",
+   "Render blocking requests",
+   "Serve images in next-gen formats",
+   "Serve static assets with an efficient cache policy",
+   "Use efficient cache lifetimes"
+  ]
+ }
+}
