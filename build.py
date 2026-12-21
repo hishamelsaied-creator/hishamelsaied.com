@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
+ART_DATES = {"art-succession": "2026-12-21", "art-strategic": "2026-12-21", "art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
 
 PAGES = [
     {
@@ -279,6 +279,16 @@ PAGES = [
         "key": 'art-hrbp', "path": '/insights/how-to-become-strategic-hr-business-partner/', "nav": 'How to become a strategic HR business partner',
         "title": 'How to Become a Strategic HR Business Partner',
         "desc": 'What an HR business partner does, why so many get stuck in operations, six ways to become more strategic, and what changes for HRBPs in the UAE and the Gulf.',
+    },
+    {
+        "key": 'art-succession', "path": '/insights/succession-planning-uae/', "nav": 'Succession planning in the UAE',
+        "title": 'Succession Planning in the UAE: A Practical Guide for HR',
+        "desc": 'How to build a succession plan in six steps, why many plans fail, what the research says about hiring from outside, and what to consider in UAE organisations.',
+    },
+    {
+        "key": 'art-strategic', "path": '/insights/how-to-think-more-strategically/', "nav": 'How to think more strategically',
+        "title": 'How to Think More Strategically as a Leader',
+        "desc": "What 'be more strategic' really means, the six skills behind strategic thinking, and seven habits for new directors and senior leaders in the Gulf.",
     },
     {
         "key": "resources", "path": "/resources/", "nav": "Resources",
@@ -572,6 +582,16 @@ PAGES_AR = [
         "key": 'art-hrbp', "path": '/ar/insights/how-to-become-strategic-hr-business-partner/', "nav": 'كيف تصبح شريك أعمال استراتيجياً في الموارد البشرية',
         "title": 'كيف تصبح شريك أعمال استراتيجياً في الموارد البشرية',
         "desc": 'ماذا يفعل شريك الأعمال في الموارد البشرية، ولماذا يعلق كثيرون في العمل التشغيلي، وست طرق لتصبح أكثر استراتيجية، وما الذي يختلف في الإمارات والخليج.',
+    },
+    {
+        "key": 'art-succession', "path": '/ar/insights/succession-planning-uae/', "nav": 'تخطيط التعاقب الوظيفي في الإمارات',
+        "title": 'تخطيط التعاقب الوظيفي في الإمارات: دليل عملي',
+        "desc": 'كيف تبني خطة تعاقب وظيفي في ست خطوات، ولماذا تفشل خطط كثيرة، وماذا تقول الأبحاث عن التعيين من الخارج، وما الذي تراعيه في مؤسسات الإمارات.',
+    },
+    {
+        "key": 'art-strategic', "path": '/ar/insights/how-to-think-more-strategically/', "nav": 'كيف تفكر بطريقة استراتيجية',
+        "title": 'كيف تفكر بطريقة استراتيجية: دليل عملي للقادة',
+        "desc": 'ماذا تعني عبارة «كن أكثر استراتيجية» فعلاً، وما المهارات الست وراء التفكير الاستراتيجي، وسبع عادات عملية لمديري الإدارات الجدد وكبار القادة في الخليج.',
     },
     {
         "key": "resources", "path": "/ar/resources/", "nav": "المصادر",
@@ -907,6 +927,8 @@ def graph(page, ar=False):
             "art-coaching-process": [("The relationship between working alliance and client outcomes in coaching: a meta-analysis", "https://fis.leuphana.de/en/publications/the-relationship-between-working-alliance-and-client-outcomes-in-/", "Human Relations")],
             "art-hipo": [("How to keep your top talent", "https://hbr.org/2010/05/how-to-keep-your-top-talent", "Harvard Business Review"), ("The pearls and perils of identifying potential", "https://ideas.repec.org/a/cup/inorps/v2y2009i04p377-412_00.html", "Industrial and Organizational Psychology"), ("Getting the right people in the hi-po pool", "https://www.shrm.org/executive-network/insights/people-strategy/getting-right-people-hi-po-pool", "SHRM")],
             "art-hrbp": [("A new mandate for human resources", "https://hbr.org/1998/01/a-new-mandate-for-human-resources", "Harvard Business Review"), ("The evolving strategic role of HR business partners", "https://www.gartner.com/en/human-resources/role/hr-business-partners", "Gartner")],
+            "art-succession": [("2025 HR Insights Report", "https://media.ddiworld.com/research/ddi-hr-insights-report-2025.pdf", "DDI"), ("Paying more to get less: the effects of external hiring versus internal mobility", "https://repository.upenn.edu/mgmt_papers/65", "Administrative Science Quarterly"), ("Succession planning system for Dubai Government, Executive Council Resolution No. (81) of 2024", "https://mediaoffice.ae/en/news/2024/november/08-11/hamdan-bin-mohammed-issues-resolution-on-succession-planning-system", "Government of Dubai Media Office"), ("Framework of succession planning in the federal government", "https://www.fahr.gov.ae/en/news/30/5/2019/the-commission-launches-the-framework-of-succession-planning-in-the-federal-government.aspx", "Federal Authority for Government Human Resources")],
+            "art-strategic": [("Strategic leadership: the essential skills", "https://hbr.org/2013/01/strategic-leadership-the-esssential-skills", "Harvard Business Review"), ("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review"), ("Develop strategic thinkers throughout your organization", "https://hbr.org/2014/02/develop-strategic-thinkers-throughout-your-organization", "Harvard Business Review"), ("How CEOs manage time", "https://hbr.org/2018/07/how-ceos-manage-time", "Harvard Business Review")],
             "art-presence": [("Executive presence: key findings", "https://coqual.org/wp-content/uploads/2020/09/26_executivepresence_keyfindings-1.pdf", "Coqual (Center for Talent Innovation)")],
         }
         art_node = g[-1]
@@ -914,7 +936,7 @@ def graph(page, ar=False):
             g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ART_FAQ[k]["ar" if ar else "en"]]})
         if k in CITES:
-            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "Gartner", "International Coaching Federation", "Hogan Assessment Systems") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
+            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "Gartner", "DDI", "Government of Dubai Media Office", "Federal Authority for Government Human Resources", "International Coaching Federation", "Hogan Assessment Systems") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
         if k == "art-numbers":
             art_node["citation"] = [
                 {"@type": "CreativeWork", "name": "2025 ICF Global Coaching Study", "url": "https://coachingfederation.org/research/global-coaching-study", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}},
@@ -1164,10 +1186,10 @@ OLD_FILES = {"/about.php": "/about/", "/blog.php": "/insights/", "/contact.php":
 
 # Topic groups for the "Keep reading" links at the end of each article (first listed = closest)
 ART_TOPICS = {
-    "transitions": ["art-first-gm", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
-    "hr": ["art-hr-director", "art-hrbp", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
+    "transitions": ["art-first-gm", "art-strategic", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
+    "hr": ["art-hr-director", "art-hrbp", "art-succession", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
     "coaching": ["art-choose-coach", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
-    "assessment": ["art-hogan", "art-hipo", "art-presence", "art-feedback", "art-coaching-process"],
+    "assessment": ["art-hogan", "art-hipo", "art-succession", "art-presence", "art-feedback", "art-coaching-process"],
     "teams": ["art-psych-safety", "art-feedback", "art-multicultural", "art-boss", "art-presence"],
     "training": ["art-choose-trainer", "art-leadership-training", "art-training-impact", "art-coaching-mentoring", "art-multicultural", "art-feedback"],
     "ai": ["art-ai-leaders", "art-ceo-ai", "art-ai-coaching", "art-future-of-work"],

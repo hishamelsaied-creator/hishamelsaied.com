@@ -195,4 +195,26 @@ ART_FAQ = {
         ('لماذا يعلق شركاء الأعمال في العمل التشغيلي؟', 'من الأسباب الشائعة ضعف الخدمات المشتركة أو أنظمة الموارد البشرية، وأن يحل الشريك كل مشكلة بنفسه، ومحدودية فهمه للعمل، وانتظار أن يُطلب منه. وتفيد Gartner بأن شريك الأعمال لا يقضي في العمل الاستراتيجي سوى نحو ٩ ساعات في الأسبوع.'),
         ('ما المهارات التي يحتاجها شريك الأعمال الاستراتيجي؟', 'فهم العمل والأرقام، ومهارات الاستشارة، وتحليل بيانات الموظفين، والتصميم التنظيمي وإدارة التغيير، والقدرة على دعم المديرين والقادة بأسلوب الكوتشينج بدل القيام بالعمل عنهم.'),
     ]},
+    'art-succession': {'en': [
+        ('What is succession planning in HR?', 'A structured way of making sure important roles can be filled by prepared people. HR and business leaders choose the roles that matter most, name possible successors, assess how ready each one is and give them the experience they are missing.'),
+        ('What are the steps in succession planning?', 'Choose the critical roles, describe what each will need in about three years, name two or three possible successors, test readiness with evidence, close the gaps with real work and coaching, and review progress every quarter with the business head.'),
+        ('What is the difference between succession planning and a high-potential programme?', 'Succession planning starts with a role and asks who could fill it and when. A high-potential programme starts with a person and asks how far they could go. Most organisations need both, using the same evidence.'),
+        ('Is succession planning required in Dubai Government?', 'Executive Council Resolution No. (81) of 2024 approved a succession planning system for Emirati employees of Dubai Government entities, with some exclusions such as temporary and special contracts. Check the current resolution and the procedures guide of the Dubai Government Human Resources Department for the details.'),
+    ], 'ar': [
+        ('ما هو تخطيط التعاقب الوظيفي في الموارد البشرية؟', 'طريقة منظمة للتأكد من أن المناصب المهمة سيشغلها أشخاص مهيّؤون لها. تختار الموارد البشرية وقادة العمل المناصب الأكثر تأثيراً، ويحددون المرشحين المحتملين ومدى جاهزية كل منهم، ثم يمنحونهم الخبرة التي تنقصهم.'),
+        ('ما خطوات تخطيط التعاقب الوظيفي؟', 'اختر المناصب الحرجة، وصف ما سيتطلبه كل منها بعد نحو ثلاث سنوات، وحدد مرشحَين أو ثلاثة، واختبر جاهزيتهم بالأدلة، وسُدّ الفجوات بعمل حقيقي وبالكوتشينج، وراجع التقدم كل ثلاثة أشهر مع رئيس الوحدة.'),
+        ('ما الفرق بين تخطيط التعاقب وبرنامج الإمكانات العالية؟', 'ينطلق تخطيط التعاقب من المنصب ويسأل من يستطيع شغله ومتى. وينطلق برنامج الإمكانات العالية من الشخص ويسأل إلى أين يمكن أن يصل. وتحتاج معظم المؤسسات إلى الاثنين، بالاعتماد على الأدلة نفسها.'),
+        ('هل تخطيط التعاقب الوظيفي مطلوب في حكومة دبي؟', 'اعتمد قرار المجلس التنفيذي رقم (٨١) لسنة ٢٠٢٤ نظاماً لتخطيط التعاقب الوظيفي للموظفين المواطنين في الجهات الحكومية في دبي، مع بعض الاستثناءات مثل العقود المؤقتة والخاصة. راجع القرار الساري ودليل الإجراءات الصادر عن دائرة الموارد البشرية لحكومة دبي لمعرفة التفاصيل.'),
+    ]},
+    'art-strategic': {'en': [
+        ('What does it mean to think strategically at work?', 'It means looking beyond your own department and the current month, working out what is changing, and making clear choices about where time and money should go. It also means saying what you will not do.'),
+        ('How can I become more strategic as a leader?', 'Protect about two hours a week for thinking, speak regularly to people outside your function, look for more than one explanation of a problem, bring options with a recommendation, and drop a priority each time you add one.'),
+        ('What should I do when my boss tells me to be more strategic?', 'Ask for a recent example and what they would have liked to see. The answer usually points to one habit: too much detail, a view limited to your function, reacting late, or too many priorities. Work on that one first.'),
+        ('Can strategic thinking be learned?', 'Yes, to a large extent. Michael Watkins of IMD writes that some of it is natural ability, and that the right training can improve it substantially. In practice, progress comes from repeating a few habits in real work and getting honest feedback from senior colleagues or a coach.'),
+    ], 'ar': [
+        ('ما معنى التفكير الاستراتيجي في العمل؟', 'أن تنظر أبعد من إدارتك وأبعد من الشهر الحالي، وتفهم ما الذي يتغير، وتختار بوضوح أين تضع الوقت والمال. ويعني أيضاً أن تقول ما الذي لن تفعله.'),
+        ('كيف أصبح قائداً أكثر استراتيجية؟', 'خصص نحو ساعتين في الأسبوع للتفكير، وتحدث بانتظام مع أشخاص من خارج إدارتك، وابحث عن أكثر من تفسير للمشكلة، وقدّم خيارات مع توصية، وتخلَّ عن أولوية كلما أضفت أخرى.'),
+        ('ماذا أفعل حين يطلب مني مديري أن أكون أكثر استراتيجية؟', 'اطلب مثالاً قريباً، واسأله ماذا كان يود أن يرى. تشير الإجابة غالباً إلى عادة واحدة: تفاصيل أكثر من اللازم، أو نظرة محصورة في إدارتك، أو تحرك متأخر، أو أولويات كثيرة. ابدأ بها.'),
+        ('هل يمكن تعلّم التفكير الاستراتيجي؟', 'نعم، إلى حد كبير. يقول مايكل واتكنز من معهد IMD إن جزءاً منه قدرة فطرية، وإن التدريب المناسب يحسّنه كثيراً. وعملياً، يأتي التقدم من تكرار عادات قليلة في العمل الحقيقي، ومن ملاحظات صادقة يقدمها زملاء كبار أو كوتش.'),
+    ]},
 }
