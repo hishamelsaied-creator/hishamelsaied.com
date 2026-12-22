@@ -5,9 +5,10 @@ const C=window.CR,LV=C.lv,ACC=LV==="acc",app=document.getElementById("app");
 const KEY="coachready2."+LV+(C.preview?".pv"+(C.visitor?"v":""):""),RK=KEY+".run";
 const rd=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},wr=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const S=Object.assign({q:{},notes:{},pr:[],saved:{},cards:{},hist:[],plan:{},days:{},done:{}},rd(KEY)||{});
-const save=()=>wr(KEY,S);
+/* another window may have just unlocked this product: never write over that */
+const save=()=>{if(!S.access){const o=rd(KEY),a=o&&o.access;if(a&&a.token!==S.dead&&a.exp*1000>Date.now())S.access=a}wr(KEY,S)};
 const QS=new URLSearchParams(location.search);
-let L=QS.get("lang")||S.lang||(()=>{try{return localStorage.getItem("coachready.lang")}catch(e){}})()||((navigator.language||"").slice(0,2)==="ar"?"ar":"en");
+let L=(QS.get("app")==="1"&&S.lang)||QS.get("lang")||S.lang||(()=>{try{return localStorage.getItem("coachready.lang")}catch(e){}})()||((navigator.language||"").slice(0,2)==="ar"?"ar":"en");
 let BANK=null,WARM=[],CARDS=[],FREE=null,GUIDE=null,RUN=null,TIMER=null,TAB="today",VIEW=null;
 
 /* ---------- words ---------- */
@@ -23,7 +24,7 @@ calT:["Do you know what you know?","هل تعرف ما تعرفه؟"],calN:["Rat
 obT:["Let's build your plan","لنضع خطتك"],obP:["Three quick answers. You can change them any time.","ثلاث إجابات سريعة، ويمكنك تغييرها في أي وقت."],obDate:["When is your exam?","متى اختبارك؟"],obNo:["Not booked yet","لم أحجز بعد"],obMin:["Time you can give on a study day","الوقت المتاح في يوم المذاكرة"],obDays:["Days a week","أيام في الأسبوع"],obWhen:["When will you do it? A set time and place makes it far more likely to happen.","متى ستذاكر؟ تحديد الوقت والمكان يزيد كثيراً احتمال أن يحدث."],obWhenP:["After my morning coffee, at the kitchen table","بعد قهوة الصباح، على طاولة المطبخ"],obGo:["Build my plan","ضع خطتي"],edit:["Edit plan","عدّل الخطة"],mins:["{n}","{n}"],
 plT:["Your plan","خطتك"],plWhen:["Your study time: {w}","موعد مذاكرتك: {w}"],phL:["Learn","تعلّم"],phLP:["See every topic. New questions each day, and yesterday's come back.","تعرّف على كل الموضوعات. أسئلة جديدة كل يوم، وأسئلة الأمس تعود."],phS:["Strengthen","ثبّت"],phSP:["Fewer new questions, more recall. One full exam a week, under the clock.","أسئلة جديدة أقل واستذكار أكثر. واختبار كامل كل أسبوع بالوقت."],phT:["Taper","خفّف"],phTP:["Last three days: only what's shaky, your notebook, and sleep. No new material.","آخر ثلاثة أيام: غير الثابت فقط، ودفترك، والنوم. لا مادة جديدة."],here:["You are here","أنت هنا"],paceN:["To meet every question before the last three days, you need about {n} new a day. You've planned for {m}.","لترى كل سؤال قبل آخر ثلاثة أيام، تحتاج إلى نحو {n} جديدة يومياً. وخطتك تتسع لـ{m}."],paceOk:["You're on course.","أنت على المسار."],paceNo:["Add a few minutes or a day, or accept you won't see everything. The weakest topics come first either way.","أضف بضع دقائق أو يوماً، أو تقبّل أنك لن ترى كل شيء. وفي الحالتين تأتي أضعف الموضوعات أولاً."],noDate:["Add your exam date and the spacing adjusts to it.","أضف تاريخ اختبارك لتتكيّف مواعيد المراجعة معه."],exWk:["Full exam this week","اختبار كامل هذا الأسبوع"],
 nbT:["My notebook","دفتري"],nbP:["The principles behind what you missed, and your own notes. Read it the evening before.","المبادئ وراء ما أخطأت فيه، وملاحظاتك. اقرأه في الليلة السابقة للاختبار."],nbE:["Empty for now. It fills itself as you miss questions.","فارغ الآن، ويمتلئ تلقائياً كلما أخطأت في سؤال."],
-ncT:["We couldn’t open your access yet","لم نتمكن من فتح وصولك بعد"],ncP:["If you’ve just paid, your payment is safe. It can take a minute to reach us, so try again shortly. Keep this page open.","إن كنت قد دفعت للتو فدفعتك محفوظة. وقد يستغرق وصولها إلينا دقيقة، فحاول مجدداً بعد قليل وأبقِ هذه الصفحة مفتوحة."],ncM:["Still stuck? Write to us from the email you paid with:","ما زالت المشكلة قائمة؟ راسلنا من البريد الذي دفعت به:"],clT:["Before you close","قبل أن تغلق"],clP:["What's one thing you'd tell another coach from this session? Recalling it now is what makes it stick.","ما الشيء الوحيد الذي ستخبر به كوتش آخر من هذه الجلسة؟ استذكاره الآن هو ما يثبّته."],clS:["Save to my notebook","احفظ في دفتري"],clD:["Saved to your notebook","حُفظ في دفترك"],coming:["Due by tomorrow: {a}. Later this week: {b}.","المستحق حتى الغد: {a}. ولاحقاً هذا الأسبوع: {b}."],
+apT:["Put CoachReady on your phone","ضع CoachReady على هاتفك"],apP:["It opens like any other app, full screen, from your home screen. Free to add.","يفتح مثل أي تطبيق، بملء الشاشة، من شاشتك الرئيسية. وإضافته مجانية."],apPb:["Your full access goes with it, and it opens without a connection too.","ينتقل وصولك الكامل معه، ويفتح أيضاً دون اتصال."],apB:["Get the app","احصل على التطبيق"],apOk:["Done. Look for CoachReady among your apps.","تم. ابحث عن CoachReady بين تطبيقاتك."],pdC:["Checking your payment…","نتحقق من دفعتك…"],pdQ:["Paid and still locked? Check again","دفعت وما زال مغلقاً؟ تحقق مجدداً"],pdN:["We can’t see the payment yet. If you’ve paid, wait a minute and check again.","لم تظهر الدفعة بعد. إن كنت قد دفعت فانتظر دقيقة ثم تحقق مجدداً."],okR:["Paid from inside the app? Go back to it, press “Already paid? Restore access”, and enter your email and the last 4 digits of your card.","هل دفعت من داخل التطبيق؟ عد إليه، واضغط على «دفعت سابقاً؟ استعد وصولك»، ثم أدخل بريدك وآخر ٤ أرقام من بطاقتك."],okA:["Paid from inside the app? You can close this window. The app unlocks by itself.","هل دفعت من داخل التطبيق؟ يمكنك إغلاق هذه النافذة، وسيُفتح التطبيق تلقائياً."],ncT:["We couldn’t open your access yet","لم نتمكن من فتح وصولك بعد"],ncP:["If you’ve just paid, your payment is safe. It can take a minute to reach us, so try again shortly. Keep this page open.","إن كنت قد دفعت للتو فدفعتك محفوظة. وقد يستغرق وصولها إلينا دقيقة، فحاول مجدداً بعد قليل وأبقِ هذه الصفحة مفتوحة."],ncM:["Still stuck? Write to us from the email you paid with:","ما زالت المشكلة قائمة؟ راسلنا من البريد الذي دفعت به:"],clT:["Before you close","قبل أن تغلق"],clP:["What's one thing you'd tell another coach from this session? Recalling it now is what makes it stick.","ما الشيء الوحيد الذي ستخبر به كوتش آخر من هذه الجلسة؟ استذكاره الآن هو ما يثبّته."],clS:["Save to my notebook","احفظ في دفتري"],clD:["Saved to your notebook","حُفظ في دفترك"],coming:["Due by tomorrow: {a}. Later this week: {b}.","المستحق حتى الغد: {a}. ولاحقاً هذا الأسبوع: {b}."],
 mtT:["How this helps you remember","كيف يساعدك هذا على التذكّر"],mtP:["The four ideas the app is built on, and where they come from.","الأفكار الأربع التي بُني عليها التطبيق، ومصدرها."],lvl:["Level","المستوى"],lvE:["Exam level","مستوى الاختبار"],lvB:["Basics","الأساسيات"],errT:["Why you miss","لماذا تخطئ"],
 today:["Today","اليوم"],practice:["Practice","تدريب"],exams:["Exams","اختبارات"],cards:["Cards","بطاقات"],guide:["Guide","الدليل"],lang:["العربية","English"],
 c0:["ICF standards and exam knowledge","معايير ICF ومعلومات الاختبار"],c1:["Ethical practice","الممارسة الأخلاقية"],c2:["Coaching mindset","عقلية الكوتشينج"],c3:["Agreements","الاتفاقيات"],c4:["Trust and safety","الثقة والأمان"],c5:["Presence","الحضور"],c6:["Active listening","الإنصات الفعّال"],c7:["Evoking awareness","استحضار الوعي"],c8:["Client growth","نمو العميل"],eth:["Code of Ethics","مدونة الأخلاقيات"],def:["Definition and boundaries","تعريف الكوتشينج وحدوده"],
@@ -67,7 +68,7 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const day=(d=new Date())=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const LET=()=>ar()?["أ","ب","ج","د"]:["A","B","C","D"];
-const I={today:'<path d="M4 11.5 12 5l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/><path d="M9.5 20.5V14h5v6.5"/>',practice:'<path d="M4 20.5 5 16 16.5 4.5a2 2 0 0 1 3 3L8 19z"/>',exams:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/>',cards:'<rect x="3.5" y="7.5" width="13" height="13" rx="2.5"/><path d="M8 4h10a2.5 2.5 0 0 1 2.5 2.5V16"/>',guide:'<path d="M12 6.5C10 5 7 4.5 4 5v14c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500v14"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',flag:'<path d="M6 21V4h11l-2 4 2 4H6"/>',save:'<path d="M7 4h10v16l-5-4-5 4z"/>',map:'<rect x="4" y="4" width="6" height="6" rx="1.500"/><rect x="14" y="4" width="6" height="6" rx="1.500"/><rect x="4" y="14" width="6" height="6" rx="1.500"/><rect x="14" y="14" width="6" height="6" rx="1.500"/>',tick:'<path d="M5 12.500 10 17.500 19.500 7"/>',down:'<path d="m6 9 6 6 6-6"/>'};
+const I={phone:'<rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M12 6.500v6M9.500 10.200 12 12.700l2.500-2.500M10.500 18.500h3"/>',today:'<path d="M4 11.5 12 5l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19z"/><path d="M9.5 20.5V14h5v6.5"/>',practice:'<path d="M4 20.5 5 16 16.5 4.5a2 2 0 0 1 3 3L8 19z"/>',exams:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/>',cards:'<rect x="3.5" y="7.5" width="13" height="13" rx="2.5"/><path d="M8 4h10a2.5 2.5 0 0 1 2.5 2.5V16"/>',guide:'<path d="M12 6.5C10 5 7 4.5 4 5v14c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500v14"/>',x:'<path d="M6 6l12 12M18 6 6 18"/>',flag:'<path d="M6 21V4h11l-2 4 2 4H6"/>',save:'<path d="M7 4h10v16l-5-4-5 4z"/>',map:'<rect x="4" y="4" width="6" height="6" rx="1.500"/><rect x="14" y="4" width="6" height="6" rx="1.500"/><rect x="4" y="14" width="6" height="6" rx="1.500"/><rect x="14" y="14" width="6" height="6" rx="1.500"/>',tick:'<path d="M5 12.500 10 17.500 19.500 7"/>',down:'<path d="m6 9 6 6 6-6"/>'};
 const ic=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
 const LOGO=`<svg viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="8" fill="var(--a)"/><path d="M7.500 14.800 12 19l8.500-10" fill="none" stroke="var(--aink)" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
@@ -80,8 +81,8 @@ async function loadBank(){
   let d;
   if(C.preview)d=await(await get("data/"+LV+".json")).json();
   else{
-    const [k,b]=await Promise.all([fetch(C.api+"/key?lv="+LV,{headers:{Authorization:"Bearer "+S.access.token}}).then(async r=>{const j=await r.json();if(!r.ok)throw j;return j}),get(LV+".bin").then(r=>r.text())]);
-    if(k.exp){S.access.exp=k.exp;save()}
+    const [k,b]=await Promise.all([fetch(C.api+"/key?lv="+LV,{headers:{Authorization:"Bearer "+S.access.token}}).then(async r=>{const j=await r.json();if(!r.ok)throw j;return j}).catch(e=>{if(S.access.k&&(!e||!e.error||e.error==="server_error"))return{key:S.access.k};throw e}),get(LV+".bin").then(r=>r.text())]);
+    if(k.exp){S.access.exp=k.exp;S.access.k=k.key;save()}if(A.keep)A.keep(C.base+LV+".bin");
     const raw=b64(b.trim()),key=await crypto.subtle.importKey("raw",b64(k.key),"AES-GCM",false,["decrypt"]);
     d=JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:raw.slice(0,12)},key,raw.slice(12))));
   }
@@ -155,14 +156,23 @@ async function tab(k){
     if(has())await loadBank();await loadGuide();
     ({today,practice:practiceT,exams:examsT,cards:cardsT,guide:guideT})[k]();
   }catch(e){
-    if(e&&(e.error==="expired"||e.error==="no_access")){delete S.access;save();toast(t(e.error==="expired"?"expd":"err"));return tab(k)}
+    if(e&&(e.error==="expired"||e.error==="no_access")){S.dead=S.access&&S.access.token;delete S.access;save();toast(t(e.error==="expired"?"expd":"err"));return tab(k)}
     frame(`<p class="lede">${t("err")}</p><button class="btn p" id="ry">${t("retry")}</button>`);$("#ry").onclick=()=>tab(k);
   }
 }
 const foot=()=>`<p class="foot">${t("foot")}${has()&&S.access?"<br>"+t("until",{d:fmtD(S.access.exp*1000)}):""}</p>`;
 const fmtD=ms=>new Date(ms).toLocaleDateString(ar()?"ar-AE-u-nu-arab":"en-GB",{day:"numeric",month:"long",year:"numeric"});
-function lock(){return `<section class="lock"><h2 style="font-size:23px">${t("lockT")}</h2><ul>${["l1","l2","l3","l4"].map(k=>`<li>${ic("tick")}<span>${t(k,{q:QN(C.ct.Q)})}</span></li>`).join("")}</ul><div class="pr">${C.price}</div>${C.buy?`<a class="btn a w" href="${C.buy}">${t("buy")}</a>`:`<button class="btn a w" disabled>${t("soon")}</button>`}<p class="mut">${t("final")} <a href="${C.base}terms/${ar()?"ar/":""}${C.preview?"index.html":""}" style="text-decoration:underline">${ar()?"الشروط والخصوصية":"Terms and privacy"}</a></p><button class="mut" id="rs" style="text-decoration:underline;padding:6px 0">${t("paid")}</button></section>`}
-const bindLock=()=>{if($("#rs"))$("#rs").onclick=restore};
+function lock(){return `<section class="lock"><h2 style="font-size:23px">${t("lockT")}</h2><ul>${["l1","l2","l3","l4"].map(k=>`<li>${ic("tick")}<span>${t(k,{q:QN(C.ct.Q)})}</span></li>`).join("")}</ul><div class="pr">${C.price}</div>${C.buy?`<a class="btn a w" id="by" href="${C.buy}">${t("buy")}</a>`:`<button class="btn a w" disabled>${t("soon")}</button>`}<p class="mut">${t("final")} <a href="${C.base}terms/${ar()?"ar/":""}${C.preview?"index.html":""}" style="text-decoration:underline">${ar()?"الشروط والخصوصية":"Terms and privacy"}</a></p><button class="mut" id="rs" style="text-decoration:underline;padding:6px 0">${t("paid")}</button>${S.pend&&C.ref?`<button class="btn o w" id="pc">${t("pdQ")}</button>`:""}</section>`}
+const bindLock=()=>{LOCKED=!has();if($("#rs"))$("#rs").onclick=restore;if($("#pc"))$("#pc").onclick=()=>checkPend(true);
+  const b=$("#by");if(b&&!C.preview)b.onclick=()=>{const r=[...crypto.getRandomValues(new Uint8Array(16))].map(x=>x.toString(16).padStart(2,"0")).join("");S.pend={r,t:Date.now(),old:S.pend&&Date.now()-S.pend.t<864e5?S.pend.r:0};save();b.href=C.buy+"?client_reference_id="+r+"&locale="+(ar()?"ar":"en")}};
+/* ---------- the app on the phone ---------- */
+const A=window.APP||{on:true,ready:()=>false,change(){},steps:()=>[]};
+const appCard=()=>A.on||C.preview?"":`<section class="card app"><div><h2>${t("apT")}</h2><p class="mut">${t(has()?"apPb":"apP")}</p></div><button class="btn p" id="ap">${ic("phone")}${t("apB")}</button></section>`;
+const bindApp=()=>{$$("#ap").forEach(b=>b.onclick=getApp)};
+async function getApp(){const r=await A.ask();if(r===true){closeD();return toast(t("apOk"))}if(r===false)return;
+  if(A.ios)try{history.replaceState(history.state,"",location.pathname+"?app=1&lang="+L+(has()&&S.access?"&k="+S.access.token:""))}catch(e){}
+  dialog(`<h2>${t("apT")}</h2><ol class="how">${A.steps().map(x=>`<li>${x}</li>`).join("")}</ol><button class="btn o" data-x>${t("close")}</button>`)}
+A.change(()=>{if(TAB==="today"&&!RUN&&$("#ap")&&!$(".dlg"))VIEW()});
 
 /* ---------- today ---------- */
 function nextStep(){
@@ -185,11 +195,11 @@ function today(){
     h+=`<div class="grid c2" style="margin-top:14px"><div class="grid"><section class="card"><h2>${t("plan3")}</h2>${S.when?`<p class="mut" style="margin:-8px 0 6px">${t("plWhen",{w:esc(S.when)})}</p>`:""}
     ${[["day",t("sessT"),t("mins",{n:MN(S.min||20)})],["cards",t("tCards",{n:CN(du||10)}),t("tCardsP")],["read",t("tRead"),t("tReadP")]].concat(wkExam()?[["exam",t("exWk"),t("exT")]]:[]).map(([k,a,b])=>`<button class="task ${ticked(k)?"dn":""}" data-task="${k}"><span class="tk">${ticked(k)?`<svg width="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">${I.tick}</svg>`:""}</span><span><b>${a}</b><small>${b}</small></span><span class="go">${ticked(k)?"":t("go")}</span></button>`).join("")}</section>
     <section class="card"><div class="date">${d!==null&&d>=0?(d===0?`<b>${t("dayIs")}</b>`:`<span class="big">${N(d)}</span><span>${t("daysTo",{w:DW(left()||0)})}<br><span class="mut">${fmtD(new Date(S.date+"T00:00"))}</span></span>`):`<span class="mut" style="flex:1 1 160px">${t("noDate")}</span>`}<span style="flex:1"></span><button class="btn o" id="pn" style="min-height:44px;padding:8px 16px">${t("plT")}</button></div></section>
-    <section class="card"><h2>${t("week")}</h2>${week()}${nums()}</section>${calib()}</div><div class="grid">${memory()}
+    ${appCard()}<section class="card"><h2>${t("week")}</h2>${week()}${nums()}</section>${calib()}</div><div class="grid">${memory()}
     <section class="card"><h2 style="margin-bottom:2px">${t("skills")}</h2><p class="mut" style="margin-bottom:8px">${t("skillsP")}</p>${AREAS.filter(a=>BANK.some(i=>area(i)===a)).map(a=>{const s=areaStat(a);return `<button class="sk" data-ar="${a}"><span>${t(a)}</span><span class="v ${s.p===null?"z":""}">${s.p===null?t("notYet"):P(s.p)}</span><span class="bar"><i class="${s.p===null?"":col(s.p)}" style="width:${s.p||0}%"></i></span></button>`}).join("")}</section></div></div>`;
-  }else h+=`<div class="grid c2" style="margin-top:14px"><div class="grid"><button class="gt b" id="tc"><b>${t("tryCards")}</b><span>${t("cardsP")}</span></button><button class="gt b" data-gd="code"><b>${t("gCode")}</b><span>${t("gCodeP")}</span></button></div>${lock()}</div>`;
+  }else h+=`<div class="grid c2" style="margin-top:14px"><div class="grid">${appCard()}<button class="gt b" id="tc"><b>${t("tryCards")}</b><span>${t("cardsP")}</span></button><button class="gt b" data-gd="code"><b>${t("gCode")}</b><span>${t("gCodeP")}</span></button></div>${lock()}</div>`;
   frame(h+foot());
-  $("#nx").onclick=n.f;bindLock();if($("#bl"))$("#bl").onclick=()=>start({mode:"set",items:weave(blind()).slice(0,20)});on("[data-ar]",b=>topicSet(b.dataset.ar));on("[data-gd]",b=>{TAB="guide";gd(b.dataset.gd)});
+  $("#nx").onclick=n.f;bindLock();bindApp();if($("#bl"))$("#bl").onclick=()=>start({mode:"set",items:weave(blind()).slice(0,20)});on("[data-ar]",b=>topicSet(b.dataset.ar));on("[data-gd]",b=>{TAB="guide";gd(b.dataset.gd)});
   if($("#tc"))$("#tc").onclick=()=>deck(CARDS);
   on("[data-task]",b=>{const k=b.dataset.task;if(k==="exam")tab("exams");else if(k==="day")runSession();else if(k==="cards")deck((due().length?due():shuf(CARDS)).slice(0,10),"cards");else{tick("read");TAB="guide";gd("code",new Date().getDate()%14)}});
   if($("#pn"))$("#pn").onclick=()=>{TAB="guide";gd("plan")};
@@ -371,20 +381,38 @@ function gd(k,open){
 /* ---------- purchase ---------- */
 const api=(p,o)=>fetch(C.api+p,o).then(async r=>{const j=await r.json();if(!r.ok)throw j;return j});
 async function claim(sid,n=0){app.innerHTML=`<p style="padding:80px 20px;text-align:center">${t("load")}</p>`;
-  try{const j=await api("/claim?session_id="+encodeURIComponent(sid));clean();if(j.lv!==LV){location.replace(C.other+"study/?session_id="+encodeURIComponent(sid));return}S.access={token:j.token,exp:j.exp};save();await tab("today");link()}
+  try{const j=await api("/claim?session_id="+encodeURIComponent(sid));clean();if(j.lv!==LV){location.replace(C.other+"study/?session_id="+encodeURIComponent(sid));return}S.access={token:j.token,exp:j.exp};delete S.pend;save();await tab("today");link()}
   catch(e){const er=e&&e.error,wait=!er||er==="not_paid"||er==="server_error";
     if(wait&&n<3){await new Promise(r=>setTimeout(r,C.retry||2500));return claim(sid,n+1)}
     if(!wait)clean();await tab("today");
     dialog(`<h2>${t("ncT")}</h2><p>${er==="expired"?t("expd"):er==="device_limit"?t("rsLim"):t("ncP")}</p><p class="mut">${t("ncM")} <a href="mailto:hisham@hishamelsaied.com" style="text-decoration:underline"><bdi>hisham@hishamelsaied.com</bdi></a></p>${wait?`<button class="btn p" id="ca">${t("retry")}</button>`:""}<button class="btn o" data-x>${t("close")}</button>`);
     if($("#ca"))$("#ca").onclick=()=>{closeD();claim(sid)}}}
 const clean=()=>history.replaceState(null,"",location.pathname);
-function link(){const u=location.origin+location.pathname+"?k="+S.access.token;dialog(`<h2>${t("okT")}</h2><p>${t("okP")}</p><input readonly value="${esc(u)}" id="lk" dir="ltr"><button class="btn p" id="cp">${t("copy")}</button><button class="btn o" data-x>${t("close")}</button>`);$("#cp").onclick=async()=>{$("#lk").select();try{await navigator.clipboard.writeText(u)}catch(e){document.execCommand("copy")}$("#cp").textContent=t("copied")}}
+function link(){$$(".toast").forEach(x=>x.remove());const u=location.origin+location.pathname+"?k="+S.access.token;dialog(`<h2>${t("okT")}</h2><p>${t("okP")}</p><input readonly value="${esc(u)}" id="lk" dir="ltr"><button class="btn p" id="cp">${t("copy")}</button>${A.on||C.preview?"":`<button class="btn a" id="ap">${ic("phone")}${t("apB")}</button><p class="mut">${t(C.ref?"okA":"okR")}</p>`}<button class="btn o" data-x>${t("close")}</button>`);bindApp();$("#cp").onclick=async()=>{$("#lk").select();try{await navigator.clipboard.writeText(u)}catch(e){document.execCommand("copy")}$("#cp").textContent=t("copied")}}
 function restore(){dialog(`<h2>${t("rsT")}</h2><p>${t("rsP")}</p><label for="em" style="font-weight:500">${t("emL")}</label><input type="email" id="em" placeholder="name@email.com" autocomplete="email" dir="ltr"><input id="l4" inputmode="numeric" maxlength="4" placeholder="${t("l4d")}" aria-label="${t("l4d")}"><p id="re" role="alert" style="color:var(--no);margin:0"></p><button class="btn p" id="rg">${t("rsB")}</button><button class="btn o" data-x>${t("close")}</button>`);
-  $("#rg").onclick=async()=>{const email=$("#em").value.trim(),last4=$("#l4").value.trim();if(!/.@./.test(email)||!/^\d{4}$/.test(last4)){$("#re").textContent=t("rsBad");return}$("#rg").disabled=true;try{const j=await api("/restore",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,last4})}),a=j.access.find(x=>x.lv===LV);if(!a)throw{error:"no_match"};S.access={token:a.token,exp:a.exp};save();closeD();await tab("today");toast(t("rsOk"))}catch(e){closeD();toast(t({no_match:"rsNone",too_many:"rsMany",device_limit:"rsLim"}[e&&e.error]||"err"))}}}
+  $("#rg").onclick=async()=>{const email=$("#em").value.trim(),last4=$("#l4").value.trim();if(!/.@./.test(email)||!/^\d{4}$/.test(last4)){$("#re").textContent=t("rsBad");return}$("#rg").disabled=true;try{const j=await api("/restore",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({email,last4})}),a=j.access.find(x=>x.lv===LV);if(!a)throw{error:"no_match"};S.access={token:a.token,exp:a.exp};delete S.pend;save();closeD();await tab("today");toast(t("rsOk"))}catch(e){closeD();toast(t({no_match:"rsNone",too_many:"rsMany",device_limit:"rsLim"}[e&&e.error]||"err"))}}}
+
+/* paying opens Stripe outside the app. When the buyer comes back, ask whether that payment went through */
+let BUSY=false,LOCKED=!has();
+async function checkPend(ask){
+  if(C.preview||BUSY||(RUN&&!RUN.res))return;const was=!LOCKED;save();
+  if(has()){if(was)return;delete S.pend;save();RUN=null;closeD();return tab("today")}
+  const p=S.pend;if(!p||!C.ref)return;if(Date.now()-p.t>2592e5){delete S.pend;save();return}
+  if(!ask&&Date.now()-p.t<4000)return;
+  BUSY=true;let j=null,er="";const fresh=Date.now()-p.t<18e5;if(ask)toast(t("pdC"));
+  for(let n=0;n<(ask||fresh?4:1)&&!j;n++){if(n)await new Promise(r=>setTimeout(r,C.retry||3000));if(has()||(RUN&&!RUN.res))break;
+    for(const x of [p.r,p.old])if(x&&!j)try{j=await api("/ref?ref="+x)}catch(e){er=e&&e.error}
+    if(er==="device_limit"||er==="expired")break}
+  BUSY=false;
+  if(j&&j.lv===LV){S.access={token:j.token,exp:j.exp};delete S.pend;save();RUN=null;closeD();await tab("today");link()}
+  else if(ask)toast(t(er==="device_limit"?"rsLim":er==="expired"?"expd":"pdN"));
+  else if(TAB==="today"&&!RUN&&!$(".dlg")&&!$("#pc")&&$("#by"))VIEW();
+}
+addEventListener("visibilitychange",()=>{if(!document.hidden)checkPend()});addEventListener("pageshow",()=>checkPend());addEventListener("focus",()=>checkPend());
 
 /* ---------- boot ---------- */
 setLang(L);
 if(QS.get("session_id"))claim(QS.get("session_id"));
-else if(QS.get("k")){S.access={token:QS.get("k"),exp:Math.floor(Date.now()/1000)+5184e3};save();clean();tab("today")}
-else{const fr=location.hash==="#free";if(QS.get("lang")||fr)clean();tab("today").then(()=>{if(fr&&!has())freeCheck()})}
+else if(QS.get("k")){const k=QS.get("k");if(k!==S.dead&&(!S.access||S.access.token!==k)){if(!(QS.get("app")&&has()))S.access={token:k,exp:Math.floor(Date.now()/1000)+5184e3};save()}clean();tab("today").then(()=>{if(QS.get("app")&&A.ios&&!A.on&&!C.preview)getApp()})}
+else{const fr=location.hash==="#free";if(QS.get("lang")||fr||QS.get("app"))clean();tab("today").then(()=>{if((QS.get("app")==="get"||(QS.get("app")&&A.ios))&&!A.on)getApp();else if(fr&&!has())freeCheck();else checkPend()})}
 })();

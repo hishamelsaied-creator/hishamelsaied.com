@@ -11,6 +11,9 @@ function draw(){const s=it.t==="s",full=s?m!==null&&l!==null:m!==null;
  document.getElementById("tr").onclick=()=>{L=1-L;draw()};const c=document.getElementById("ck");if(c)c.onclick=()=>{done=true;draw()};
  if(!done)box.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{const i=+b.dataset.i;if(!s)m=i;else if(m===i)m=null;else if(l===i)l=null;else if(m===null)m=i;else l=i;draw()})}
 draw();
+/* app button; inside the installed app, buying happens in the study screen so that the app can unlock itself */
+if(window.APP){document.querySelectorAll(".gapp").forEach(b=>b.onclick=async()=>{const r=await APP.ask();if(r===null)location.href=b.dataset.to});
+if(APP.on)document.querySelectorAll('a[href*="buy.stripe.com"]').forEach(a=>a.href=D.free.split("#")[0])}
 const st=document.querySelector(".sticky"),he=document.querySelector(".hero"),pr=document.getElementById("price");let a=true,b=false;
 const u=()=>st.classList.toggle("on",!a&&!b);
 new IntersectionObserver(e=>{a=e[0].isIntersecting;u()}).observe(he);new IntersectionObserver(e=>{b=e[0].isIntersecting;u()}).observe(pr);

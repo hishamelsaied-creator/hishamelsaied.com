@@ -99,3 +99,7 @@ main h1{font-size:28px;margin-bottom:4px}.lede{color:var(--mute);margin-bottom:1
 .rz{display:block;margin-top:9px;padding-top:9px;border-top:1px solid var(--line);font-size:15px;line-height:1.55;color:#3a414d;font-weight:400}.op.ok .rz,.op.no .rz{border-color:rgba(0,0,0,.12)}.run .why{margin:16px 0 18px}
 
 .toast{top:auto!important;bottom:calc(96px + env(safe-area-inset-bottom))}
+
+.app{display:grid;gap:14px}.app h2{margin-bottom:4px}.app .btn,.dlg #ap{display:inline-flex;align-items:center;justify-content:center;gap:9px}.app .btn svg,.dlg #ap svg{width:21px;flex:none}.how{margin:6px 0 16px;padding-inline-start:24px;display:grid;gap:12px;line-height:1.5}.how li::marker{font-weight:600;color:var(--p)}
+.dlg #ap+.mut{margin:10px 0 4px}
+[dir=rtl] .how{list-style:arabic-indic}
