@@ -1377,6 +1377,14 @@ def build():
                 f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{p["path"]}"/>'
                 f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{par["path"]}"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p["path"]}"/>{images(p["key"], isar)}</url>')
+    # CoachReady exam prep is built separately and copied into /exam-prep/
+    for p in ("/exam-prep/", "/exam-prep/acc/", "/exam-prep/pcc/"):
+        for loc, pri in ((p, "0.8"), (p + "ar/", "0.7")):
+            rows.append(
+                f"  <url><loc>{SITE}{loc}</loc><lastmod>2026-12-22</lastmod><priority>{pri}</priority>"
+                f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{p}"/>'
+                f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{p}ar/"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p}"/></url>')
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
         + "\n".join(rows) + "\n</urlset>\n")
