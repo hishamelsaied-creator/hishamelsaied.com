@@ -98,7 +98,7 @@ export default {
         const r = (await q(env, "SELECT email, lv, lang, src, created, pct, weak, step, unsub, bought, fails FROM leads ORDER BY created DESC LIMIT 5000").all()).results || [];
         const d = x => x ? new Date(x * 1000).toISOString().slice(0, 10) : "", H = ["email", "exam", "language", "joined", "result", "emails sent", "unsubscribed", "bought"];
         const R = r.map(x => [x.email, x.lv.toUpperCase(), x.lang, d(x.created), x.pct === null ? "" : x.pct + "%", x.step, d(x.unsub), d(x.bought)]);
-        if (url.searchParams.get("csv")) return new Response("\ufeff" + [H, ...R].map(a => a.map(c => `"${String(c).replace(/^([=+\-@])/, "'$1").replace(/"/g, '""')}"`).join(",")).join("\n"), { headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": "attachment; filename=firstsit-list.csv", "Cache-Control": "no-store" } });
+        if (url.searchParams.get("csv")) return new Response((url.searchParams.get("csv") === "sheet" ? "" : "\ufeff") + [H, ...R].map(a => a.map(c => `"${String(c).replace(/^([=+\-@])/, "'$1").replace(/"/g, '""')}"`).join(",")).join("\n"), { headers: { "Content-Type": "text/csv; charset=utf-8", "Content-Disposition": "attachment; filename=firstsit-list.csv", "Cache-Control": "no-store" } });
         const c = f => r.filter(f).length;
         return page(`<h1>FirstSit list</h1><p><b>${r.length}</b> people · <b>${c(x => x.pct !== null)}</b> finished the exam · <b>${c(x => x.bought)}</b> bought · <b>${c(x => x.unsub)}</b> unsubscribed · <a href="?k=${esc(k.h)}&csv=1">Download for Excel</a></p><table><tr>${H.map(x => `<th>${x}</th>`).join("")}</tr>${R.map(a => `<tr>${a.map(x => `<td>${esc(x)}</td>`).join("")}</tr>`).join("")}</table>`);
       }
