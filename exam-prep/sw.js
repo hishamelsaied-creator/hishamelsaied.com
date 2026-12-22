@@ -1,4 +1,4 @@
-const C='firstsit-8',B='/exam-prep/',CORE=['assets/study.js','assets/app.js','assets/study.css','assets/ui.css','assets/fonts/readex-latin.woff2','assets/fonts/readex-arabic.woff2','free.json','exam.json','guide.json','acc/study/','pcc/study/'];
+const C='firstsit-9',B='/exam-prep/',CORE=['assets/study.js','assets/app.js','assets/study.css','assets/ui.css','assets/fonts/readex-latin.woff2','assets/fonts/readex-arabic.woff2','free.json','exam.json','guide.json','acc/study/','pcc/study/'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>Promise.allSettled(CORE.map(u=>c.add(new Request(B+u,{cache:'reload'}))))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>(x.startsWith('coachready-')||x.startsWith('firstsit-'))&&x!==C).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 /* always the newest version when there is a connection; the saved copy only without one. Addresses are stored without their query, so private links are never kept */
