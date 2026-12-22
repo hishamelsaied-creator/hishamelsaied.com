@@ -36,7 +36,7 @@ footer{padding:38px 0 110px;font-size:14px;color:var(--mute)}footer p{max-width:
 .hub .half:first-child{padding-top:96px}.hub .G{font-size:clamp(84px,25vw,210px);font-weight:700;letter-spacing:-.06em;line-height:.82;color:var(--a);direction:ltr;text-align:start}[dir=rtl] .hub .G{align-self:flex-start}
 .hub p{font-size:18px;color:var(--on);max-width:36ch}.hub h2{font-size:25px}.hub .btn{align-self:flex-start}
 @media(max-width:899px){.shape .pccr{flex-wrap:wrap;height:auto}.shape .pccr div{flex:0 0 calc(34% - 3px);height:104px}.shape .pccr div.k{flex-basis:calc(66% - 3px)}.shape .pccr div.br{flex-basis:100%;height:44px;font-size:14px}}
-.hub+footer{padding-bottom:36px}
+
 @media(min-width:900px){
  .hd .d{display:inline-flex}.hero{padding:132px 0 88px}.hero .wrap{grid-template-columns:1.05fr 1fr;gap:64px;align-items:center}.hero .sub{font-size:20px}.cta .btn{flex:0 0 auto}.play{padding:28px 26px}
  section.s{padding:104px 0}.shape .r{height:170px;gap:10px}.shape .r div{padding:20px}.shape .r div.br{padding:14px 6px;font-size:14px}.shape b{font-size:42px}.shape span{font-size:15.500px}.fx{grid-template-columns:1fr 1fr}
@@ -77,9 +77,13 @@ h1 em,h2 em{font-style:italic;color:var(--a)}[dir=rtl] :is(h1,h2) em{font-style:
 .au img{outline:1px solid var(--p2);outline-offset:6px}.sticky b{font-family:var(--display)}
 @media(min-width:900px){.hub .pcc{border-top:0;border-inline-start:4px solid var(--gold)}}
 .bx .m small{font-family:var(--body);margin-inline-start:0}.xo b{margin-bottom:6px}
-@media(min-width:900px){.hd:has(+.hub) a.b{color:var(--night);box-shadow:inset 0 0 0 1.5px rgba(10,20,36,.4)}.hd:has(+.hub) a.b:hover{background:rgba(10,20,36,.06)}}
+@media(min-width:900px){.hd:has(+main>.hub) a.b{color:var(--night);box-shadow:inset 0 0 0 1.5px rgba(10,20,36,.4)}.hd:has(+main>.hub) a.b:hover{background:rgba(10,20,36,.06)}}
 :focus-visible{outline-color:var(--p2)}
 :is(.hd,.hero,.pr) :focus-visible,.hub .acc:focus-visible{outline-color:var(--a)}
 .hero .play :focus-visible,.pr .bx :focus-visible{outline-color:var(--p2)}
 .hub .half:focus-visible{outline-offset:-8px}
-@media(min-width:900px){.hd:has(+.hub) a.b:focus-visible{outline-color:var(--p2)}}
+@media(min-width:900px){.hd:has(+main>.hub) a.b:focus-visible{outline-color:var(--p2)}}
+.gdh{padding-bottom:44px}.hero.gdh .wrap{display:block;max-width:1180px}.gdh h1{max-width:22ch;font-size:clamp(33px,8vw,54px)}.vs td.one{display:table-cell}.tm h2:first-child{margin-top:0}
+.lks{display:grid;gap:4px;justify-items:start}.lks a{padding:9px 0;font-size:17px;color:var(--p);text-decoration:underline;text-underline-offset:4px}.fxf a{display:inline-block;padding:4px 0}
+@media(max-width:699px){.vs td.one{display:block}}
+.s .tm h2{max-width:none;font-size:clamp(23px,5vw,28px)}.s .tm p{font-size:17px;color:var(--mute)}.s .tm p b{color:var(--ink)}

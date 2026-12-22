@@ -1388,8 +1388,9 @@ def build():
                 f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{p}ar/"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p}"/></url>')
     for lv in ("acc", "pcc"):
-        en, ar = f"/exam-prep/{lv}/free-practice-exam/", f"/exam-prep/{lv}/ar/free-practice-exam/"
-        for loc in (en, ar):
+        for u in ("free-practice-exam", "sample-questions", "exam-guide"):
+          en, ar = f"/exam-prep/{lv}/{u}/", f"/exam-prep/{lv}/ar/{u}/"
+          for loc in (en, ar):
             rows.append(
                 f"  <url><loc>{SITE}{loc}</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority>"
                 f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/>'
