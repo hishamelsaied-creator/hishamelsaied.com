@@ -37,7 +37,7 @@ async function send(env, id, host, T, late) {
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_KEY}`, "Content-Type": "application/json", "User-Agent": "firstsit-mail/1.0", "Idempotency-Key": `${id}-${late ? "r" : n}` },
-    body: JSON.stringify({ from: "FirstSit <study@mail.hishamelsaied.com>", reply_to: "hisham@hishamelsaied.com", to: [l.email], subject: fill(t.s), html: fill(t.h), headers: { "List-Unsubscribe": `<${u}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }),
+    body: JSON.stringify({ from: "FirstSit <study@mail.hishamelsaied.com>", reply_to: "hisham@hishamelsaied.com", to: [l.email], subject: fill(t.s), html: fill(t.h), ...(n > 1 && { headers: { "List-Unsubscribe": `<${u}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" } }) }),
   });
   if (!r.ok) {
     const why = await r.text().catch(() => ""); console.log("resend", r.status, why.slice(0, 200));
