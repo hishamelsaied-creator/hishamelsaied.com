@@ -33,7 +33,7 @@ async function send(env, id, host, T, late) {
     if (s.length) w = T[`weak.${lg}`].h.replace("{{l}}", s.join(lg === "ar" ? "، " : ", "));
   }
   const p = lg === "ar" ? ar(l.pct) : String(l.pct), u = `${host}/u?i=${id}`, tom = late ? "" : T[`tom.${l.lv}.${lg}`].h;
-  const fill = x => x.split("{{t}}").join(tom).split("{{p}}").join(p).split("{{w}}").join(w).split("{{u}}").join(u).split("{{a}}").join(T.address ? T.address.h : "Dubai, United Arab Emirates");
+  const fill = x => x.split("{{t}}").join(tom).split("{{p}}").join(p).split("{{w}}").join(w).split("{{i}}").join(id).split("{{a}}").join(T.address ? T.address.h : "Dubai, United Arab Emirates");
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_KEY}`, "Content-Type": "application/json", "User-Agent": "firstsit-mail/1.0", "Idempotency-Key": `${id}-${late ? "r" : n}` },
