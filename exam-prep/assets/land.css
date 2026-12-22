@@ -65,3 +65,5 @@ footer{padding:38px 0 110px;font-size:14px;color:var(--mute)}footer p{max-width:
 .vs{overflow-x:auto;margin-top:22px}.vs table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}.vs th,.vs td{text-align:start;padding:14px 16px 14px 0;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.45}[dir=rtl] .vs th,[dir=rtl] .vs td{padding:14px 0 14px 16px}.vs thead th{font-weight:600}.vs tbody th{font-weight:500;color:var(--p2)}
 .fxf a{margin-inline-end:18px}.au .cta{margin-top:20px}
 @media(max-width:699px){.vs{overflow:visible}.vs table,.vs tbody,.vs tr,.vs td{display:block;min-width:0}.vs thead{display:none}.vs tbody tr{border-bottom:1px solid var(--line);padding:14px 0}.vs tbody th{display:block;border:0;padding:0 0 6px!important;font-weight:600}.vs td{border:0;padding:3px 0!important;display:grid;grid-template-columns:44% 1fr;gap:12px}.vs td:before{content:attr(data-l);color:var(--mut,#59636d)}}
+
+.pv h1{font-size:clamp(28px,6vw,38px)}.pv h2{font-size:18px;margin:26px 0 6px}.pv p{font-size:15px;margin:0 0 8px}

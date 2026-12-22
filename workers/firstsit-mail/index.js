@@ -64,7 +64,7 @@ export default {
         // someone who returns keeps their place in the sequence; a dummy id hides that they were known
         if (old) return json(req, { ok: true, id: hex(16) });
         const id = hex(16);
-        await q(env, "INSERT INTO leads (id, email, lv, lang, src, created, step, next, unsub, fails, consent) VALUES (?1, ?2, ?3, ?4, ?5, ?6, 0, ?7, 0, 0, ?8)", id, email, lv, lang, b.src === "exam" ? "exam" : "free", t, t + LAG, "v1 " + lang).run();
+        await q(env, "INSERT INTO leads (id, email, lv, lang, src, created, step, next, unsub, fails, consent) VALUES (?1, ?2, ?3, ?4, ?5, ?6, 0, ?7, 0, 0, ?8)", id, email, lv, lang, b.src === "exam" ? "exam" : "free", t, t + LAG, "v2 " + lang).run();
         return json(req, { ok: true, id });
       }
       if (P === "/result" && req.method === "POST") {
