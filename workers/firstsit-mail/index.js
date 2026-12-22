@@ -109,7 +109,7 @@ export default {
   async scheduled(ev, env) {
     const host = "https://firstsit-mail.hisham-elsaied.workers.dev", t = now();
     await q(env, "DELETE FROM leads WHERE created < ?1", t - 365 * DAY).run();
-    await q(env, "DELETE FROM attempts WHERE k LIKE 'lead:%' AND t < ?1", t - DAY).run();
+    await q(env, "DELETE FROM attempts WHERE t < ?1", t - DAY).run();
     if (!env.RESEND_KEY) return;
     const l = (await q(env, "SELECT id FROM leads WHERE unsub = 0 AND bought IS NULL AND fails < 3 AND step < 5 AND next > 0 AND next <= ?1 ORDER BY step > 0, next LIMIT 10", t).all()).results || [];
     if (!l.length) return;
