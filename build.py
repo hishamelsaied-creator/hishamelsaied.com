@@ -1262,6 +1262,41 @@ def write_feeds():
         open(os.path.join(ROOT, "ar" if ar else "", "feed.xml"), "w", encoding="utf-8").write(xml)
 
 
+# Countries stated in the FirstSit offer data that Google reads (delivery and refunds)
+EXAM_COUNTRIES = ["AE", "SA", "QA", "KW", "BH", "OM", "EG", "JO", "US", "CA"]
+
+
+def exam_offers():
+    """FirstSit pages are built elsewhere and copied in, so add Google's delivery and refund fields here.
+
+    Matches the terms page: online access, no delivery charge, all sales final.
+    Never add aggregateRating or review unless real buyers' reviews are shown on the page.
+    """
+    days = lambda: {"@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY"}
+    for d in ("acc", "acc/ar", "pcc", "pcc/ar"):
+        f = os.path.join(ROOT, "exam-prep", d, "index.html")
+        t = open(f, encoding="utf-8").read()
+
+        def add(m):
+            j = json.loads(m.group(2))
+            if j.get("@type") != "Product":
+                return m.group(0)
+            o = j["offers"]
+            o["shippingDetails"] = {
+                "@type": "OfferShippingDetails",
+                "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": o["priceCurrency"]},
+                "shippingDestination": [{"@type": "DefinedRegion", "addressCountry": c} for c in EXAM_COUNTRIES],
+                "deliveryTime": {"@type": "ShippingDeliveryTime", "handlingTime": days(), "transitTime": days()}}
+            o["hasMerchantReturnPolicy"] = {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": EXAM_COUNTRIES,
+                "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"}
+            return m.group(1) + json.dumps(j, ensure_ascii=False) + m.group(3)
+        n = re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', add, t, flags=re.S)
+        if n != t:
+            open(f, "w", encoding="utf-8").write(n)
+
+
 def build():
     os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
     make_og_cards()
@@ -1380,6 +1415,7 @@ def build():
                 f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{par["path"]}"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p["path"]}"/>{images(p["key"], isar)}</url>')
     # FirstSit exam prep is built separately and copied into /exam-prep/
+    exam_offers()
     for p in ("/exam-prep/", "/exam-prep/acc/", "/exam-prep/pcc/"):
         for loc, pri in ((p, "0.8"), (p + "ar/", "0.7")):
             rows.append(
