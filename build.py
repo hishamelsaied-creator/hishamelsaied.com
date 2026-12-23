@@ -1302,6 +1302,8 @@ def exam_offers():
 EXAM_COMMENTS = [
     {"en": ("\u201cI have completed the test\u2026 It is a good practice and [I] like the interface.\u201d", "Sarah Makari", "Early tester, free practice exam"),
      "ar": ("«أكملت الاختبار… إنه تدريب جيد، وأعجبتني الواجهة».", "سارة مكاري", "من أوائل المجرّبين، الاختبار التجريبي المجاني. مترجم من الإنجليزية.")},
+    {"en": ("\u201cThe site is amazing, I have been exploring it for hours.\u201d", "Mahmoud Raheel", "Early tester, FirstSit ACC"),
+     "ar": ("«الموقع رائع، وأنا أستكشفه منذ ساعات».", "محمود رحيل", "من أوائل المجرّبين، FirstSit ACC. مترجم من الإنجليزية.")},
 ]
 
 
