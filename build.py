@@ -1297,6 +1297,32 @@ def exam_offers():
             open(f, "w", encoding="utf-8").write(n)
 
 
+# Real tester comments for the main FirstSit page. Only what the person actually wrote, with their permission.
+# No stars and no Google review data until the person has given the rating themselves.
+EXAM_COMMENTS = [
+    {"en": ("\u201cI have completed the test\u2026 It is a good practice and [I] like the interface.\u201d", "Sarah Makari", "Early tester, free practice exam"),
+     "ar": ("«أكملت الاختبار… إنه تدريب جيد، وأعجبتني الواجهة».", "سارة مكاري", "من أوائل المجرّبين، الاختبار التجريبي المجاني. مترجم من الإنجليزية.")},
+]
+
+
+def exam_comments():
+    """Put the comments before the last section of /exam-prep/ and /exam-prep/ar/ (safe to run again)."""
+    for lang, d, title in (("en", "", "From people who tried it"), ("ar", "ar", "آراء من جرّبوه")):
+        f = os.path.join(ROOT, "exam-prep", d, "index.html")
+        t = open(f, encoding="utf-8").read()
+        n = re.sub(r"<!--tried-->.*?<!--/tried-->", "", t, flags=re.S)
+        figs = "".join(
+            '<figure style="margin:26px 0 0;max-width:680px;padding-inline-start:22px;border-inline-start:3px solid var(--gold)">'
+            f'<blockquote style="margin:0;font-family:var(--display);font-size:clamp(21px,4.8vw,28px);line-height:1.45">{q}</blockquote>'
+            f'<figcaption style="margin-top:16px;color:var(--mute)"><b style="color:var(--ink)">{who}</b><br>{how}</figcaption></figure>'
+            for q, who, how in (c[lang] for c in EXAM_COMMENTS))
+        sec = f'<!--tried--><section class="s soft" id="tried"><div class="wrap" style="display:block"><h2>{title}</h2>{figs}</div></section><!--/tried-->'
+        i = n.rindex("<section")
+        n = n[:i] + sec + n[i:]
+        if n != t:
+            open(f, "w", encoding="utf-8").write(n)
+
+
 def build():
     os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
     make_og_cards()
@@ -1416,6 +1442,7 @@ def build():
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p["path"]}"/>{images(p["key"], isar)}</url>')
     # FirstSit exam prep is built separately and copied into /exam-prep/
     exam_offers()
+    exam_comments()
     for p in ("/exam-prep/", "/exam-prep/acc/", "/exam-prep/pcc/"):
         for loc, pri in ((p, "0.8"), (p + "ar/", "0.7")):
             rows.append(
