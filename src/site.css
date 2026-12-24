@@ -752,10 +752,8 @@ html[dir="ltr"] .lg { font-weight: 500; }
 .dl.pf-dl span, [dir="rtl"] .dl.pf-dl span { text-align: start; }
 .dl.pf-dl b { flex: 0 1 38%; }
 .dl.pf-dl li > span { flex: 1 1 52%; }
-<<<<<<< ours
 .x-more { margin: 32px 0 0; max-width: none; color: var(--mist); }
 .x-more a { color: var(--gold); }
-=======
 /* Shop */
 .sh .x-shelf.sh-two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 940px; }
 .sh .sh-wide { padding: 0; }
@@ -768,4 +766,3 @@ html[dir="ltr"] .lg { font-weight: 500; }
 .dl-acts .btn[disabled] { opacity: .6; cursor: wait; }
 .site-footer .brand span { white-space: normal; }
 .light :focus-visible, .x-one :focus-visible { outline-color: var(--gold-deep); }
->>>>>>> theirs
