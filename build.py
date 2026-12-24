@@ -56,6 +56,11 @@ PAGES = [
         "desc": "Former regional HR director, 20+ years across the GCC, Europe and North America. ICF PCC, FCIPD, Hogan Certified. Adjunct Faculty at PwC Academy and EY.",
     },
     {
+        "key": "profile", "path": "/hisham-elsaied/", "nav": "Profile and sources",
+        "title": "Hisham Elsaied: Biography, Career, Books and Sources",
+        "desc": "Who is Hisham Elsaied? Biography of the Dubai executive coach, trainer, speaker and author: career, credentials, books, talks, photos and outside sources.",
+    },
+    {
         "key": "arabic-coach", "path": "/arabic-speaking-executive-coach-uae/", "nav": "Arabic-speaking coach",
         "title": "Arabic-Speaking Executive Coach in Dubai | Hisham Elsaied",
         "desc": "ICF PCC executive coach in Dubai who coaches in Arabic and English. For HR leaders and senior leaders across the UAE, Saudi Arabia and the Gulf.",
@@ -362,6 +367,11 @@ PAGES_AR = [
         "key": "about", "path": "/ar/about/", "nav": "نبذة عني",
         "title": "هشام السعيد، FCIPD وICF PCC | كوتش ومدرب تنفيذي في دبي",
         "desc": "مدير إقليمي سابق للموارد البشرية بخبرة تزيد على ٢٠ عاماً في الخليج وأوروبا وأمريكا الشمالية. معتمد ICF PCC وFCIPD وHogan. عضو هيئة تدريس في أكاديمية PwC وEY.",
+    },
+    {
+        "key": "profile", "path": "/ar/hisham-elsaied/", "nav": "السيرة والمصادر",
+        "title": "هشام السعيد: السيرة والمسيرة المهنية والكتب والمصادر",
+        "desc": "من هو هشام السعيد؟ سيرة الكوتش التنفيذي والمدرب والمتحدث والمؤلف المقيم في دبي: مسيرته واعتماداته وكتبه ومحاضراته وصوره ومصادر خارجية.",
     },
     {
         "key": "arabic-coach", "path": "/ar/arabic-speaking-executive-coach-uae/", "nav": "كوتش تنفيذي عربي",
@@ -768,7 +778,7 @@ def person(ar=False):
         "@type": "Person",
         "@id": PERSON_ID,
         "name": "هشام السعيد" if ar else "Hisham Elsaied",
-        "alternateName": ["Hisham Elsaied" if ar else "هشام السعيد", "Hisham El Saied", "Hisham El-Saied", "Hesham Elsaied", "Hesham El Saied"],
+        "alternateName": ["Hisham Elsaied" if ar else "هشام السعيد", "Hisham ElSaied", "Hisham El Saied", "Hisham El-Saied", "Hesham Elsaied", "Hesham El Saied"],
         "givenName": "Hisham", "familyName": "Elsaied",
         "url": SITE + ("/ar/" if ar else "/"),
         "mainEntityOfPage": SITE + ("/ar/about/" if ar else "/about/"),
@@ -800,7 +810,7 @@ def person(ar=False):
              "recognizedBy": {"@type": "Organization", "name": o}} for n, o in creds
         ],
         "award": ["Top 100 Global Power Leaders in HR, White Page International (2023)", "CIPD award winner", "Top 20 HR Influencers in the UAE 2025 (Favikon)"],
-        "sameAs": ["https://www.linkedin.com/in/hishamelsaied/", "https://x.com/hishamelsaied",
+        "sameAs": ["https://www.linkedin.com/in/hishamelsaied/", "https://www.linkedin.com/company/hishamelsaied/", "https://x.com/hishamelsaied",
                    "https://informaconnect.com/hr-summit-expo/speakers/hisham-elsaied-fcipd/"],
     }
 
@@ -968,6 +978,14 @@ def graph(page, ar=False):
             for i, (t, n, u, d, pub) in enumerate(MEDIA)]})
     if k == "about":
         g.append({"@type": "ProfilePage", "url": SITE + page["path"], "inLanguage": "ar" if ar else "en", "mainEntity": {"@id": PERSON_ID}})
+    if k == "profile":
+        # Sources are read from the page itself, so the visible list and the markup can't drift apart.
+        body = open(os.path.join(SRC, "ar" if ar else "", "profile.html"), encoding="utf-8").read()
+        refs = re.findall(r'<li id="source-\d+"><a href="([^"]+)"[^>]*>(.*?)</a></li>', body)
+        g[0]["mainEntityOfPage"] = SITE + page["path"]
+        g[0]["subjectOf"] = [{"@type": "WebPage", "name": t, "url": u} for u, t in refs if "amazon.com" not in u]
+        g.append({"@type": "ProfilePage", "@id": SITE + page["path"] + "#profile", "url": SITE + page["path"], "name": page["title"], "inLanguage": "ar" if ar else "en",
+                  "dateCreated": "2026-12-24", "dateModified": gitdate(k, ar), "mainEntity": {"@id": PERSON_ID}, "citation": [u for u, _ in refs]})
     if page["nav"]:
         g.append(breadcrumb(page, ar))
     return {"@context": "https://schema.org", "@graph": g}
@@ -1025,6 +1043,7 @@ FOOTER = """<footer class="site-footer">
     </div>
     <div class="foot-links">
       <a href="/about/">About</a>
+      <a href="/hisham-elsaied/">Profile and sources</a>
       <a href="/coaching/">Coaching</a>
       <a href="/training/">Training</a>
       <a href="/speaking/">Speaking and workshops</a>
@@ -1063,6 +1082,7 @@ FOOTER_AR = """<footer class="site-footer">
     </div>
     <div class="foot-links">
       <a href="/ar/about/">نبذة عني</a>
+      <a href="/ar/hisham-elsaied/">السيرة والمصادر</a>
       <a href="/ar/coaching/">الكوتشينج</a>
       <a href="/ar/training/">التدريب</a>
       <a href="/ar/speaking/">المحاضرات وورش العمل</a>
@@ -1093,7 +1113,7 @@ FOOTER_AR = """<footer class="site-footer">
 </footer>"""
 
 
-OG = {"training": "og-speaking.jpg", "tr-leadership": "og-speaking.jpg", "tr-hr": "og-speaking.jpg", "tr-arabic": "og-speaking.jpg", "tr-saudi": "og-speaking.jpg", "tr-cq": "og-speaking.jpg", "speaking": "og-speaking.jpg", "about": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
+OG = {"training": "og-speaking.jpg", "tr-leadership": "og-speaking.jpg", "tr-hr": "og-speaking.jpg", "tr-arabic": "og-speaking.jpg", "tr-saudi": "og-speaking.jpg", "tr-cq": "og-speaking.jpg", "speaking": "og-speaking.jpg", "about": "og-about.jpg", "profile": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
 
 
 def og_img(page, ar=False):
@@ -1156,7 +1176,7 @@ def head(page, ar=False):
 <link rel="canonical" href="{url}">
 {alts}
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="{'profile' if page['key'] == 'about' else 'website'}">
+<meta property="og:type" content="{'profile' if page['key'] in ('about', 'profile') else 'website'}">
 <meta property="og:site_name" content="{'هشام السعيد' if ar else 'Hisham Elsaied'}">
 <meta property="og:title" content="{page["title"]}">
 <meta property="og:description" content="{page["desc"]}">

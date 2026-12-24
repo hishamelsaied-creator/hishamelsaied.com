@@ -739,3 +739,16 @@ html[dir="ltr"] .lg { font-weight: 500; }
   .steps li { padding-top: 14px; gap: 8px; }
   .steps li::before { font-size: 1.6rem; }
 }
+
+/* Profile and sources page */
+.pf-ref { unicode-bidi: isolate; display: inline-block; font-size: .68em; line-height: 0; margin-inline-start: 3px; }
+.pf-ref a { text-decoration: none; font-weight: 700; color: var(--gold-deep); padding: 6px 2px; }
+.dark .pf-ref a { color: var(--gold); }
+.pf-sources { margin: 0; padding-inline-start: 1.6em; display: flex; flex-direction: column; gap: 14px; color: var(--slate); }
+.pf-sources a { color: var(--night); overflow-wrap: anywhere; }
+.pf-sources li { scroll-margin-top: 110px; }
+.pf-sources li:target { background: var(--ivory-line); }
+[dir="rtl"] .pf-sources { list-style: arabic-indic; }
+.dl.pf-dl span, [dir="rtl"] .dl.pf-dl span { text-align: start; }
+.dl.pf-dl b { flex: 0 1 38%; }
+.dl.pf-dl li > span { flex: 1 1 52%; }
