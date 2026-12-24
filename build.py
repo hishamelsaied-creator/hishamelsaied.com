@@ -42,8 +42,8 @@ PAGES = [
     },
     {
         "key": "speaking", "path": "/speaking/", "nav": "Speaking and workshops",
-        "title": "Keynote Speaker in Dubai | Leadership and HR Speaker",
-        "desc": "Keynote speaker in Dubai for leadership and HR events: keynotes, masterclasses and workshops on leading people, HR capability and talent, in Arabic and English.",
+        "title": "HR and Leadership Keynote Speaker, Dubai and Abu Dhabi",
+        "desc": "HR and leadership speaker for conferences in Dubai, Abu Dhabi and the GCC. Former regional HR director. Keynotes, masterclasses and panels in Arabic and English.",
     },
     {
         "key": "media", "path": "/media/", "nav": "Media",
@@ -355,8 +355,8 @@ PAGES_AR = [
     },
     {
         "key": "speaking", "path": "/ar/speaking/", "nav": "المحاضرات وورش العمل",
-        "title": "متحدث رئيسي في دبي | القيادة والموارد البشرية",
-        "desc": "متحدث رئيسي في دبي لفعاليات القيادة والموارد البشرية: كلمات رئيسية ومحاضرات وورش عمل عن قيادة الأفراد وقدرات الموارد البشرية والمواهب، بالعربية والإنجليزية.",
+        "title": "متحدث في القيادة والموارد البشرية | دبي وأبوظبي",
+        "desc": "متحدث رئيسي لمؤتمرات الموارد البشرية والقيادة في دبي وأبوظبي والخليج. مدير إقليمي سابق للموارد البشرية. كلمات وورش عمل وجلسات نقاش بالعربية والإنجليزية.",
     },
     {
         "key": "media", "path": "/ar/media/", "nav": "الإعلام",
@@ -909,6 +909,8 @@ def graph(page, ar=False):
                              "Keynotes, conference masterclasses and half-day or one-day workshops on leading people, HR capability, and talent and assessment, in Arabic or English.",
                              page["path"], "Leadership and HR speaking and workshops"))
         g[-1]["areaServed"] = g[-1]["areaServed"] + [{"@type": "Country", "name": "France"}]
+        g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in visible_faq("ar/speaking.html" if ar else "speaking.html")]})
     if k in ("res-picker", "res-planner", "res-feedback", "res-transition", "res-hrd"):
         g.append({"@type": "WebApplication", "name": page["nav"], "description": page["desc"], "url": SITE + page["path"],
                   "applicationCategory": "BusinessApplication", "operatingSystem": "Any", "inLanguage": "ar" if ar else "en",

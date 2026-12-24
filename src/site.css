@@ -752,3 +752,5 @@ html[dir="ltr"] .lg { font-weight: 500; }
 .dl.pf-dl span, [dir="rtl"] .dl.pf-dl span { text-align: start; }
 .dl.pf-dl b { flex: 0 1 38%; }
 .dl.pf-dl li > span { flex: 1 1 52%; }
+.x-more { margin: 32px 0 0; max-width: none; color: var(--mist); }
+.x-more a { color: var(--gold); }
