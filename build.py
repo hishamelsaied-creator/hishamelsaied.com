@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 SITE = "https://hishamelsaied.com"
 import hashlib as _h
-UPDATED = "2" + _h.md5(b"".join(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", f), "rb").read() for f in ("site.css", "rtl.css", "site.js", "selfcheck.js", "resources.js"))).hexdigest()[:9]
+UPDATED = "2" + _h.md5(b"".join(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", f), "rb").read() for f in ("site.css", "rtl.css", "site.js", "selfcheck.js", "resources.js", "shop-download.js"))).hexdigest()[:9]
 # Cloudflare Web Analytics (free, no cookies, no personal data). Paste the site token to switch visitor counting on.
 CF_TOKEN = "d1a2b371a36f49f2816c70159565f88a"
 BEACON = ("\n<script type=\"module\" defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{\"token\": \"" + CF_TOKEN + "\"}'></script>") if CF_TOKEN else ""
@@ -129,6 +129,11 @@ PAGES = [
         "key": "self-check", "path": "/hr-self-check/", "nav": "HR self-check",
         "title": "How Does Your CEO See HR? Free Self-Check | Hisham Elsaied",
         "desc": "A free 3-minute self-check for HR managers and directors in the Gulf. 15 questions, with a results dashboard and heat map sent to you by email.",
+    },
+    {
+        "key": "shop", "path": "/shop/", "nav": "Shop",
+        "title": "Shop: Books, ICF Exam Prep and Coaching | Hisham Elsaied",
+        "desc": "Buy The Moving Line as an ebook, FirstSit exam prep for the ICF ACC and PCC exams, or a single 60-minute coaching session with Hisham Elsaied.",
     },
     {
         "key": "books", "path": "/books/", "nav": "Books",
@@ -442,6 +447,11 @@ PAGES_AR = [
         "key": "self-check", "path": "/ar/hr-self-check/", "nav": "تقييم ذاتي لقادة الموارد البشرية",
         "title": "كيف يرى رئيسك التنفيذي الموارد البشرية؟ تقييم ذاتي مجاني",
         "desc": "تقييم ذاتي مجاني في ٣ دقائق لمديري الموارد البشرية في الخليج. ١٥ سؤالاً، وتصلك لوحة النتائج والخريطة الحرارية على بريدك الإلكتروني.",
+    },
+    {
+        "key": "shop", "path": "/ar/shop/", "nav": "المتجر",
+        "title": "المتجر: كتب وتحضير لاختبارات ICF وكوتشينج | هشام السعيد",
+        "desc": "اشترِ كتاب The Moving Line إلكترونياً، أو تطبيق FirstSit للتحضير لاختباري ACC وPCC، أو جلسة كوتشينج واحدة لمدة ٦٠ دقيقة مع هشام السعيد.",
     },
     {
         "key": "books", "path": "/ar/books/", "nav": "الكتب",
@@ -964,10 +974,11 @@ def graph(page, ar=False):
             art_node["citation"] = [
                 {"@type": "CreativeWork", "name": "2025 ICF Global Coaching Study", "url": "https://coachingfederation.org/research/global-coaching-study", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}},
                 {"@type": "CreativeWork", "name": "2023 ICF Global Coaching Study, Executive Summary", "url": "https://coachingfederation.org/app/uploads/2023/04/2023ICFGlobalCoachingStudy_ExecutiveSummary.pdf", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}}]
-    if k in ("home", "books"):
-        for name, sub_, img, about in BOOKS:
+    if k in ("home", "books", "shop"):
+        for name, sub_, img, about in (BOOKS[:2] if k == "shop" else BOOKS):
             g.append({"@type": "Book", "name": name, "alternativeHeadline": sub_, "author": {"@id": PERSON_ID},
-                      "inLanguage": "en", "image": SITE + img, "about": about, "url": SITE + ("/ar/books/" if ar else "/books/"), **({"sameAs": AMAZON[name]} if name in AMAZON else {})})
+                      "inLanguage": "en", "image": SITE + img, "about": about, "url": SITE + ("/ar/books/" if ar else "/books/"), **({"sameAs": AMAZON[name]} if name in AMAZON else {}),
+                      **({"bookFormat": "https://schema.org/EBook", "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.stripe.com/5kQfZhg4HdSpaOd2o06Vq05"}} if name == "The Moving Line" else {})})
     if k == "media":
         g.append({"@type": "ItemList", "name": "Articles and podcasts by Hisham Elsaied", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "item": dict({"@type": (t if t != "VideoObject" or d else "CreativeWork"), "name": n, "url": u, ("author" if t == "Article" else "actor"): {"@id": PERSON_ID},
@@ -998,6 +1009,8 @@ def counterpart(page, ar):
         return "/" if ar else "/ar/"
     if page["key"] == "session-booked":
         return "/session-booked/" if ar else "/ar/session-booked/"
+    if page["key"] == "shop-download":
+        return "/shop/download/" if ar else "/ar/shop/download/"
     other = PAGES if ar else PAGES_AR
     return next(p["path"] for p in other if p["key"] == page["key"])
 
@@ -1005,7 +1018,7 @@ def counterpart(page, ar):
 def header(page, ar=False):
     pages = PAGES_AR if ar else PAGES
     base = "/ar" if ar else ""
-    order = ["coaching", "training", "organisations", "speaking", "media", "insights", "resources", "about", "contact"]
+    order = ["coaching", "training", "organisations", "speaking", "media", "insights", "resources", "shop", "about", "contact"]
     links = []
     for key in order:
         p = next(x for x in pages if x["key"] == key)
@@ -1050,6 +1063,7 @@ FOOTER = """<footer class="site-footer">
       <a href="/training/">Training</a>
       <a href="/speaking/">Speaking and workshops</a>
       <a href="/media/">Media</a>
+      <a href="/shop/">Shop</a>
       <a href="/books/">Books</a>
       <a href="/coaching-for-organisations/">For organisations</a>
       <a href="/insights/">Insights</a>
@@ -1089,6 +1103,7 @@ FOOTER_AR = """<footer class="site-footer">
       <a href="/ar/training/">التدريب</a>
       <a href="/ar/speaking/">المحاضرات وورش العمل</a>
       <a href="/ar/media/">الإعلام</a>
+      <a href="/ar/shop/">المتجر</a>
       <a href="/ar/books/">الكتب</a>
       <a href="/ar/coaching-for-organisations/">للمؤسسات</a>
       <a href="/ar/insights/">مقالات</a>
@@ -1372,6 +1387,7 @@ def build():
     shutil.copy(os.path.join(SRC, "site.js"), os.path.join(ROOT, "assets", "site.js"))
     shutil.copy(os.path.join(SRC, "selfcheck.js"), os.path.join(ROOT, "assets", "selfcheck.js"))
     shutil.copy(os.path.join(SRC, "resources.js"), os.path.join(ROOT, "assets", "resources.js"))
+    shutil.copy(os.path.join(SRC, "shop-download.js"), os.path.join(ROOT, "assets", "shop-download.js"))
     for ar, pages in ((False, PAGES), (True, PAGES_AR)):
         for page in pages:
             src = os.path.join(SRC, "ar" if ar else "", page["key"] + ".html")
@@ -1454,6 +1470,42 @@ def build():
         html = head(tp, ar).replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex">') \
             + header(tp, ar) + "\n\n<main>\n" + tp["body"].replace("CAL", "https://app.cronofy.com/add_to_calendar/scheduling/ZOT6eIZc") + "\n</main>\n\n" + (FOOTER_AR if ar else FOOTER) + \
             f'\n\n<script src="/assets/site.js?v={UPDATED}" defer></script>{BEACON}\n</body>\n</html>\n'
+        out = os.path.join(ROOT, tp["path"].strip("/"), "index.html")
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        open(out, "w", encoding="utf-8").write(html)
+    # Ebook download page after paying (noindex, not in the sitemap). The files in /shop/files/ are encrypted; the key comes in the link Stripe sends buyers to.
+    dl = {
+        False: {"key": "shop-download", "path": "/shop/download/", "nav": None, "title": "Your ebook | Hisham Elsaied", "desc": "Download The Moving Line by Hisham Elsaied.",
+                "t": ["Your order", "Thank you. Here's your book.", "The Moving Line, in two formats. Take both if you like.", "Download PDF", "Best on a computer or tablet, 21 MB", "Download EPUB", "Best on a phone, in Apple Books or Google Play Books, 9 MB",
+                      "Copy my download link", "Save this link if you want to download again on another device. It's for you only, so please don't share it.", "Nothing downloading? If you opened this page inside an app such as LinkedIn or Gmail, copy the link and open it in Safari or Chrome.", "Any problem, email", "This page needs the full link you got after paying.",
+                      {"busy": "Preparing your file…", "done": "Done. Check your downloads.", "fail": "That didn't work. Check your connection and try again.", "nokey": "This link is incomplete. Use the full link you got after paying, or email me and I'll sort it out.", "copied": "Link copied"}]},
+        True: {"key": "shop-download", "path": "/ar/shop/download/", "nav": None, "title": "كتابك الإلكتروني | هشام السعيد", "desc": "تحميل كتاب The Moving Line لهشام السعيد.",
+               "t": ["طلبك", "شكراً لك. هذا كتابك.", "كتاب <bdi>The Moving Line</bdi> بصيغتين. حمّل الاثنتين إن أردت.", "تحميل <bdi>PDF</bdi>", "الأنسب للحاسوب والجهاز اللوحي، ٢١ ميغابايت", "تحميل <bdi>EPUB</bdi>", "الأنسب للهاتف في <bdi>Apple Books</bdi> أو <bdi>Google Play Books</bdi>، ٩ ميغابايت",
+                     "انسخ رابط التحميل", "احتفظ بهذا الرابط إن أردت التحميل مرة أخرى على جهاز آخر. الرابط لك وحدك، فأرجو ألا تشاركه.", "لم يبدأ التحميل؟ إذا فتحت الصفحة داخل تطبيق مثل <bdi>LinkedIn</bdi> أو <bdi>Gmail</bdi>، انسخ الرابط وافتحه في <bdi>Safari</bdi> أو <bdi>Chrome</bdi>.", "لأي مشكلة راسلني على", "",
+                     {"busy": "جارٍ تجهيز الملف…", "done": "تم. راجع مجلد التنزيلات.", "fail": "لم ينجح التحميل. تحقق من الاتصال وحاول مرة أخرى.", "nokey": "الرابط غير مكتمل. استخدم الرابط الكامل الذي وصلك بعد الدفع، أو راسلني وسأرتّب الأمر.", "copied": "تم نسخ الرابط"}]}}
+    for ar, tp in dl.items():
+        t = tp["t"]
+        body = f"""  <section class="dark hero" style="padding-bottom:110px">
+    <div class="wrap stack-lg" style="max-width:860px">
+      <div class="stack">
+        <span class="label">{t[0]}</span>
+        <h1>{t[1]}</h1>
+        <p class="lead">{t[2]}</p>
+      </div>
+      <div class="dl-acts">
+        <div><button class="btn" type="button" data-f="pdf">{t[3]}</button><small>{t[4]}</small></div>
+        <div><button class="btn line" type="button" data-f="epub">{t[5]}</button><small>{t[6]}</small></div>
+      </div>
+      <p id="dl-msg" role="status" aria-live="polite" style="color:var(--gold);min-height:1.7em"></p>
+      <div class="stack"><p>{t[8]}</p><div><button class="btn line" type="button" id="dl-copy">{t[7]}</button></div>
+      <p>{t[9]}</p><p>{t[10]} <a href="mailto:hisham@hishamelsaied.com" dir="ltr">hisham@hishamelsaied.com</a> &nbsp;·&nbsp; <a id="dl-lang" href="{'/shop/download/' if ar else '/ar/shop/download/'}" lang="{'en' if ar else 'ar'}" style="color:var(--gold)">{'English' if ar else 'العربية'}</a></p></div>
+    </div>
+  </section>
+  <script>window.DL = {json.dumps(t[12], ensure_ascii=False)};</script>
+  <script src="/assets/shop-download.js?v={UPDATED}" defer></script>"""
+        html = head(tp, ar).replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">') \
+            + header(tp, ar) + "\n\n<main>\n" + body + "\n</main>\n\n" + (FOOTER_AR if ar else FOOTER) + \
+            f'\n\n<script src="/assets/site.js?v={UPDATED}" defer></script>\n</body>\n</html>\n'
         out = os.path.join(ROOT, tp["path"].strip("/"), "index.html")
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, "w", encoding="utf-8").write(html)
