@@ -136,6 +136,11 @@ PAGES = [
         "desc": "Buy The Moving Line as an ebook, FirstSit exam prep for the ICF ACC and PCC exams, or a single 60-minute coaching session with Hisham Elsaied.",
     },
     {
+        "key": "newsletter", "path": "/newsletter/", "nav": "Newsletter",
+        "title": "Can I close the door? | Newsletter by Hisham Elsaied",
+        "desc": "A free weekly leadership newsletter by Hisham Elsaied, executive coach in Dubai and former HR director. One honest conversation about work, every week.",
+    },
+    {
         "key": "books", "path": "/books/", "nav": "Books",
         "title": "Books by Hisham Elsaied | The Moving Line, The Hidden Board",
         "desc": "Books by Hisham Elsaied, executive coach in Dubai: The Moving Line, on the race to build a thinking machine, The Hidden Board, and a book on leadership and AI.",
@@ -452,6 +457,11 @@ PAGES_AR = [
         "key": "shop", "path": "/ar/shop/", "nav": "المتجر",
         "title": "المتجر: كتب وتحضير لاختبارات ICF وكوتشينج | هشام السعيد",
         "desc": "اشترِ كتاب The Moving Line إلكترونياً، أو تطبيق FirstSit للتحضير لاختباري ACC وPCC، أو جلسة كوتشينج واحدة لمدة ٦٠ دقيقة مع هشام السعيد.",
+    },
+    {
+        "key": "newsletter", "path": "/ar/newsletter/", "nav": "النشرة الأسبوعية",
+        "title": "ممكن أقفل الباب؟ | نشرة هشام السعيد عن القيادة والعمل",
+        "desc": "نشرة أسبوعية مجانية عن القيادة والموارد البشرية يكتبها هشام السعيد، كوتش تنفيذي في دبي ومدير موارد بشرية سابق. حديث صريح واحد عن العمل كل أسبوع.",
     },
     {
         "key": "books", "path": "/ar/books/", "nav": "الكتب",
@@ -989,6 +999,13 @@ def graph(page, ar=False):
                       "uploadDate": d, "description": n + ", with Hisham Elsaied."} if t == "VideoObject" and d else
                      {"genre": "Video interview", "description": n + ", with Hisham Elsaied.", "thumbnailUrl": "https://i.ytimg.com/vi/" + u.split("=")[-1] + "/hqdefault.jpg"} if t == "VideoObject" else {}))}
             for i, (t, n, u, d, pub) in enumerate(MEDIA)]})
+    if k == "newsletter":
+        g.append({"@type": "Periodical", "@id": SITE + page["path"] + "#newsletter", "name": "ممكن أقفل الباب؟" if ar else "Can I close the door?",
+                  "alternateName": "Can I close the door?" if ar else "ممكن أقفل الباب؟", "description": page["desc"], "url": SITE + page["path"],
+                  "inLanguage": "ar" if ar else "en", "isAccessibleForFree": True, "genre": "نشرة عن القيادة والعمل" if ar else "Leadership newsletter",
+                  "about": ["القيادة", "الترقية", "المدير الصعب", "الموارد البشرية", "الذكاء الاصطناعي في الإدارة"] if ar else ["Leadership", "Promotion", "Managing a difficult boss", "Human resources", "AI and leadership"],
+                  "image": SITE + "/img/" + og_img(page, ar), "author": {"@id": PERSON_ID}, "publisher": {"@id": PERSON_ID},
+                  "sameAs": "https://www.linkedin.com/newsletters/7541781248428654592/" if ar else "https://www.linkedin.com/newsletters/6928017520293462016/"})
     if k == "about":
         g.append({"@type": "ProfilePage", "url": SITE + page["path"], "inLanguage": "ar" if ar else "en", "mainEntity": {"@id": PERSON_ID}})
     if k == "profile":
@@ -1067,6 +1084,7 @@ FOOTER = """<footer class="site-footer">
       <a href="/books/">Books</a>
       <a href="/coaching-for-organisations/">For organisations</a>
       <a href="/insights/">Insights</a>
+      <a href="/newsletter/">Newsletter</a>
       <a href="/resources/">Free resources</a>
       <a href="/arabic-speaking-executive-coach-uae/">Arabic-speaking coach</a>
       <a href="/executive-coach-abu-dhabi/">Executive coach in Abu Dhabi</a>
@@ -1107,6 +1125,7 @@ FOOTER_AR = """<footer class="site-footer">
       <a href="/ar/books/">الكتب</a>
       <a href="/ar/coaching-for-organisations/">للمؤسسات</a>
       <a href="/ar/insights/">مقالات</a>
+      <a href="/ar/newsletter/">النشرة الأسبوعية</a>
       <a href="/ar/resources/">مصادر مجانية</a>
       <a href="/ar/arabic-speaking-executive-coach-uae/">كوتش تنفيذي عربي</a>
       <a href="/ar/executive-coach-abu-dhabi/">كوتش تنفيذي في أبوظبي</a>
@@ -1138,6 +1157,8 @@ def og_img(page, ar=False):
     if page["key"].startswith("art-"):
         slug = page["path"].strip("/").split("/")[-1]
         return f"og/{'ar-' if ar else ''}{slug}.jpg"
+    if page["key"] == "newsletter":
+        return "ar-og-newsletter.jpg" if ar else "og-newsletter.jpg"
     return OG.get(page["key"], "og-image.jpg")
 
 
@@ -1201,7 +1222,7 @@ def head(page, ar=False):
 <meta property="og:image" content="{SITE}/img/{og_img(page, ar)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{(page["nav"] + (' | هشام السعيد' if ar else ' | Hisham Elsaied')) if page["key"].startswith("art-") else ('هشام السعيد، كوتش تنفيذي ومتحدث في دبي' if ar else 'Hisham Elsaied, executive coach and speaker in Dubai')}">
+<meta property="og:image:alt" content="{(page["nav"] + (' | هشام السعيد' if ar else ' | Hisham Elsaied')) if page["key"].startswith("art-") else ('غلاف نشرة ممكن أقفل الباب؟ لهشام السعيد' if ar else 'Cover of the newsletter Can I close the door? by Hisham Elsaied') if page["key"] == "newsletter" else ('هشام السعيد، كوتش تنفيذي ومتحدث في دبي' if ar else 'Hisham Elsaied, executive coach and speaker in Dubai')}">
 <link rel="alternate" type="application/rss+xml" title="{'مقالات هشام السعيد' if ar else 'Hisham Elsaied: Insights'}" href="{SITE}{'/ar/feed.xml' if ar else '/feed.xml'}">
 <meta property="og:locale" content="{'ar_AE' if ar else 'en_AE'}">
 <meta property="og:locale:alternate" content="{'en_AE' if ar else 'ar_AE'}">
