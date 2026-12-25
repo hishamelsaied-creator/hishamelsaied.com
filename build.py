@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 SITE = "https://hishamelsaied.com"
 import hashlib as _h
-UPDATED = "2" + _h.md5(b"".join(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", f), "rb").read() for f in ("site.css", "rtl.css", "site.js", "selfcheck.js", "resources.js", "shop-download.js"))).hexdigest()[:9]
+UPDATED = "2" + _h.md5(b"".join(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "src", f), "rb").read() for f in ("site.css", "rtl.css", "site.js", "selfcheck.js", "resources.js", "shop-download.js", "shop-library.js"))).hexdigest()[:9]
 # Cloudflare Web Analytics (free, no cookies, no personal data). Paste the site token to switch visitor counting on.
 CF_TOKEN = "d1a2b371a36f49f2816c70159565f88a"
 BEACON = ("\n<script type=\"module\" defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{\"token\": \"" + CF_TOKEN + "\"}'></script>") if CF_TOKEN else ""
@@ -132,8 +132,8 @@ PAGES = [
     },
     {
         "key": "shop", "path": "/shop/", "nav": "Shop",
-        "title": "Shop: Books, ICF Exam Prep and Coaching | Hisham Elsaied",
-        "desc": "Buy The Moving Line as an ebook, FirstSit exam prep for the ICF ACC and PCC exams, or a single 60-minute coaching session with Hisham Elsaied.",
+        "title": "Shop: Leadership Ebooks, Audiobooks and Exam Prep | Hisham Elsaied",
+        "desc": "Leadership ebooks and audiobooks from $4.99, FirstSit exam prep for the ICF ACC and PCC exams, and single coaching sessions with Hisham Elsaied.",
     },
     {
         "key": "newsletter", "path": "/newsletter/", "nav": "Newsletter",
@@ -143,7 +143,7 @@ PAGES = [
     {
         "key": "books", "path": "/books/", "nav": "Books",
         "title": "Books by Hisham Elsaied | The Moving Line, The Hidden Board",
-        "desc": "Books by Hisham Elsaied, executive coach in Dubai: The Moving Line, on the race to build a thinking machine, The Hidden Board, and a book on leadership and AI.",
+        "desc": "Seven books by Hisham Elsaied, executive coach in Dubai, on leading people, work and AI, from The Old Job and Ask, Then Tell to The Moving Line.",
     },
     {
         "key": "insights", "path": "/insights/", "nav": "Insights",
@@ -466,7 +466,7 @@ PAGES_AR = [
     {
         "key": "shop", "path": "/ar/shop/", "nav": "المتجر",
         "title": "المتجر: كتب وتحضير لاختبارات ICF وكوتشينج | هشام السعيد",
-        "desc": "اشترِ كتاب The Moving Line إلكترونياً، أو تطبيق FirstSit للتحضير لاختباري ACC وPCC، أو جلسة كوتشينج واحدة لمدة ٦٠ دقيقة مع هشام السعيد.",
+        "desc": "كتب إلكترونية وصوتية في القيادة ابتداءً من ٤٫٩٩ دولار، وتطبيق FirstSit لاختباري ACC وPCC، وجلسات كوتشينج فردية مع هشام السعيد.",
     },
     {
         "key": "newsletter", "path": "/ar/newsletter/", "nav": "النشرة الأسبوعية",
@@ -476,7 +476,7 @@ PAGES_AR = [
     {
         "key": "books", "path": "/ar/books/", "nav": "الكتب",
         "title": "كتب هشام السعيد | The Moving Line و The Hidden Board",
-        "desc": "كتب هشام السعيد، الكوتش التنفيذي في دبي، عن الذكاء الاصطناعي والعقل البشري والقيادة في الشرق الأوسط.",
+        "desc": "كتب هشام السعيد، الكوتش التنفيذي في دبي، عن القيادة والعمل والذكاء الاصطناعي والعقل البشري.",
     },
     {
         "key": "insights", "path": "/ar/insights/", "nav": "مقالات",
@@ -775,6 +775,14 @@ BOOKS = [
     ("The Hidden Board", "How Your Brain Plays the Game of Being Human", "/img/book-the-hidden-board.jpg", "Psychology and popular science"),
     ("You Can't Fire the Machine", "Experience, blame and the future of leadership in the Middle East", "/img/book-you-cant-fire-the-machine-box.jpg", "Leadership and artificial intelligence in the Middle East"),
 ]
+# Ebooks and audiobooks sold on the shop page: title, subtitle, cover slug, subject, pages
+SHOP_BOOKS = [
+    ("The Old Job", "You got the new one. You're still doing the old one.", "the-old-job", "Leadership transitions"),
+    ("Can I Close the Door?", "The conversations we put off, and how to have them", "can-i-close-the-door", "Difficult conversations at work"),
+    ("Passed Over", "What to do when the promotion goes to someone else", "passed-over", "Careers and promotion"),
+    ("Ask, Then Tell", "Coaching for managers who don't have the time", "ask-then-tell", "Coaching skills for managers"),
+    ("Who Owns Your Time?", "The Long Story of Work", "who-owns-your-time", "History of work"),
+]
 AMAZON = {"The Moving Line": "https://www.amazon.com/dp/B0HRS7CQFY", "The Hidden Board": "https://www.amazon.com/dp/B0HR2QLZD5"}
 # Length of each YouTube video, read from YouTube on 25 Dec 2026
 VIDEO_LEN = {'TZ44uo-LleQ': 'PT33M38S', 'vZPfe2Lh18I': 'PT29M59S', '3u2RgcnxhOU': 'PT31M5S', 'S2xIsEFlZDY': 'PT32M49S', 'ojHBFPRFzeU': 'PT43M13S', 'z_S9lsvSaCY': 'PT37M16S'}
@@ -1013,6 +1021,13 @@ def graph(page, ar=False):
             g.append({"@type": "Book", "name": name, "alternativeHeadline": sub_, "author": {"@id": PERSON_ID},
                       "inLanguage": "en", "image": SITE + img, "about": about, "url": SITE + ("/ar/books/" if ar else "/books/"), **({"sameAs": AMAZON[name]} if name in AMAZON else {}),
                       **({"bookFormat": "https://schema.org/EBook", "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.stripe.com/5kQfZhg4HdSpaOd2o06Vq05"}} if name == "The Moving Line" else {})})
+    if k == "shop":
+        links = re.findall(r'href="(https://buy\.stripe\.com/[^"]+)"[^>]*>', open(os.path.join(SRC, "shop.html"), encoding="utf-8").read())
+        for i, (name, sub_, slug, about) in enumerate(SHOP_BOOKS):
+            if len(links) < 11: break
+            g.append({"@type": "Book", "name": name, "alternativeHeadline": sub_, "author": {"@id": PERSON_ID}, "inLanguage": "en", "image": f"{SITE}/img/book-{slug}.jpg", "about": about, "url": SITE + page["path"] + "#ebooks",
+                      "workExample": [{"@type": "Book", "bookFormat": "https://schema.org/" + fmt, "inLanguage": "en", "offers": {"@type": "Offer", "price": price, "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": links[2 * i + n]}}
+                                      for n, fmt, price in ((1, "EBook", "4.99"), (0, "AudiobookFormat", "7.99"))]})
     if k == "ai-speaker":
         _t, _n, _u, _d, _p = next(m for m in MEDIA if m[2].endswith("z_S9lsvSaCY"))
         g.append({"@type": "VideoObject", "name": _n, "url": _u, "embedUrl": _u.replace("watch?v=", "embed/"), "thumbnailUrl": "https://i.ytimg.com/vi/z_S9lsvSaCY/hqdefault.jpg",
@@ -1055,6 +1070,8 @@ def counterpart(page, ar):
         return "/" if ar else "/ar/"
     if page["key"] == "session-booked":
         return "/session-booked/" if ar else "/ar/session-booked/"
+    if page["key"] == "shop-library":
+        return "/shop/library/" if ar else "/ar/shop/library/"
     if page["key"] == "shop-download":
         return "/shop/download/" if ar else "/ar/shop/download/"
     other = PAGES if ar else PAGES_AR
@@ -1437,7 +1454,7 @@ def build():
     shutil.copy(os.path.join(SRC, "site.js"), os.path.join(ROOT, "assets", "site.js"))
     shutil.copy(os.path.join(SRC, "selfcheck.js"), os.path.join(ROOT, "assets", "selfcheck.js"))
     shutil.copy(os.path.join(SRC, "resources.js"), os.path.join(ROOT, "assets", "resources.js"))
-    shutil.copy(os.path.join(SRC, "shop-download.js"), os.path.join(ROOT, "assets", "shop-download.js"))
+    for f in ("shop-download.js", "shop-library.js"): shutil.copy(os.path.join(SRC, f), os.path.join(ROOT, "assets", f))
     for ar, pages in ((False, PAGES), (True, PAGES_AR)):
         for page in pages:
             src = os.path.join(SRC, "ar" if ar else "", page["key"] + ".html")
@@ -1553,6 +1570,40 @@ def build():
   </section>
   <script>window.DL = {json.dumps(t[12], ensure_ascii=False)};</script>
   <script src="/assets/shop-download.js?v={UPDATED}" defer></script>"""
+        html = head(tp, ar).replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">') \
+            + header(tp, ar) + "\n\n<main>\n" + body + "\n</main>\n\n" + (FOOTER_AR if ar else FOOTER) + \
+            f'\n\n<script src="/assets/site.js?v={UPDATED}" defer></script>\n</body>\n</html>\n'
+        out = os.path.join(ROOT, tp["path"].strip("/"), "index.html")
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        open(out, "w", encoding="utf-8").write(html)
+    # The buyer's library for the ebooks and audiobooks (noindex, not in the sitemap). Files in /shop/files/ are encrypted; the key comes in the link after paying.
+    lib = {
+        False: {"key": "shop-library", "path": "/shop/library/", "nav": None, "title": "Your books | Hisham Elsaied", "desc": "Read and listen to the books you bought from Hisham Elsaied.",
+                "h": ["Your order", "Thank you for your order.", "Download your books to keep. Audiobooks also play right here.", "Copy my link", "Save this link so you can come back on any device. It's for you only, so please don't share it.", "Nothing downloading? If you opened this page inside an app such as LinkedIn or Gmail, copy the link and open it in Safari or Chrome.", "Any problem, email"],
+                "t": {"pdf": "Download PDF", "pdfn": "Best on a computer or tablet,", "epub": "Download EPUB", "epubn": "Best on a phone, in Apple Books or Google Play Books,", "mp3": "Download audiobook", "mp3n": "One MP3 with chapters,", "mb": "% MB", "listen": "Listen here", "resume": "Carry on listening", "chapters": "Chapters", "load": "Loading…", "part": "Preparing part % of %…", "opening": "Opening your books…",
+                      "busy": "Preparing your file…", "done": "Done. Check your downloads.", "fail": "That didn't work. Check your connection and try again.", "failopen": "Your books didn't load. Check your connection and refresh the page, or email me.", "nokey": "This link is incomplete. Use the full link you got after paying, or email me and I'll sort it out.", "copied": "Link copied"}},
+        True: {"key": "shop-library", "path": "/ar/shop/library/", "nav": None, "title": "كتبك | هشام السعيد", "desc": "اقرأ واستمع إلى الكتب التي اشتريتها من هشام السعيد.",
+               "h": ["طلبك", "شكراً لطلبك.", "حمّل كتبك لتحتفظ بها. ويمكنك أيضاً تشغيل الكتب الصوتية هنا.", "انسخ الرابط", "احتفظ بهذا الرابط لتعود إليه من أي جهاز. الرابط لك وحدك، فأرجو ألا تشاركه.", "لم يبدأ التحميل؟ إذا فتحت الصفحة داخل تطبيق مثل <bdi>LinkedIn</bdi> أو <bdi>Gmail</bdi>، انسخ الرابط وافتحه في <bdi>Safari</bdi> أو <bdi>Chrome</bdi>.", "لأي مشكلة راسلني على"],
+               "t": {"pdf": "تحميل PDF", "pdfn": "الأنسب للحاسوب والجهاز اللوحي،", "epub": "تحميل EPUB", "epubn": "الأنسب للهاتف في Apple Books أو Google Play Books،", "mp3": "تحميل الكتاب الصوتي", "mp3n": "ملف MP3 واحد مقسّم إلى فصول،", "mb": "% ميغابايت", "listen": "استمع هنا", "resume": "أكمل الاستماع", "chapters": "الفصول", "load": "جارٍ التحميل…", "part": "جارٍ تجهيز الجزء % من %…", "opening": "جارٍ فتح كتبك…",
+                     "busy": "جارٍ تجهيز الملف…", "done": "تم. راجع مجلد التنزيلات.", "fail": "لم ينجح ذلك. تحقق من الاتصال وحاول مرة أخرى.", "failopen": "لم تُفتح كتبك. تحقق من الاتصال وأعد تحميل الصفحة، أو راسلني.", "nokey": "الرابط غير مكتمل. استخدم الرابط الكامل الذي وصلك بعد الدفع، أو راسلني وسأرتّب الأمر.", "copied": "تم نسخ الرابط"}}}
+    for ar, tp in lib.items():
+        h = tp["h"]
+        num = '(n)=>String(n).replace(/[0-9]/g,(d)=>"٠١٢٣٤٥٦٧٨٩"[d])' if ar else "String"
+        body = f"""  <section class="dark hero" style="padding-bottom:110px">
+    <div class="wrap stack-lg" style="max-width:980px">
+      <div class="stack">
+        <span class="label">{h[0]}</span>
+        <h1>{h[1]}</h1>
+        <p class="lead">{h[2]}</p>
+      </div>
+      <p id="dl-msg" role="status" aria-live="polite" style="color:var(--gold);min-height:1.7em"></p>
+      <div id="lib"></div>
+      <div class="stack"><p>{h[4]}</p><div><button class="btn line" type="button" id="dl-copy">{h[3]}</button></div>
+      <p>{h[5]}</p><p>{h[6]} <a href="mailto:hisham@hishamelsaied.com" dir="ltr">hisham@hishamelsaied.com</a> &nbsp;·&nbsp; <a href="{'/shop/library/' if ar else '/ar/shop/library/'}" lang="{'en' if ar else 'ar'}" style="color:var(--gold)">{'English' if ar else 'العربية'}</a></p></div>
+    </div>
+  </section>
+  <script>window.LIB = {json.dumps(tp["t"], ensure_ascii=False)}; window.LIB.num = {num};</script>
+  <script src="/assets/shop-library.js?v={UPDATED}" defer></script>"""
         html = head(tp, ar).replace('<meta name="robots" content="index, follow, max-image-preview:large">', '<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">') \
             + header(tp, ar) + "\n\n<main>\n" + body + "\n</main>\n\n" + (FOOTER_AR if ar else FOOTER) + \
             f'\n\n<script src="/assets/site.js?v={UPDATED}" defer></script>\n</body>\n</html>\n'
