@@ -86,6 +86,13 @@
     go(0); play();
   }
 
+  // Speaker kit: copy buttons
+  document.querySelectorAll("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var note = b.nextElementSibling, text = [].map.call(document.getElementById(b.dataset.copy).querySelectorAll("p"), function (p) { return p.textContent; }).join("\n\n");
+      try { navigator.clipboard.writeText(text).then(function () { note.textContent = T.copied; }, function () { note.textContent = T.copyFail; }); } catch (e) { note.textContent = T.copyFail; }
+    });
+  });
   // About page: copy biography
   var copyBtn = document.getElementById("copy-bio");
   if (copyBtn) {
@@ -106,7 +113,7 @@
 
   // Invitation to the self-check: once per visitor, after 30 seconds or a scroll
   (function () {
-    if (/self-check|contact|session-booked|shop|newsletter|\/books\/[^/]+\/|\/resources\/[^/]+\//.test(location.pathname)) return;
+    if (/self-check|contact|session-booked|shop|newsletter|speaker-kit|\/books\/[^/]+\/|\/resources\/[^/]+\//.test(location.pathname)) return;
     var seen = false;
     try { seen = !!localStorage.getItem("sc-invite") || !!sessionStorage.getItem("pop-shown"); } catch (e) {}
     if (seen) return;
@@ -150,7 +157,7 @@
 
   // Second invitation: a single paid session, for visitors who stay longer
   (function () {
-    if (/self-check|contact|session-booked|shop|newsletter|\/books\/[^/]+\/|\/resources\/[^/]+\//.test(location.pathname)) return;
+    if (/self-check|contact|session-booked|shop|newsletter|speaker-kit|\/books\/[^/]+\/|\/resources\/[^/]+\//.test(location.pathname)) return;
     var start = Date.now();
     try {
       if (localStorage.getItem("ss-invite")) return;

@@ -375,7 +375,7 @@ PAGES_AR = [
     },
     {
         "key": "speaking", "path": "/ar/speaking/", "nav": "المحاضرات وورش العمل",
-        "title": "متحدث في القيادة والموارد البشرية | دبي وأبوظبي",
+        "title": "متحدث رئيسي في القيادة والموارد البشرية | دبي وأبوظبي",
         "desc": "متحدث رئيسي لمؤتمرات الموارد البشرية والقيادة في دبي وأبوظبي والخليج. مدير إقليمي سابق للموارد البشرية. كلمات وورش عمل وجلسات نقاش بالعربية والإنجليزية.",
     },
     {
@@ -690,6 +690,12 @@ PAGES_AR = [
     },
 ]
 
+# Biography, photos and talk descriptions for event organisers
+PAGES.append({"key": "speaker-kit", "path": "/speaker-kit/", "nav": "Speaker kit", "title": "Speaker Kit: Bio, Photos and Talks | Hisham Elsaied",
+    "desc": "Biography in three lengths, photos, talk descriptions and an introduction for Hisham Elsaied, bilingual leadership and AI speaker in Dubai."})
+PAGES_AR.append({"key": "speaker-kit", "path": "/ar/speaker-kit/", "nav": "ملف المتحدث", "title": "ملف المتحدث: السيرة والصور والمحاضرات | هشام السعيد",
+    "desc": "سيرة هشام السعيد بثلاثة أطوال، وصور، وأوصاف محاضرات، وتقديم جاهز. متحدث بالعربية والإنجليزية في القيادة والذكاء الاصطناعي، دبي."})
+
 # One page per ebook sold in the shop; the text is in src/book-*.html
 BOOK_PAGES = json.load(open(os.path.join(SRC, "book_pages.json"), encoding="utf-8")) if os.path.exists(os.path.join(SRC, "book_pages.json")) else []
 for _b in BOOK_PAGES:
@@ -869,7 +875,7 @@ def person(ar=False):
         "memberOf": [{"@type": "Organization", "name": "International Coaching Federation", "url": "https://coachingfederation.org/"},
                      {"@type": "Organization", "name": "Chartered Institute of Personnel and Development", "url": "https://www.cipd.org/"}],
         "homeLocation": {"@type": "City", "name": "Dubai", "containedInPlace": {"@type": "Country", "name": "United Arab Emirates"}},
-        "image": [SITE + "/img/hisham-closeup.jpg", SITE + "/img/ph-hrse-podium.jpg", SITE + "/img/ph-nice-qa.jpg", SITE + "/img/ph-speak-blue.jpg"],
+        "image": [SITE + "/img/hisham-elsaied-portrait.jpg", SITE + "/img/hisham-closeup.jpg", SITE + "/img/ph-hrse-podium.jpg", SITE + "/img/ph-nice-qa.jpg", SITE + "/img/ph-speak-blue.jpg"],
         "jobTitle": "كوتش تنفيذي ومدرب ومستشار في تطوير القيادات" if ar else "Executive Coach, Corporate Trainer and Leadership Development Consultant",
         "description": ("كوتش تنفيذي مقيم في دبي ومدير إقليمي سابق للموارد البشرية. يعمل مع مديري ومديرات الموارد البشرية في دول الخليج، ويقدّم برامج تدريبية للمؤسسات، ويتحدث في القيادة وقدرات الموارد البشرية والمواهب والتقييم، بالعربية والإنجليزية."
                         if ar else "Dubai-based executive coach and former regional HR director. Coaches HR managers and directors across the GCC, runs in-house training for organisations, and speaks on leadership, HR capability, and talent and assessment, in Arabic and English."),
@@ -1051,6 +1057,8 @@ def graph(page, ar=False):
                       **({"bookFormat": "https://schema.org/EBook", "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.stripe.com/5kQfZhg4HdSpaOd2o06Vq05"}} if name == "The Moving Line" else {})})
     if k in ("home", "books", "shop"):
         g += [book_node(b, ar) for b in BOOK_PAGES]
+    if k == "speaker-kit":
+        g.append({"@type": "WebPage", "@id": SITE + page["path"], "url": SITE + page["path"], "name": page["title"], "description": page["desc"], "inLanguage": "ar" if ar else "en", "about": {"@id": PERSON_ID}, "mainEntity": {"@id": PERSON_ID}})
     if k.startswith("book-"):
         b = next(x for x in BOOK_PAGES if "book-" + x["slug"] == k)
         g.append(book_node(b, ar))
@@ -1154,6 +1162,7 @@ FOOTER = """<footer class="site-footer">
       <a href="/coaching/">Coaching</a>
       <a href="/training/">Training</a>
       <a href="/speaking/">Speaking and workshops</a>
+      <a href="/speaker-kit/">Speaker kit</a>
       <a href="/media/">Media</a>
       <a href="/shop/">Shop</a>
       <a href="/books/">Books</a>
@@ -1195,6 +1204,7 @@ FOOTER_AR = """<footer class="site-footer">
       <a href="/ar/coaching/">الكوتشينج</a>
       <a href="/ar/training/">التدريب</a>
       <a href="/ar/speaking/">المحاضرات وورش العمل</a>
+      <a href="/ar/speaker-kit/">ملف المتحدث</a>
       <a href="/ar/media/">الإعلام</a>
       <a href="/ar/shop/">المتجر</a>
       <a href="/ar/books/">الكتب</a>
@@ -1224,7 +1234,7 @@ FOOTER_AR = """<footer class="site-footer">
 </footer>"""
 
 
-OG = {"training": "og-speaking.jpg", "tr-leadership": "og-speaking.jpg", "tr-hr": "og-speaking.jpg", "tr-arabic": "og-speaking.jpg", "tr-saudi": "og-speaking.jpg", "tr-cq": "og-speaking.jpg", "speaking": "og-speaking.jpg", "about": "og-about.jpg", "profile": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
+OG = {"speaker-kit": "og-speaking.jpg", "training": "og-speaking.jpg", "tr-leadership": "og-speaking.jpg", "tr-hr": "og-speaking.jpg", "tr-arabic": "og-speaking.jpg", "tr-saudi": "og-speaking.jpg", "tr-cq": "og-speaking.jpg", "speaking": "og-speaking.jpg", "about": "og-about.jpg", "profile": "og-about.jpg", "media": "og-media.jpg", "organisations": "og-organisations.jpg"}
 
 
 def og_img(page, ar=False):
