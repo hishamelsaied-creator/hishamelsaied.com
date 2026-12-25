@@ -207,6 +207,28 @@ ART_FAQ = {
         ('ما الفرق بين تخطيط التعاقب وبرنامج الإمكانات العالية؟', 'ينطلق تخطيط التعاقب من المنصب ويسأل من يستطيع شغله ومتى. وينطلق برنامج الإمكانات العالية من الشخص ويسأل إلى أين يمكن أن يصل. وتحتاج معظم المؤسسات إلى الاثنين، بالاعتماد على الأدلة نفسها.'),
         ('هل تخطيط التعاقب الوظيفي مطلوب في حكومة دبي؟', 'اعتمد قرار المجلس التنفيذي رقم (٨١) لسنة ٢٠٢٤ نظاماً لتخطيط التعاقب الوظيفي للموظفين المواطنين في الجهات الحكومية في دبي، مع بعض الاستثناءات مثل العقود المؤقتة والخاصة. راجع القرار الساري ودليل الإجراءات الصادر عن دائرة الموارد البشرية لحكومة دبي لمعرفة التفاصيل.'),
     ]},
+    'art-transition-plan': {'en': [
+        ('What should a leadership transition plan include?', 'What success looks like after a year, who to meet, two or three priorities, one early result, decisions about your team, and a list of old duties you will hand over. Split it into four stages: before you start, the first 30 days, days 31 to 90, and the rest of the first year.'),
+        ('How long does a leadership transition take?', 'Plan for a full year. The first 90 days shape how people see you, but it usually takes longer to change the team, build trust and show results.'),
+        ('Why do new leaders fail?', 'Often because they keep doing the job that got them promoted, change things before they have met people, or never agree with their boss what success looks like. Politics, culture and people issues are behind most transitions that go wrong.'),
+        ('What should I stop doing after a promotion?', 'Anything one of your team could do, decisions that belong to your successor, and correcting work yourself when you could explain what good looks like.'),
+    ], 'ar': [
+        ('ما الذي تتضمنه خطة الانتقال إلى دور قيادي؟', 'كيف يبدو النجاح بعد عام، ومن ستقابل، وأولويتان أو ثلاث، ونتيجة مبكرة واحدة، وقرارات بشأن فريقك، وقائمة بالمهام القديمة التي ستسلّمها. قسّمها إلى أربع مراحل: قبل البداية، وأول ٣٠ يوماً، ومن اليوم ٣١ إلى اليوم ٩٠، وبقية العام الأول.'),
+        ('كم يستغرق الانتقال إلى دور قيادي؟', 'خطط لعام كامل. أول ٩٠ يوماً تشكّل نظرة الناس إليك، لكن تغيير الفريق وبناء الثقة وإظهار النتائج تحتاج في الغالب إلى وقت أطول.'),
+        ('لماذا يفشل القادة الجدد؟', 'كثيراً ما يكون السبب أنهم يواصلون العمل الذي أوصلهم إلى الترقية، أو يغيّرون الأمور قبل أن يقابلوا الناس، أو لا يتفقون مع مديرهم على معنى النجاح. وترتبط أغلب حالات التعثر بالسياسة الداخلية والثقافة والناس.'),
+        ('ما الذي ينبغي أن أتوقف عنه بعد الترقية؟', 'كل ما يستطيع أحد أفراد فريقك القيام به، والقرارات التي صارت لمن خلفك، وتصحيح العمل بنفسك حين يمكنك أن تشرح ما هو العمل الجيد.'),
+    ]},
+    'art-passed-over': {'en': [
+        ('What should I do after being passed over for promotion?', 'Take a few days, congratulate the person who got the role, then ask the decision-maker what was missing and what they would need to see next time. Take on one piece of work from the next level and set a date to review whether anything has changed.'),
+        ('Why was I passed over when I am a top performer?', 'You may be too useful where you are, the people who decided may not know you, or they have seen your results but not your thinking. Sometimes there is a doubt nobody has told you about, so ask.'),
+        ('Should I quit after being passed over for promotion?', 'Not straight away. Give it about six months and write down what you expect to see by then. If you have no new responsibility, no clear answer and nobody senior speaking for you, start looking.'),
+        ('What if a less experienced person got the job?', 'Experience is only one part of the decision. Ask what they showed that you did not. If you get no example, that also tells you something about your chances there.'),
+    ], 'ar': [
+        ('ماذا أفعل إذا تجاوزتني الترقية؟', 'امنح نفسك بضعة أيام، وهنّئ من حصل على المنصب، ثم اسأل صاحب القرار عما كان ينقصك وما الذي يحتاج أن يراه في المرة القادمة. تولَّ عملاً واحداً من المستوى التالي، وحدد موعداً لتراجع هل تغيّر شيء.'),
+        ('لماذا لم أحصل على الترقية وأدائي ممتاز؟', 'ربما لأنك مفيد جداً في مكانك، أو لأن من اتخذوا القرار لا يعرفونك، أو لأنهم رأوا نتائجك ولم يسمعوا رأيك. وأحياناً يكون هناك شك لم يخبرك به أحد، فاسأل.'),
+        ('هل أستقيل بعد أن تجاوزتني الترقية؟', 'ليس فوراً. امنح الأمر نحو ستة أشهر، واكتب ما تتوقع أن تراه حتى ذلك الحين. فإن لم تحصل على مسؤولية جديدة ولا جواب واضح ولا أحد من كبار القادة يتحدث لصالحك، فابدأ البحث.'),
+        ('ماذا لو حصل على المنصب شخص أقل خبرة؟', 'الخبرة جزء من القرار وليست كله. اسأل عما أظهره ولم تُظهره أنت. وإن لم تحصل على مثال، فهذا أيضاً يخبرك شيئاً عن فرصك في ذلك المكان.'),
+    ]},
     'art-strategic': {'en': [
         ('What does it mean to think strategically at work?', 'It means looking beyond your own department and the current month, working out what is changing, and making clear choices about where time and money should go. It also means saying what you will not do.'),
         ('How can I become more strategic as a leader?', 'Protect about two hours a week for thinking, speak regularly to people outside your function, look for more than one explanation of a problem, bring options with a recommendation, and drop a priority each time you add one.'),

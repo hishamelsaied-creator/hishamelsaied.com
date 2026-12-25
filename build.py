@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-succession": "2026-12-21", "art-strategic": "2026-12-21", "art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
+ART_DATES = {"art-transition-plan": "2026-12-25", "art-passed-over": "2026-12-25", "art-succession": "2026-12-21", "art-strategic": "2026-12-21", "art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
 
 PAGES = [
     {
@@ -271,9 +271,19 @@ PAGES = [
         "desc": 'What CEOs want from their HR leader, why capable HR leaders miss out on influence, and six ways to build credibility with the executive team in the Gulf.',
     },
     {
+        "key": 'art-transition-plan', "path": '/insights/leadership-transition-plan/', "nav": 'Leadership transition plan',
+        "title": 'Leadership Transition Plan: Moving Into a Bigger Role',
+        "desc": 'A leadership transition plan and checklist for new directors and GMs: before you start, the first 30 and 90 days, the first year, and what to stop doing.',
+    },
+    {
+        "key": 'art-passed-over', "path": '/insights/passed-over-for-promotion/', "nav": 'Passed over for promotion',
+        "title": 'Passed Over for Promotion? What to Do Next',
+        "desc": 'Why strong performers get passed over for promotion, the four questions to ask the person who decided, and how to choose between staying and leaving.',
+    },
+    {
         "key": 'art-director-promo', "path": '/insights/how-to-get-promoted-to-director/', "nav": 'How to get promoted to director',
-        "title": 'How to Get Promoted to Director: A 12-Month Plan',
-        "desc": 'How to move from manager to director: what separates the two roles, six steps to take over twelve months, and what to do if you were passed over.',
+        "title": "How to Get Promoted to Director: A Former HR Director's Plan",
+        "desc": 'The manager to director transition from someone who sat on the HR side: what decision-makers look for, a 12-month plan, and why good managers stay stuck.',
     },
     {
         "key": 'art-choose-trainer', "path": '/insights/how-to-choose-a-corporate-trainer-uae/', "nav": 'How to choose a corporate trainer in the UAE',
@@ -594,6 +604,16 @@ PAGES_AR = [
         "desc": 'ما الذي يريده الرؤساء التنفيذيون من قائد الموارد البشرية، ولماذا يفقد قادة أكفاء تأثيرهم، وست خطوات لبناء المصداقية مع الفريق التنفيذي في الخليج.',
     },
     {
+        "key": 'art-transition-plan', "path": '/ar/insights/leadership-transition-plan/', "nav": 'خطة الانتقال إلى منصب قيادي',
+        "title": 'خطة الانتقال إلى منصب قيادي أكبر: من البداية إلى عام كامل',
+        "desc": 'خطة وقائمة مراجعة لمديري الإدارات والمديرين العامين الجدد: قبل البداية، وأول ٣٠ و٩٠ يوماً، والعام الأول، وما الذي عليك أن تتوقف عنه.',
+    },
+    {
+        "key": 'art-passed-over', "path": '/ar/insights/passed-over-for-promotion/', "nav": 'ماذا تفعل إذا تجاوزتك الترقية',
+        "title": 'لم تحصل على الترقية؟ لماذا يحدث هذا وماذا تفعل الآن',
+        "desc": 'لماذا تتجاوز الترقية أصحاب الأداء القوي، والأسئلة الأربعة التي تطرحها على صاحب القرار، وكيف تختار بين البقاء والمغادرة.',
+    },
+    {
         "key": 'art-director-promo', "path": '/ar/insights/how-to-get-promoted-to-director/', "nav": 'كيف تُرقّى إلى منصب مدير إدارة',
         "title": 'كيف تُرقّى إلى منصب مدير إدارة: خطة لاثني عشر شهراً',
         "desc": 'ما الذي يبحث عنه أصحاب القرار في مدير الإدارة الجديد، والتحولات من مدير إلى قائد أول، وخطة لاثني عشر شهراً، وكيف تجري الترقيات في المؤسسات الخليجية.',
@@ -756,18 +776,20 @@ BOOKS = [
     ("You Can't Fire the Machine", "Experience, blame and the future of leadership in the Middle East", "/img/book-you-cant-fire-the-machine-box.jpg", "Leadership and artificial intelligence in the Middle East"),
 ]
 AMAZON = {"The Moving Line": "https://www.amazon.com/dp/B0HRS7CQFY", "The Hidden Board": "https://www.amazon.com/dp/B0HR2QLZD5"}
+# Length of each YouTube video, read from YouTube on 25 Dec 2026
+VIDEO_LEN = {'TZ44uo-LleQ': 'PT33M38S', 'vZPfe2Lh18I': 'PT29M59S', '3u2RgcnxhOU': 'PT31M5S', 'S2xIsEFlZDY': 'PT32M49S', 'ojHBFPRFzeU': 'PT43M13S', 'z_S9lsvSaCY': 'PT37M16S'}
 MEDIA = [
     ("Article", "Why the Middle East needs a new kind of creative leadership", "https://campaignme.com/why-the-middle-east-needs-a-new-kind-of-creative-leadership/", "2025-07-31", "Campaign Middle East"),
     ("Article", "From Ancient History to the Digital Age: The Evolving Models of the HR Function", "https://www.thehrobserver.com/indepth/from-ancient-history-to-the-digital-age-the-evolving-models-of-the-hr-function/", "2024-09-16", "The HR Observer"),
     ("Article", "Situational Leadership: Do leaders have to be consistent?", "https://www.linkedin.com/pulse/situational-leadership-do-leaders-have-consistent-hisham-elsaied", "2022-07-19", "LinkedIn"),
     ("PodcastEpisode", "Redefining Employee Experience in a Multicultural Workforce", "https://audioboom.com/posts/8797374", "2025-10-29", "greytFM"),
     ("PodcastEpisode", "What Makes Cross-Cultural Collaboration Work?", "https://www.vantagecircle.com/en/blog/podcasts/vantage-influencers/what-makes-cross-cultural-collaboration-work/", "2024-11-28", "Vantage Circle"),
-    ("VideoObject", "The Manager Effect: the power to make or break the employee experience", "https://www.youtube.com/watch?v=TZ44uo-LleQ", None, 'Sana Khammash'),
-    ("VideoObject", 'Eclectic Leadership Movement Podcast', "https://www.youtube.com/watch?v=vZPfe2Lh18I", None, 'Eclectic Leadership'),
-    ("VideoObject", "5 O'Clock Tea Talks, episode 31, with host Seda Tekeci", "https://www.youtube.com/watch?v=3u2RgcnxhOU", None, 'Coach Magazine Global'),
-    ("VideoObject", 'Cross-cultural awareness', "https://www.youtube.com/watch?v=S2xIsEFlZDY", None, 'cultureA Podcast'),
-    ("VideoObject", 'Interview like a pro: inside the mind of your HR interviewer', "https://www.youtube.com/watch?v=ojHBFPRFzeU", None, 'Alchemy Search'),
-    ("VideoObject", 'Beyond benefits: how AI is redefining employee happiness', "https://www.youtube.com/watch?v=z_S9lsvSaCY", None, 'Employee Happiness Awards'),
+    ("VideoObject", "The Manager Effect: the power to make or break the employee experience", "https://www.youtube.com/watch?v=TZ44uo-LleQ", "2026-12-06T03:28:49-08:00", 'Sana Khammash'),
+    ("VideoObject", 'Eclectic Leadership Movement Podcast', "https://www.youtube.com/watch?v=vZPfe2Lh18I", "2025-10-21T03:11:02-07:00", 'Eclectic Leadership'),
+    ("VideoObject", "5 O'Clock Tea Talks, episode 31, with host Seda Tekeci", "https://www.youtube.com/watch?v=3u2RgcnxhOU", "2025-07-30T21:36:52-07:00", 'Coach Magazine Global'),
+    ("VideoObject", 'Cross-cultural awareness', "https://www.youtube.com/watch?v=S2xIsEFlZDY", "2024-04-17T21:30:08-07:00", 'cultureA Podcast'),
+    ("VideoObject", 'Interview like a pro: inside the mind of your HR interviewer', "https://www.youtube.com/watch?v=ojHBFPRFzeU", "2025-01-28T19:00:47-08:00", 'Alchemy Search'),
+    ("VideoObject", 'Beyond benefits: how AI is redefining employee happiness', "https://www.youtube.com/watch?v=z_S9lsvSaCY", "2025-06-18T05:45:50-07:00", 'Employee Happiness Awards'),
 ]
 
 
@@ -966,7 +988,9 @@ def graph(page, ar=False):
             "art-leadership-training": [("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
             "art-choose-trainer": [("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
             "art-training-impact": [("Transfer of training: a meta-analytic review", "https://doi.org/10.1177/0149206309352880", "Journal of Management"), ("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
-            "art-director-promo": [("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review")],
+            "art-transition-plan": [("Successfully transitioning to new leadership roles", "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/successfully-transitioning-to-new-leadership-roles", "McKinsey & Company")],
+            "art-passed-over": [("Talent hoarding in organizations", "https://www.aeaweb.org/research/talent-hoarding-organizations-germany", "American Economic Association"), ("The Peter Principle isn't just real, it's costly", "https://www.nber.org/digest/may18/peter-principle-isnt-just-real-its-costly", "NBER")],
+            "art-director-promo": [("Talent hoarding in organizations", "https://www.aeaweb.org/research/talent-hoarding-organizations-germany", "American Economic Association"), ("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review")],
             "art-coaching-process": [("The relationship between working alliance and client outcomes in coaching: a meta-analysis", "https://fis.leuphana.de/en/publications/the-relationship-between-working-alliance-and-client-outcomes-in-/", "Human Relations")],
             "art-hipo": [("How to keep your top talent", "https://hbr.org/2010/05/how-to-keep-your-top-talent", "Harvard Business Review"), ("The pearls and perils of identifying potential", "https://ideas.repec.org/a/cup/inorps/v2y2009i04p377-412_00.html", "Industrial and Organizational Psychology"), ("Getting the right people in the hi-po pool", "https://www.shrm.org/executive-network/insights/people-strategy/getting-right-people-hi-po-pool", "SHRM")],
             "art-hrbp": [("A new mandate for human resources", "https://hbr.org/1998/01/a-new-mandate-for-human-resources", "Harvard Business Review"), ("The evolving strategic role of HR business partners", "https://www.gartner.com/en/human-resources/role/hr-business-partners", "Gartner")],
@@ -989,6 +1013,11 @@ def graph(page, ar=False):
             g.append({"@type": "Book", "name": name, "alternativeHeadline": sub_, "author": {"@id": PERSON_ID},
                       "inLanguage": "en", "image": SITE + img, "about": about, "url": SITE + ("/ar/books/" if ar else "/books/"), **({"sameAs": AMAZON[name]} if name in AMAZON else {}),
                       **({"bookFormat": "https://schema.org/EBook", "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.stripe.com/5kQfZhg4HdSpaOd2o06Vq05"}} if name == "The Moving Line" else {})})
+    if k == "ai-speaker":
+        _t, _n, _u, _d, _p = next(m for m in MEDIA if m[2].endswith("z_S9lsvSaCY"))
+        g.append({"@type": "VideoObject", "name": _n, "url": _u, "embedUrl": _u.replace("watch?v=", "embed/"), "thumbnailUrl": "https://i.ytimg.com/vi/z_S9lsvSaCY/hqdefault.jpg",
+                  "uploadDate": _d, "duration": VIDEO_LEN["z_S9lsvSaCY"], "inLanguage": "en", "actor": {"@id": PERSON_ID}, "publisher": {"@type": "Organization", "name": _p},
+                  "description": "Hisham Elsaied talks about how AI is changing hiring, HR and employee experience."})
     if k == "media":
         g.append({"@type": "ItemList", "name": "Articles and podcasts by Hisham Elsaied", "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "item": dict({"@type": (t if t != "VideoObject" or d else "CreativeWork"), "name": n, "url": u, ("author" if t == "Article" else "actor"): {"@id": PERSON_ID},
@@ -996,7 +1025,7 @@ def graph(page, ar=False):
                   **({"datePublished": d} if d else {}),
                   # Google requires uploadDate on VideoObject; videos without a known date are listed as plain CreativeWork.
                   **({"embedUrl": u.replace("watch?v=", "embed/"), "thumbnailUrl": "https://i.ytimg.com/vi/" + u.split("=")[-1] + "/hqdefault.jpg",
-                      "uploadDate": d, "description": n + ", with Hisham Elsaied."} if t == "VideoObject" and d else
+                      "uploadDate": d, "duration": VIDEO_LEN[u.split("=")[-1]], "description": n + ", with Hisham Elsaied."} if t == "VideoObject" and d else
                      {"genre": "Video interview", "description": n + ", with Hisham Elsaied.", "thumbnailUrl": "https://i.ytimg.com/vi/" + u.split("=")[-1] + "/hqdefault.jpg"} if t == "VideoObject" else {}))}
             for i, (t, n, u, d, pub) in enumerate(MEDIA)]})
     if k == "newsletter":
@@ -1259,7 +1288,7 @@ OLD_FILES = {"/about.php": "/about/", "/blog.php": "/insights/", "/contact.php":
 
 # Topic groups for the "Keep reading" links at the end of each article (first listed = closest)
 ART_TOPICS = {
-    "transitions": ["art-first-gm", "art-strategic", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
+    "transitions": ["art-transition-plan", "art-passed-over", "art-first-gm", "art-strategic", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
     "hr": ["art-hr-director", "art-hrbp", "art-succession", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
     "coaching": ["art-choose-coach", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
     "assessment": ["art-hogan", "art-hipo", "art-succession", "art-presence", "art-feedback", "art-coaching-process"],
