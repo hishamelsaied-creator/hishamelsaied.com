@@ -690,6 +690,33 @@ PAGES_AR = [
     },
 ]
 
+# One page per ebook sold in the shop; the text is in src/book-*.html
+BOOK_PAGES = json.load(open(os.path.join(SRC, "book_pages.json"), encoding="utf-8")) if os.path.exists(os.path.join(SRC, "book_pages.json")) else []
+for _b in BOOK_PAGES:
+    PAGES.append({"key": "book-" + _b["slug"], "path": f"/books/{_b['slug']}/", "nav": _b["t"], "title": _b["title"], "desc": _b["desc"]})
+    PAGES_AR.append({"key": "book-" + _b["slug"], "path": f"/ar/books/{_b['slug']}/", "nav": _b["t"], "title": _b["atitle"], "desc": _b["adesc"]})
+
+
+def book_node(b, ar=False):
+    """A shop book as schema.org data: one work, with its ebook and audiobook editions."""
+    url = f"{SITE}/books/{b['slug']}/"
+    ed = lambda fmt, price, link, **x: {"@type": "Audiobook" if fmt == "AudiobookFormat" else "Book", "@id": f"{SITE}/books/{b['slug']}/#{fmt.lower()}", "name": b["t"], "bookFormat": "https://schema.org/" + fmt, "inLanguage": "en", "author": {"@id": PERSON_ID}, **x,
+                                        "offers": {"@type": "Offer", "price": price, "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": link}}
+    return {"@type": "Book", "@id": f"{SITE}/books/{b['slug']}/#book", "name": b["t"], "alternativeHeadline": b["se"], "description": b["desc"], "author": {"@id": PERSON_ID}, "publisher": {"@id": PERSON_ID},
+            "inLanguage": "en", "datePublished": "2026-12-25", "numberOfPages": b["pages"], "image": f"{SITE}/img/book-{b['slug']}.jpg", "url": url,
+            "about": next(x[3] for x in SHOP_BOOKS if x[2] == b["slug"]),
+            "workExample": [ed("EBook", "4.99", b["ebook"], numberOfPages=b["pages"]), ed("AudiobookFormat", "7.99", b["audio"], duration=b["dur"])]}
+
+
+def book_box(key, ar=False):
+    """The book that goes further on an article's subject."""
+    bs = [b for b in BOOK_PAGES if key in b["rel"]][:1]
+    if not bs: return ""
+    b = bs[0]; p = "/ar" if ar else ""
+    return (f'        <a class="bk-box" href="{p}/books/{b["slug"]}/"><img src="/img/book-{b["slug"]}.jpg" alt="" width="800" height="1200" loading="lazy">'
+            f'<span><small>{"كتابي عن هذا الموضوع" if ar else "My book on this"}</small><b dir="ltr">{b["t"]}</b>{b["sa"] if ar else b["se"]}<em>{"اقرأ البداية أو استمع إلى مقطع" if ar else "Read the opening or listen to a sample"}</em></span></a>\n\n')
+
+
 ARQA_EN = [('Is there an executive coach in the UAE who coaches in Arabic?', 'Yes. Hisham Elsaied is an ICF Professional Certified Coach (PCC) based in Dubai who coaches in Arabic and English. He works with leaders across the UAE, Saudi Arabia, Oman, Kuwait, Qatar and Bahrain.'), ('Can a session move between Arabic and English?', 'Yes. Many clients run their working day in English and think through difficult decisions in Arabic. Sessions can be in either language, or move between the two.'), ('Who does he coach?', 'HR managers and directors are the people he works with most. He also coaches senior leaders in government, semi-government and corporate roles across the Gulf.'), ('What are his credentials?', 'ICF Professional Certified Coach (PCC) with more than 600 coaching hours, Chartered Fellow of the CIPD (FCIPD), Hogan certified assessor and Cultural Intelligence (CQ) certified trainer, and 20 years in HR.'), ('Do I need to be in Dubai?', 'No. Sessions run online or in person in Dubai. Clients are based across the UAE and the wider Gulf.'), ('How do I start?', 'Send a short enquiry through the contact page. The first conversation carries no obligation.')]
 ARQA_AR = [('هل يوجد كوتش تنفيذي في الإمارات يعمل باللغة العربية؟', 'نعم. هشام السعيد كوتش محترف معتمد من الاتحاد الدولي للكوتشينج (ICF PCC)، مقيم في دبي ويعمل بالعربية والإنجليزية مع قادة في الإمارات والسعودية وعُمان والكويت وقطر والبحرين.'), ('هل يمكن أن تنتقل الجلسة بين العربية والإنجليزية؟', 'نعم. كثير من العملاء يديرون يوم عملهم بالإنجليزية ويفكرون في القرارات الصعبة بالعربية. يمكن أن تكون الجلسة بأي من اللغتين أو بكلتيهما.'), ('مع من يعمل؟', 'أكثر من يعمل معهم هم مديرو ومديرات الموارد البشرية. ويعمل أيضاً مع قيادات عليا في الجهات الحكومية وشبه الحكومية والشركات في دول الخليج.'), ('ما مؤهلاته؟', 'كوتش محترف معتمد ICF PCC بأكثر من ٦٠٠ ساعة كوتشينج، وزميل معتمد في CIPD، ومقيّم معتمد في Hogan، ومدرب معتمد في الذكاء الثقافي (CQ)، مع عشرين عاماً في الموارد البشرية.'), ('هل يجب أن أكون في دبي؟', 'لا. تُعقد الجلسات عبر الإنترنت أو حضورياً في دبي، والعملاء موزعون في الإمارات ودول الخليج.'), ('كيف أبدأ؟', 'أرسل استفساراً قصيراً من صفحة التواصل. المحادثة الأولى بلا أي التزام.')]
 
@@ -902,7 +929,8 @@ def breadcrumb(page, ar=False):
         "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "الرئيسية" if ar else "Home", "item": SITE + ("/ar/" if ar else "/")},
-            {"@type": "ListItem", "position": 2, "name": page["nav"], "item": SITE + page["path"]},
+            *([{"@type": "ListItem", "position": 2, "name": "الكتب" if ar else "Books", "item": SITE + ("/ar/books/" if ar else "/books/")}] if page["key"].startswith("book-") else []),
+            {"@type": "ListItem", "position": 3 if page["key"].startswith("book-") else 2, "name": page["nav"], "item": SITE + page["path"]},
         ],
     }
 
@@ -1021,13 +1049,14 @@ def graph(page, ar=False):
             g.append({"@type": "Book", "name": name, "alternativeHeadline": sub_, "author": {"@id": PERSON_ID},
                       "inLanguage": "en", "image": SITE + img, "about": about, "url": SITE + ("/ar/books/" if ar else "/books/"), **({"sameAs": AMAZON[name]} if name in AMAZON else {}),
                       **({"bookFormat": "https://schema.org/EBook", "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://buy.stripe.com/5kQfZhg4HdSpaOd2o06Vq05"}} if name == "The Moving Line" else {})})
-    if k == "shop":
-        links = re.findall(r'href="(https://buy\.stripe\.com/[^"]+)"[^>]*>', open(os.path.join(SRC, "shop.html"), encoding="utf-8").read())
-        for i, (name, sub_, slug, about) in enumerate(SHOP_BOOKS):
-            if len(links) < 11: break
-            g.append({"@type": "Book", "name": name, "alternativeHeadline": sub_, "author": {"@id": PERSON_ID}, "inLanguage": "en", "image": f"{SITE}/img/book-{slug}.jpg", "about": about, "url": SITE + page["path"] + "#ebooks",
-                      "workExample": [{"@type": "Book", "bookFormat": "https://schema.org/" + fmt, "inLanguage": "en", "offers": {"@type": "Offer", "price": price, "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": links[2 * i + n]}}
-                                      for n, fmt, price in ((1, "EBook", "4.99"), (0, "AudiobookFormat", "7.99"))]})
+    if k in ("home", "books", "shop"):
+        g += [book_node(b, ar) for b in BOOK_PAGES]
+    if k.startswith("book-"):
+        b = next(x for x in BOOK_PAGES if "book-" + x["slug"] == k)
+        g.append(book_node(b, ar))
+        g.append({"@type": "WebPage", "@id": SITE + page["path"], "url": SITE + page["path"], "name": page["title"], "description": page["desc"], "inLanguage": "ar" if ar else "en", "mainEntity": {"@id": f"{SITE}/books/{b['slug']}/#book"}, "author": {"@id": PERSON_ID}})
+        g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in (b["afaq"] if ar else b["faq"])]})
     if k == "ai-speaker":
         _t, _n, _u, _d, _p = next(m for m in MEDIA if m[2].endswith("z_S9lsvSaCY"))
         g.append({"@type": "VideoObject", "name": _n, "url": _u, "embedUrl": _u.replace("watch?v=", "embed/"), "thumbnailUrl": "https://i.ytimg.com/vi/z_S9lsvSaCY/hqdefault.jpg",
@@ -1205,6 +1234,8 @@ def og_img(page, ar=False):
         return f"og/{'ar-' if ar else ''}{slug}.jpg"
     if page["key"] == "newsletter":
         return "ar-og-newsletter.jpg" if ar else "og-newsletter.jpg"
+    if page["key"].startswith("book-"):
+        return f"og-{page['key']}.jpg"
     return OG.get(page["key"], "og-image.jpg")
 
 
@@ -1268,7 +1299,7 @@ def head(page, ar=False):
 <meta property="og:image" content="{SITE}/img/{og_img(page, ar)}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{(page["nav"] + (' | هشام السعيد' if ar else ' | Hisham Elsaied')) if page["key"].startswith("art-") else ('غلاف نشرة ممكن أقفل الباب؟ لهشام السعيد' if ar else 'Cover of the newsletter Can I close the door? by Hisham Elsaied') if page["key"] == "newsletter" else ('هشام السعيد، كوتش تنفيذي ومتحدث في دبي' if ar else 'Hisham Elsaied, executive coach and speaker in Dubai')}">
+<meta property="og:image:alt" content="{(("غلاف كتاب " + page["nav"] + "\u200e لهشام السعيد") if ar else ("Book cover: " + page["nav"] + " by Hisham Elsaied")) if page["key"].startswith("book-") else (page["nav"] + (' | هشام السعيد' if ar else ' | Hisham Elsaied')) if page["key"].startswith("art-") else ('غلاف نشرة ممكن أقفل الباب؟ لهشام السعيد' if ar else 'Cover of the newsletter Can I close the door? by Hisham Elsaied') if page["key"] == "newsletter" else ('هشام السعيد، كوتش تنفيذي ومتحدث في دبي' if ar else 'Hisham Elsaied, executive coach and speaker in Dubai')}">
 <link rel="alternate" type="application/rss+xml" title="{'مقالات هشام السعيد' if ar else 'Hisham Elsaied: Insights'}" href="{SITE}{'/ar/feed.xml' if ar else '/feed.xml'}">
 <meta property="og:locale" content="{'ar_AE' if ar else 'en_AE'}">
 <meta property="og:locale:alternate" content="{'en_AE' if ar else 'ar_AE'}">
@@ -1350,6 +1381,7 @@ def add_related(body, page, ar):
     keys = related_keys(page["key"], body.replace("/ar/insights/", "/insights/"))
     links = "".join(f'<a href="{pages[k]["path"]}"><b>{pages[k]["nav"]}</b><span>{blurbs.get(pages[k]["path"], "")}</span></a>' for k in keys)
     block = (f'        <div class="x-toolbox x-related"><span class="label">{"اقرأ أيضاً" if ar else "Keep reading"}</span>{links}</div>\n\n')
+    block = book_box(page["key"], ar) + block
     marker = '        <p class="note">'
     i = body.rfind(marker)
     return body[:i] + block + body[i:] if i != -1 else body
@@ -1466,6 +1498,10 @@ def build():
                 body = body.replace("__AFAQ__", "\n".join(f'        <details{" open" if i == 0 else ""}><summary>{_h2.escape(q)}</summary><p>{_h2.escape(a)}</p></details>' for i, (q, a) in enumerate(ART_FAQ[page["key"]]["ar" if ar else "en"])))
             if page["key"].startswith("art-"):
                 body = add_related(body, page, ar)
+            if page["key"].startswith("book-"):
+                _bk = next(x for x in BOOK_PAGES if "book-" + x["slug"] == page["key"])
+                _bl, _pp = _blurbs(ar), {p["key"]: p for p in pages}
+                body = body.replace("__BOOKARTS__", f'<div class="x-toolbox"><span class="label">{"مقالات مجانية في الموضوع" if ar else "Free articles on this"}</span>' + "".join(f'<a href="{_pp[k]["path"]}"><b>{_pp[k]["nav"]}</b><span>{_bl.get(_pp[k]["path"], "")}</span></a>' for k in _bk["rel"][:3]) + "</div>")
             html = head(page, ar) + header(page, ar) + "\n\n<main>\n" + body.rstrip() + "\n</main>\n\n" + (FOOTER_AR if ar else FOOTER) + \
                 f'\n\n<script src="/assets/site.js?v={UPDATED}" defer></script>{BEACON}\n</body>\n</html>\n'
             out = os.path.join(ROOT, page["path"].strip("/"), "index.html")
