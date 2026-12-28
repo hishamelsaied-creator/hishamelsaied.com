@@ -1,0 +1,27 @@
+http://hishamelsaied.com/ 301 -> https://hishamelsaied.com/ 0.094230s
+https://www.hishamelsaied.com/ 301 -> https://hishamelsaied.com/ 0.174963s
+https://hishamelsaied.com/ 200 ->  0.040101s
+https://hishamelsaied.com/nope-404 404 ->  0.122564s
+HTTP/2 200 
+server: GitHub.com
+content-type: text/html; charset=utf-8
+last-modified: Mon, 28 Dec 2026 07:30:45 GMT
+access-control-allow-origin: *
+etag: "6b321025-cf9d"
+expires: Mon, 28 Dec 2026 07:43:20 GMT
+cache-control: max-age=600
+x-proxy-cache: MISS
+x-github-request-id: CD0E:15847:2732F3:3F0692:6B3210BE
+x-github-edge-region: westus2
+accept-ranges: bytes
+date: Mon, 28 Dec 2026 07:33:46 GMT
+via: 1.1 varnish
+age: 26
+x-served-by: cache-bfi-kbfi7400094-BFI
+x-cache: HIT
+x-cache-hits: 1
+x-timer: S1798443226.175227,VS0,VE1
+vary: Accept-Encoding
+x-fastly-request-id: 03a7fe72a3fa36d2cf6fcc26a3b3344f3520aa0c
+content-length: 53149
+
