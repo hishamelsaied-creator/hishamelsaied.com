@@ -33,7 +33,7 @@ PAGES = [
     {
         "key": "coaching", "path": "/coaching/", "nav": "Coaching",
         "title": "Executive Coach in the UAE | Coaching for Leaders and HR",
-        "desc": "Executive coaching in the UAE for senior leaders and HR directors in a bigger role or feeling stuck. ICF PCC coach in Dubai, in Arabic and English.",
+        "desc": "Executive coaching in the UAE for leaders and HR directors whose job is changing with AI. ICF PCC coach in Dubai, in Arabic and English.",
     },
     {
         "key": "organisations", "path": "/coaching-for-organisations/", "nav": "For organisations",
@@ -376,7 +376,7 @@ PAGES_AR = [
     {
         "key": "coaching", "path": "/ar/coaching/", "nav": "الكوتشينج",
         "title": "كوتش تنفيذي في الإمارات | الكوتشينج التنفيذي في دبي",
-        "desc": "كوتشينج تنفيذي في الإمارات لكبار القادة ومديري الموارد البشرية في دور أكبر أو تحت ضغط. كوتش معتمد ICF PCC في دبي، بالعربية والإنجليزية.",
+        "desc": "كوتشينج تنفيذي في الإمارات للقادة ومديري الموارد البشرية الذين يغيّر الذكاء الاصطناعي وظائفهم. كوتش معتمد ICF PCC في دبي، بالعربية والإنجليزية.",
     },
     {
         "key": "organisations", "path": "/ar/coaching-for-organisations/", "nav": "للمؤسسات",
@@ -969,12 +969,12 @@ def graph(page, ar=False):
     if k == "coaching":
         if ar:
             g.append(service("الكوتشينج التنفيذي في الإمارات للقادة ومديري الموارد البشرية",
-                             "كوتشينج فردي لمديري ومديرات الموارد البشرية في دور جديد أو تحت ضغط: الحضور أمام القيادات العليا، والتفكير الاستراتيجي، والتأثير، والظهور، وقرارات المسار المهني.",
+                             "كوتشينج فردي للقادة ومديري الموارد البشرية الذين يغيّر الذكاء الاصطناعي وظائفهم: من يحدّد الإيقاع، وعمّ يُسأل القائد، ومتى يرفض ما يقترحه الذكاء الاصطناعي، وما قيمة خبرته. وأيضاً لمن حصل على دور جديد أو أكبر، أو تجاوزته الترقية.",
                              page["path"], "كوتشينج تنفيذي"))
             faq = visible_faq("ar/coaching.html")
         else:
             g.append(service("Executive coaching in the UAE for leaders and HR directors",
-                             "One-to-one executive coaching for HR managers and directors stepping into a bigger role or feeling stuck: presence with senior leaders, strategic thinking, influence, visibility and career decisions.",
+                             "One-to-one executive coaching for leaders and HR directors whose job is changing with AI: who sets the pace, what they answer for, when to overrule AI, and what their experience is worth. Also for a new or bigger role, or after being passed over.",
                              page["path"], "Executive coaching"))
             faq = visible_faq("coaching.html")
         g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
