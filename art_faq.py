@@ -240,4 +240,37 @@ ART_FAQ = {
         ('ماذا أفعل حين يطلب مني مديري أن أكون أكثر استراتيجية؟', 'اطلب مثالاً قريباً، واسأله ماذا كان يود أن يرى. تشير الإجابة غالباً إلى عادة واحدة: تفاصيل أكثر من اللازم، أو نظرة محصورة في إدارتك، أو تحرك متأخر، أو أولويات كثيرة. ابدأ بها.'),
         ('هل يمكن تعلّم التفكير الاستراتيجي؟', 'نعم، إلى حد كبير. يقول مايكل واتكنز من معهد IMD إن جزءاً منه قدرة فطرية، وإن التدريب المناسب يحسّنه كثيراً. وعملياً، يأتي التقدم من تكرار عادات قليلة في العمل الحقيقي، ومن ملاحظات صادقة يقدمها زملاء كبار أو كوتش.'),
     ]},
+    'art-choose-speaker': {'en': [
+        ('How do I choose a keynote speaker for a corporate event?', 'Decide what you want the audience to do differently afterwards, then watch a full, unedited recording of the speaker. Check that they ask about your audience, know the world they talk about, can work in the right language, and get a reference from an organiser who booked them recently.'),
+        ('What should I ask an AI keynote speaker before booking?', 'Ask whether the talk is about people and decisions or about one particular tool, where the figures come from and when they were last updated, how the speaker handles enthusiasts and sceptics in the same room, and whether the examples come from the Gulf.'),
+        ('How long should a keynote speech be?', 'Usually 20 to 45 minutes. If you want discussion and questions from the floor, a masterclass of 60 to 90 minutes gives more room.'),
+        ('Can a keynote in the UAE be given in Arabic and English?', 'Yes. Some speakers can work in Arabic, in English, or move between the two in one session, which helps when the room is mixed. Ask whether the slides can be bilingual too.'),
+    ], 'ar': [
+        ('كيف أختار متحدثاً رئيسياً لفعالية مؤسسية؟', 'حدّد ما تريد أن يفعله الحضور بشكل مختلف بعد المحاضرة، ثم شاهد تسجيلاً كاملاً غير مُحرَّر للمتحدث. تأكد أنه يسأل عن جمهورك، ويعرف العالم الذي يتحدث عنه، ويستطيع العمل باللغة المناسبة، واطلب رأي منظم حجزه مؤخراً.'),
+        ('ماذا أسأل متحدثاً عن الذكاء الاصطناعي قبل حجزه؟', 'اسأل هل المحاضرة عن الناس والقرارات أم عن أداة بعينها، ومن أين تأتي الأرقام ومتى حُدّثت آخر مرة، وكيف يتعامل المتحدث مع المتحمسين والمتشككين في القاعة نفسها، وهل أمثلته من الخليج.'),
+        ('كم ينبغي أن تكون مدة المحاضرة الرئيسية؟', 'عادة من ٢٠ إلى ٤٥ دقيقة. وإن أردت نقاشاً وأسئلة من القاعة، فالمحاضرة المتخصصة من ٦٠ إلى ٩٠ دقيقة تتيح مساحة أكبر.'),
+        ('هل يمكن تقديم محاضرة رئيسية في الإمارات بالعربية والإنجليزية؟', 'نعم. بعض المتحدثين يقدّمون بالعربية أو بالإنجليزية أو ينتقلون بينهما في الجلسة نفسها، وهذا مفيد حين يكون الجمهور متنوعاً. واسأل أيضاً هل يمكن أن تكون الشرائح باللغتين.'),
+    ]},
+    'art-coaching-cost': {'en': [
+        ('How much does executive coaching cost in the UAE?', 'There is no standard price. The 2025 ICF Global Coaching Study puts the worldwide average for a one-hour session at about US$234 across all kinds of coaching. Executive coaching for senior leaders usually costs more, and it is often priced for an engagement of three to six months rather than by the hour.'),
+        ('Is executive coaching charged per hour or per engagement?', 'Both exist. Many executive coaches quote for the whole engagement, including preparation, assessments and three-way meetings. An hourly rate is harder to compare, because those items are often charged on top.'),
+        ('What affects the price of executive coaching?', "The leader's seniority and what is at stake, the coach's experience and credential, the length and frequency of sessions, assessments such as Hogan or a 360, meetings with the sponsor, travel and language."),
+        ('Can my company pay for my executive coaching?', 'Yes. Many leaders are coached with their employer as sponsor. Goals are usually agreed in a three-way meeting at the start, and the content of sessions stays confidential under the ICF Code of Ethics.'),
+    ], 'ar': [
+        ('كم يكلّف الكوتشينج التنفيذي في الإمارات؟', 'لا يوجد سعر موحّد. تقدّر الدراسة العالمية للاتحاد الدولي للكوتشينج لعام ٢٠٢٥ متوسط الجلسة الواحدة ومدتها ساعة بنحو ٢٣٤ دولاراً عالمياً لأنواع الكوتشينج كلها. والكوتشينج التنفيذي لكبار القادة يكلّف عادة أكثر، ويُسعَّر غالباً كبرنامج من ثلاثة إلى ستة أشهر لا بالساعة.'),
+        ('هل تُحسب أتعاب الكوتشينج التنفيذي بالساعة أم للبرنامج كاملاً؟', 'الطريقتان موجودتان. كثير من الكوتشز التنفيذيين يحددون الأتعاب للبرنامج كاملاً بما فيه التحضير والتقييمات واللقاءات الثلاثية. أما سعر الساعة فالمقارنة به أصعب، لأن هذه البنود تُحتسب غالباً بشكل منفصل.'),
+        ('ما الذي يؤثر في سعر الكوتشينج التنفيذي؟', 'مستوى القائد وحجم ما هو على المحك، وخبرة الكوتش واعتماده، ومدة الجلسات وتكرارها، والتقييمات مثل Hogan أو تقييم ٣٦٠ درجة، واللقاءات مع الجهة الراعية، والسفر، واللغة.'),
+        ('هل يمكن لجهة عملي أن تتحمل تكلفة الكوتشينج؟', 'نعم. كثير من القادة تتولى جهات عملهم رعاية الكوتشينج لهم. يُتفق على الأهداف عادة في لقاء ثلاثي في البداية، ويبقى محتوى الجلسات سرياً وفق ميثاق أخلاقيات الاتحاد الدولي للكوتشينج.'),
+    ]},
+    'art-coaching-mentoring': {'en': [
+        ('What is the difference between coaching and mentoring?', "A mentor shares their own experience and gives advice. A coach asks questions that help you find your own answer, and doesn't need to have done your job. Mentoring is often informal and arranged inside an organisation, while executive coaching is usually a paid engagement with agreed goals and a set length."),
+        ('What is the difference between coaching and training?', "Training teaches a skill or body of knowledge, usually to a group with the same gap. Coaching works one to one on a person's own situation, such as a decision, a difficult relationship or how they react under pressure."),
+        ('When should an organisation use coaching instead of training?', 'When the person already knows what to do but is not doing it, or faces a situation specific to them, such as a new senior role or a difficult stakeholder. If the gap is knowledge that many people lack, training is usually better value.'),
+        ('Can one person need coaching, mentoring and training at the same time?', 'Yes. A new director might take a short finance course, meet a mentor who has run a similar function, and work with a coach on how they lead. The mistake is using one to solve a problem that belongs to another.'),
+    ], 'ar': [
+        ('ما الفرق بين الكوتشينج والإرشاد؟', 'المرشد يشارك خبرته ويقدّم النصيحة، أما الكوتش فيطرح أسئلة تساعدك على الوصول إلى إجابتك أنت، ولا يحتاج أن يكون قد شغل وظيفتك. والإرشاد غالباً غير رسمي ويُرتَّب داخل المؤسسة، بينما الكوتشينج التنفيذي تعاقد مدفوع عادة بأهداف متفق عليها ومدة محددة.'),
+        ('ما الفرق بين الكوتشينج والتدريب؟', 'التدريب يعلّم مهارة أو معرفة، عادة لمجموعة لديها الفجوة نفسها. أما الكوتشينج فعمل فردي على موقف الشخص نفسه، مثل قرار، أو علاقة صعبة، أو طريقة تصرفه تحت الضغط.'),
+        ('متى تختار المؤسسة الكوتشينج بدلاً من التدريب؟', 'حين يعرف الشخص ما يجب فعله ولا يفعله، أو يواجه موقفاً خاصاً به، مثل دور قيادي جديد أو طرف معنيّ يصعب التعامل معه. أما إن كانت الفجوة معرفة تنقص كثيرين، فالتدريب عادة أجدى.'),
+        ('هل يمكن أن يحتاج الشخص نفسه إلى الكوتشينج والإرشاد والتدريب معاً؟', 'نعم. قد يحضر مدير إدارة جديد دورة قصيرة في المالية، ويلتقي مرشداً سبق أن قاد إدارة مشابهة، ويعمل مع كوتش على طريقة قيادته. الخطأ أن تستخدم أحدها لحل مشكلة تخص غيره.'),
+    ]},
 }

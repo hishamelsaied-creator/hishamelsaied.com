@@ -22,7 +22,7 @@ PERSON_ID = SITE + "/#person"
 BUSINESS_ID = SITE + "/#business"
 GCC = ["United Arab Emirates", "Saudi Arabia", "Oman", "Kuwait", "Qatar", "Bahrain"]
 
-ART_DATES = {"art-transition-plan": "2026-12-25", "art-passed-over": "2026-12-25", "art-succession": "2026-12-21", "art-strategic": "2026-12-21", "art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
+ART_DATES = {"art-choose-speaker": "2026-12-28", "art-coaching-cost": "2026-12-28", "art-transition-plan": "2026-12-25", "art-passed-over": "2026-12-25", "art-succession": "2026-12-21", "art-strategic": "2026-12-21", "art-hipo": "2026-12-15", "art-hrbp": "2026-12-15", "art-choose-trainer": "2026-12-14", "art-leadership-training": "2026-12-14", "art-training-impact": "2026-12-14", "art-first-90-days": "2026-11-16", "art-coaching-mentoring": "2026-11-16", "art-future-of-work": "2026-11-16", "art-ai-coaching": "2026-11-16", "art-ceo-ai": "2026-11-16", "art-first-gm": "2026-11-16", "art-numbers": "2026-11-17", "art-evidence": "2026-11-18", "art-feedback": "2026-11-18", "art-psych-safety": "2026-11-18", "art-hr-director": "2026-11-25", "art-presence": "2026-11-25", "art-imposter": "2026-11-25", "art-boss": "2026-11-25", "art-peers": "2026-12-04", "art-delegation": "2026-12-04", "art-multicultural": "2026-12-04", "art-icf": "2026-12-04", "art-coaching-process": "2026-12-09", "art-hogan": "2026-12-09", "art-seat-table": "2026-12-09", "art-director-promo": "2026-12-09"}
 
 PAGES = [
     {
@@ -132,7 +132,7 @@ PAGES = [
     },
     {
         "key": "shop", "path": "/shop/", "nav": "Shop",
-        "title": "Shop: Leadership Ebooks, Audiobooks and Exam Prep | Hisham Elsaied",
+        "title": "Leadership Ebooks, Audiobooks and Exam Prep | Hisham Elsaied",
         "desc": "Leadership ebooks and audiobooks from $4.99, FirstSit exam prep for the ICF ACC and PCC exams, and single coaching sessions with Hisham Elsaied.",
     },
     {
@@ -172,7 +172,7 @@ PAGES = [
     },
     {
         "key": "art-coaching-mentoring", "path": "/insights/coaching-mentoring-or-training/", "nav": "Coaching, mentoring or training: which do you need?",
-        "title": "Executive Coaching, Mentoring or Training: Which One Do You Need?",
+        "title": "Coaching, Mentoring or Training: Which Do You Need?",
         "desc": "The difference between executive coaching, mentoring and training, when each one works, and how to choose for yourself or a leader in your team.",
     },
     {
@@ -319,6 +319,16 @@ PAGES = [
         "key": 'art-strategic', "path": '/insights/how-to-think-more-strategically/', "nav": 'How to think more strategically',
         "title": 'How to Think More Strategically as a Leader',
         "desc": "What 'be more strategic' really means, the six skills behind strategic thinking, and seven habits for new directors and senior leaders in the Gulf.",
+    },
+    {
+        "key": 'art-choose-speaker', "path": '/insights/how-to-choose-a-keynote-speaker-uae/', "nav": 'How to choose a keynote speaker in the UAE',
+        "title": 'How to Choose a Keynote Speaker for a UAE Event',
+        "desc": 'What to check before booking a keynote or AI speaker for a conference or leadership event in Dubai or Abu Dhabi, how to brief them, and the red flags.',
+    },
+    {
+        "key": 'art-coaching-cost', "path": '/insights/executive-coaching-cost-uae/', "nav": 'What executive coaching costs in the UAE',
+        "title": 'Executive Coaching Cost in the UAE: How to Budget',
+        "desc": 'What drives executive coaching fees in Dubai and the UAE, what the published data shows, hourly versus engagement pricing, and how HR can build a budget.',
     },
     {
         "key": "resources", "path": "/resources/", "nav": "Resources",
@@ -652,6 +662,16 @@ PAGES_AR = [
         "key": 'art-strategic', "path": '/ar/insights/how-to-think-more-strategically/', "nav": 'كيف تفكر بطريقة استراتيجية',
         "title": 'كيف تفكر بطريقة استراتيجية: دليل عملي للقادة',
         "desc": 'ماذا تعني عبارة «كن أكثر استراتيجية» فعلاً، وما المهارات الست وراء التفكير الاستراتيجي، وسبع عادات عملية لمديري الإدارات الجدد وكبار القادة في الخليج.',
+    },
+    {
+        "key": 'art-choose-speaker', "path": '/ar/insights/how-to-choose-a-keynote-speaker-uae/', "nav": 'كيف تختار متحدثاً رئيسياً في الإمارات',
+        "title": 'كيف تختار متحدثاً رئيسياً لفعالية في الإمارات',
+        "desc": 'ما الذي تتحقق منه قبل حجز متحدث رئيسي أو متحدث عن الذكاء الاصطناعي لمؤتمر أو فعالية قيادية في دبي أو أبوظبي، وكيف تُعدّ إحاطته، وعلامات التحذير.',
+    },
+    {
+        "key": 'art-coaching-cost', "path": '/ar/insights/executive-coaching-cost-uae/', "nav": 'تكلفة الكوتشينج التنفيذي في الإمارات',
+        "title": 'تكلفة الكوتشينج التنفيذي في الإمارات وكيف تضع ميزانيته',
+        "desc": 'ما الذي يحدد أتعاب الكوتشينج التنفيذي في دبي والإمارات، وماذا تقول البيانات المنشورة، والتسعير بالساعة أو للبرنامج، وكيف تبني ميزانية واقعية.',
     },
     {
         "key": "resources", "path": "/ar/resources/", "nav": "المصادر",
@@ -1038,6 +1058,8 @@ def graph(page, ar=False):
             "art-hrbp": [("A new mandate for human resources", "https://hbr.org/1998/01/a-new-mandate-for-human-resources", "Harvard Business Review"), ("The evolving strategic role of HR business partners", "https://www.gartner.com/en/human-resources/role/hr-business-partners", "Gartner")],
             "art-succession": [("2025 HR Insights Report", "https://media.ddiworld.com/research/ddi-hr-insights-report-2025.pdf", "DDI"), ("Paying more to get less: the effects of external hiring versus internal mobility", "https://repository.upenn.edu/mgmt_papers/65", "Administrative Science Quarterly"), ("Succession planning system for Dubai Government, Executive Council Resolution No. (81) of 2024", "https://mediaoffice.ae/en/news/2024/november/08-11/hamdan-bin-mohammed-issues-resolution-on-succession-planning-system", "Government of Dubai Media Office"), ("Succession planning and talent pool development framework in the federal government", "https://www.fahr.gov.ae/wp-content/uploads/2024/03/Succession-Planning-Talent-Pool-Development-Framework-in-The-Federal-Government.pdf", "Federal Authority for Government Human Resources")],
             "art-strategic": [("Strategic leadership: the essential skills", "https://hbr.org/2013/01/strategic-leadership-the-esssential-skills", "Harvard Business Review"), ("How managers become leaders", "https://hbr.org/2012/06/how-managers-become-leaders", "Harvard Business Review"), ("Develop strategic thinkers throughout your organization", "https://hbr.org/2014/02/develop-strategic-thinkers-throughout-your-organization", "Harvard Business Review"), ("How CEOs manage time", "https://hbr.org/2018/07/how-ceos-manage-time", "Harvard Business Review")],
+            "art-choose-speaker": [("Microsoft and LinkedIn release the 2024 Work Trend Index on the state of AI at work", "https://blogs.microsoft.com/blog/2024/05/08/microsoft-and-linkedin-release-the-2024-work-trend-index-on-the-state-of-ai-at-work/", "Microsoft"), ("UAE Strategy for Artificial Intelligence", "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/ai/uae-strategy-for-artificial-intelligence", "UAE Government"), ("Leadership training design, delivery, and implementation: a meta-analysis", "https://pubmed.ncbi.nlm.nih.gov/28749153/", "Journal of Applied Psychology")],
+            "art-coaching-cost": [("2025 ICF Global Coaching Study", "https://coachingfederation.org/research/global-coaching-study", "International Coaching Federation"), ("What can coaches do for you? (with the research report The realities of executive coaching)", "https://hbr.org/2009/01/what-can-coaches-do-for-you", "Harvard Business Review"), ("ICF Code of Ethics", "https://coachingfederation.org/ethics/code-of-ethics", "International Coaching Federation")],
             "art-presence": [("Executive presence: key findings", "https://coqual.org/wp-content/uploads/2020/09/26_executivepresence_keyfindings-1.pdf", "Coqual (Center for Talent Innovation)")],
         }
         art_node = g[-1]
@@ -1045,7 +1067,7 @@ def graph(page, ar=False):
             g.append({"@type": "FAQPage", "inLanguage": "ar" if ar else "en", "mainEntity": [
                 {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in ART_FAQ[k]["ar" if ar else "en"]]})
         if k in CITES:
-            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "Gartner", "DDI", "Government of Dubai Media Office", "Federal Authority for Government Human Resources", "International Coaching Federation", "Hogan Assessment Systems") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
+            art_node["citation"] = [{"@type": "CreativeWork" if j in ("Google re:Work", "SHRM", "Harvard Business Review", "Coqual (Center for Talent Innovation)", "Gallup", "Gartner", "DDI", "Government of Dubai Media Office", "Federal Authority for Government Human Resources", "International Coaching Federation", "Hogan Assessment Systems", "Microsoft", "UAE Government") else "ScholarlyArticle", "name": n, "url": u, "publisher": {"@type": "Organization", "name": j}} for n, u, j in CITES[k]]
         if k == "art-numbers":
             art_node["citation"] = [
                 {"@type": "CreativeWork", "name": "2025 ICF Global Coaching Study", "url": "https://coachingfederation.org/research/global-coaching-study", "publisher": {"@type": "Organization", "name": "International Coaching Federation"}},
@@ -1350,11 +1372,11 @@ OLD_FILES = {"/about.php": "/about/", "/blog.php": "/insights/", "/contact.php":
 ART_TOPICS = {
     "transitions": ["art-transition-plan", "art-passed-over", "art-first-gm", "art-strategic", "art-peers", "art-delegation", "art-director-promo", "art-imposter", "art-presence", "art-boss"],
     "hr": ["art-hr-director", "art-hrbp", "art-succession", "art-first-90-days", "art-seat-table", "art-future-of-work", "art-ceo-ai"],
-    "coaching": ["art-choose-coach", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
+    "coaching": ["art-choose-coach", "art-coaching-cost", "art-coaching-process", "art-icf", "art-evidence", "art-coaching-in-arabic", "art-coaching-mentoring", "art-numbers", "art-ai-coaching"],
     "assessment": ["art-hogan", "art-hipo", "art-succession", "art-presence", "art-feedback", "art-coaching-process"],
     "teams": ["art-psych-safety", "art-feedback", "art-multicultural", "art-boss", "art-presence"],
-    "training": ["art-choose-trainer", "art-leadership-training", "art-training-impact", "art-coaching-mentoring", "art-multicultural", "art-feedback"],
-    "ai": ["art-ai-leaders", "art-ceo-ai", "art-ai-coaching", "art-future-of-work"],
+    "training": ["art-choose-trainer", "art-choose-speaker", "art-leadership-training", "art-training-impact", "art-coaching-mentoring", "art-multicultural", "art-feedback"],
+    "ai": ["art-choose-speaker", "art-ai-leaders", "art-ceo-ai", "art-ai-coaching", "art-future-of-work"],
 }
 
 
