@@ -813,3 +813,4 @@ html[dir="rtl"] .q4 h3 { line-height: 1.5; font-size: clamp(1.4rem, 2vw, 1.75rem
 .hb-after { margin-top: 64px; }
 @media (max-width: 760px) { .q4-grid { grid-template-columns: 1fr; } .q4, .q4:nth-child(even), .q4:nth-child(odd) { padding: 30px 0 32px; border-inline-start: 0; } }
 [dir="rtl"] .x-about bdi { white-space: nowrap; }
+[dir="rtl"] .x-hero h1 em { white-space: nowrap; }
