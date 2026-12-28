@@ -28,7 +28,7 @@ PAGES = [
     {
         "key": "home", "path": "/", "nav": None,
         "title": "Hisham Elsaied | Executive Coach and Trainer in Dubai",
-        "desc": "Executive coach and corporate trainer in Dubai for HR leaders and senior leaders. One-to-one coaching and in-house training across the GCC. ICF PCC, FCIPD. Arabic and English.",
+        "desc": "Executive coach, trainer and speaker in Dubai on leadership in the age of AI. For leaders and HR across the GCC. ICF PCC, FCIPD. Arabic and English.",
     },
     {
         "key": "coaching", "path": "/coaching/", "nav": "Coaching",
@@ -371,7 +371,7 @@ PAGES_AR = [
     {
         "key": "home", "path": "/ar/", "nav": None,
         "title": "هشام السعيد | كوتش تنفيذي ومدرب للشركات في دبي",
-        "desc": "كوتش تنفيذي ومدرب للشركات في دبي لقادة الموارد البشرية وكبار القادة: كوتشينج فردي وبرامج تدريبية داخلية للمؤسسات في الخليج. معتمد ICF PCC وFCIPD. بالعربية والإنجليزية.",
+        "desc": "كوتش تنفيذي ومدرب ومتحدث في دبي عن القيادة في عصر الذكاء الاصطناعي، للقادة والموارد البشرية في الخليج. معتمد ICF PCC وFCIPD. بالعربية والإنجليزية.",
     },
     {
         "key": "coaching", "path": "/ar/coaching/", "nav": "الكوتشينج",
