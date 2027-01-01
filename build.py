@@ -1717,10 +1717,18 @@ def build():
     # FirstSit exam prep is built separately and copied into /exam-prep/
     exam_offers()
     exam_comments()
+    from exam_pages import build_exam_pages, CHECKED
+    for en, ar in build_exam_pages(ROOT):
+        for loc in (en, ar):
+            rows.append(
+                f"  <url><loc>{SITE}{loc}</loc><lastmod>{CHECKED}</lastmod><priority>0.8</priority>"
+                f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/>'
+                f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{ar}"/>'
+                f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{en}"/></url>')
     for p in ("/exam-prep/", "/exam-prep/acc/", "/exam-prep/pcc/"):
         for loc, pri in ((p, "0.8"), (p + "ar/", "0.7")):
             rows.append(
-                f"  <url><loc>{SITE}{loc}</loc><lastmod>2026-12-22</lastmod><priority>{pri}</priority>"
+                f"  <url><loc>{SITE}{loc}</loc><lastmod>{CHECKED}</lastmod><priority>{pri}</priority>"
                 f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{p}"/>'
                 f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{p}ar/"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{p}"/></url>')
@@ -1729,7 +1737,7 @@ def build():
           en, ar = f"/exam-prep/{lv}/{u}/", f"/exam-prep/{lv}/ar/{u}/"
           for loc in (en, ar):
             rows.append(
-                f"  <url><loc>{SITE}{loc}</loc><lastmod>2026-12-22</lastmod><priority>0.8</priority>"
+                f"  <url><loc>{SITE}{loc}</loc><lastmod>{CHECKED}</lastmod><priority>0.8</priority>"
                 f'<xhtml:link rel="alternate" hreflang="en" href="{SITE}{en}"/>'
                 f'<xhtml:link rel="alternate" hreflang="ar" href="{SITE}{ar}"/>'
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITE}{en}"/></url>')
