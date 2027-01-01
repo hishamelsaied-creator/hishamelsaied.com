@@ -899,6 +899,8 @@ def person(ar=False):
         "jobTitle": "كوتش تنفيذي ومدرب ومستشار في تطوير القيادات" if ar else "Executive Coach, Corporate Trainer and Leadership Development Consultant",
         "description": ("كوتش تنفيذي ومدرب ومتحدث مقيم في دبي، ومدير إقليمي سابق للموارد البشرية. يعمل مع القادة والعاملين في الموارد البشرية في دول الخليج على ما يغيّره الذكاء الاصطناعي في بيئة العمل وما يبقى القائد مسؤولاً عنه، بالعربية والإنجليزية."
                         if ar else "Dubai-based executive coach, trainer and speaker, and a former regional HR director. Works with leaders and HR people across the GCC on how AI is changing the workplace and what leaders still have to answer for themselves, in Arabic and English."),
+        "disambiguatingDescription": ("كوتش تنفيذي ومدرب ومؤلف مقيم في دبي، ومدير إقليمي سابق للموارد البشرية. درس الهندسة الكهربائية في جامعة عين شمس."
+                                     if ar else "Executive coach, corporate trainer and author based in Dubai, and a former regional HR director. BSc Electrical Engineering, Ain Shams University."),
         "email": "mailto:hisham@hishamelsaied.com",
         "address": {"@type": "PostalAddress", "addressLocality": "Dubai", "addressCountry": "AE"},
         "knowsLanguage": ["en", "ar"],
@@ -906,14 +908,15 @@ def person(ar=False):
             "Leadership in the age of AI", "Executive coaching", "Leadership development", "Leadership training", "Corporate training", "HR training", "Manager to leader transition",
             "Executive presence", "Strategic HR", "HR business partnering", "Workforce planning",
             "Succession planning", "Assessment centres", "Hogan assessments",
-            "Cultural intelligence", "Cultural intelligence training", "Interviewing and selection", "AI in HR", "Executive coaching in the Middle East", "History of artificial intelligence",
+            "Cultural intelligence", "Cultural intelligence training", "Interviewing and selection", "AI in HR", "Leadership accountability when AI is used at work", "Executive coaching in Arabic", "Executive coaching in the Middle East", "History of artificial intelligence",
         ],
         "hasCredential": [
             {"@type": "EducationalOccupationalCredential", "name": n,
              "recognizedBy": {"@type": "Organization", "name": o}} for n, o in creds
         ],
+        "alumniOf": {"@type": "CollegeOrUniversity", "name": "جامعة عين شمس" if ar else "Ain Shams University"},
         "award": ["Top 100 Global Power Leaders in HR, White Page International (2023)", "CIPD award winner", "Top 20 HR Influencers in the UAE 2025 (Favikon)"],
-        "sameAs": ["https://www.linkedin.com/in/hishamelsaied/", "https://www.linkedin.com/company/hishamelsaied/", "https://x.com/hishamelsaied", "https://www.youtube.com/@hishamelsaiedcoach",
+        "sameAs": ["https://www.linkedin.com/in/hishamelsaied/", "https://www.linkedin.com/company/hishamelsaied/", "https://x.com/hishamelsaied", "https://www.youtube.com/@hishamelsaiedcoach", "https://www.instagram.com/hisham_elsaied/",
                    "https://informaconnect.com/hr-summit-expo/speakers/hisham-elsaied-fcipd/"],
     }
 
