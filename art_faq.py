@@ -240,6 +240,17 @@ ART_FAQ = {
         ('ماذا أفعل حين يطلب مني مديري أن أكون أكثر استراتيجية؟', 'اطلب مثالاً قريباً، واسأله ماذا كان يود أن يرى. تشير الإجابة غالباً إلى عادة واحدة: تفاصيل أكثر من اللازم، أو نظرة محصورة في إدارتك، أو تحرك متأخر، أو أولويات كثيرة. ابدأ بها.'),
         ('هل يمكن تعلّم التفكير الاستراتيجي؟', 'نعم، إلى حد كبير. يقول مايكل واتكنز من معهد IMD إن جزءاً منه قدرة فطرية، وإن التدريب المناسب يحسّنه كثيراً. وعملياً، يأتي التقدم من تكرار عادات قليلة في العمل الحقيقي، ومن ملاحظات صادقة يقدمها زملاء كبار أو كوتش.'),
     ]},
+    'art-ai-blame': {'en': [
+        ('Who is accountable when AI makes a mistake at work?', 'Inside the company, the person who approved the work answers for it, along with the leader who chose the tool and set the target. To customers, candidates and employees, the organisation answers. The software cannot.'),
+        ('Can an employee be blamed for an AI error?', 'An employee answers for what they pass on, so they should read it first. It is unfair to put all of it on them if nobody gave them time to check, told them what to check, or let them overrule the tool.'),
+        ('What does the UAE say about human oversight of AI?', 'The UAE charter on artificial intelligence, issued in June 2024, includes human oversight, and governance and accountability, among its twelve principles. It does not say which manager in a company answers for which decision. For a specific legal case, ask a lawyer.'),
+        ('What should a manager do first after an AI mistake?', 'Tell the people it affected, say what was wrong and that you approved it, and say what you are doing about it today. Then find out with your team why nobody caught it.'),
+    ], 'ar': [
+        ('من يُسأل حين يرتكب الذكاء الاصطناعي خطأً في العمل؟', 'داخل الشركة يُسأل من وافق على العمل، ومعه القائد الذي اختار الأداة ووضع الهدف. وأمام العملاء والمرشحين والموظفين تُسأل المؤسسة. أما البرنامج فلا يُسأل.'),
+        ('هل يُلام الموظف على خطأ ارتكبه الذكاء الاصطناعي؟', 'الموظف مسؤول عمّا يسلّمه لغيره، لذلك عليه أن يقرأه أولاً. لكن من الظلم أن يتحمل الخطأ كله إن لم يُعطَ وقتاً للمراجعة، أو لم يعرف ما الذي يراجعه، أو لم يُسمح له بأن يخالف الأداة.'),
+        ('ماذا تقول الإمارات عن الرقابة البشرية على الذكاء الاصطناعي؟', 'يضم ميثاق الإمارات للذكاء الاصطناعي، الصادر في يونيو ٢٠٢٤، الرقابة البشرية والحوكمة والمساءلة ضمن مبادئه الاثني عشر. ولا يحدد أي مدير في الشركة يُسأل عن أي قرار. وفي أي حالة قانونية محددة، استشر محامياً.'),
+        ('ما أول ما يفعله المدير بعد خطأ من الذكاء الاصطناعي؟', 'أخبر من تأثروا به، وقل ما الخطأ وأنك من وافق عليه، واذكر ما ستفعله اليوم. ثم ابحث مع فريقك عن سبب عدم انتباه أحد إليه.'),
+    ]},
     'art-choose-speaker': {'en': [
         ('How do I choose a keynote speaker for a corporate event?', 'Decide what you want the audience to do differently afterwards, then watch a full, unedited recording of the speaker. Check that they ask about your audience, know the world they talk about, can work in the right language, and get a reference from an organiser who booked them recently.'),
         ('What should I ask an AI keynote speaker before booking?', 'Ask whether the talk is about people and decisions or about one particular tool, where the figures come from and when they were last updated, how the speaker handles enthusiasts and sceptics in the same room, and whether the examples come from the Gulf.'),
