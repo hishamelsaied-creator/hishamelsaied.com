@@ -582,11 +582,22 @@ def guide_edits(t, f, ar):
     return t
 
 
+def pdf_link(t, f):
+    """Free PDF of the ten Arabic ACC questions (made by exam_pdf.py)."""
+    if f != "exam-prep/acc/ar/sample-questions/index.html":
+        return t
+    t = re.sub(r"<!--pdf-->.*?<!--/pdf-->", "", t, flags=re.S)
+    x = ('<!--pdf--><section class="s soft"><div class="wrap" style="display:block"><h2>خذ الأسئلة معك</h2><p class="ld" style="margin-bottom:22px">الأسئلة العشرة وإجاباتها في ملف PDF، مجاناً ودون تسجيل. يمكنك طباعته أو إرساله إلى زملائك.</p>'
+         '<div class="cta"><a class="btn a" style="flex:0 1 320px" href="/exam-prep/assets/icf-acc-sample-questions-arabic.pdf">نزّل ملف PDF</a></div></div></section><!--/pdf-->')
+    i = t.index("</section>", t.rindex("</article>")) + len("</section>")
+    return t[:i] + x + t[i:]
+
+
 def build_exam_pages(root):
     for f, ar in old_pages():
         p = os.path.join(root, f)
         t = open(p, encoding="utf-8").read()
-        t = guide_edits(t, f, ar)
+        t = pdf_link(guide_edits(t, f, ar), f)
         if f in ("exam-prep/index.html", "exam-prep/ar/index.html"):
             t = hub(t, ar)
         t = t.replace('{"@type": "Person", "name": "Hisham Elsaied", "url": "https://hishamelsaied.com/about/"}', json.dumps(PERSON, ensure_ascii=False))
