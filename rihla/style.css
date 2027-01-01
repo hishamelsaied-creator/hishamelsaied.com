@@ -1,0 +1,25 @@
+:root{--night:#0a1424;--navy:#101f36;--paper:#f5f0e6;--ink:#17202c;--gold:#c9ae82;--red:#98302a;--ok:#1f7a5a}
+*{box-sizing:border-box;min-width:0}body{margin:0;color-scheme:dark;background:var(--night);color:var(--paper);font:18px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+button,textarea,input{font:inherit}button{width:100%;min-height:54px;border:0;border-radius:14px;padding:10px 16px;font-weight:700;background:var(--gold);color:var(--ink);cursor:pointer}
+button.b{background:transparent;color:var(--paper);border:1.5px solid #ffffff55}button:focus-visible{outline:3px solid #fff;outline-offset:2px}button:disabled{opacity:.45}
+h1,.big{font:400 29px/1.27 Lalezar,"IBM Plex Sans Arabic",sans-serif;margin:0;text-wrap:balance}p{margin:0}a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+#app{min-height:100dvh;max-width:520px;margin:auto;display:flex;flex-direction:column;background:var(--navy)}
+#stage{position:relative;height:calc(170px + env(safe-area-inset-top));flex:none;overflow:hidden;background:radial-gradient(ellipse 34% 90% at 50% 62%,#f3dfae88,transparent 75%),linear-gradient(#14284a 72%,#7b5c35 72%)}
+#stage i{position:absolute;top:0;bottom:0;width:15%;background:repeating-linear-gradient(90deg,#7a1f1c 0 10px,#98302a 10px 19px,#601614 19px 28px)}#stage i:first-child{right:0}#stage i:nth-child(2){left:0}
+#stage>svg{position:absolute;left:50%;bottom:34px;width:66px;margin-left:-33px}
+#stage button{position:absolute;top:calc(8px + env(safe-area-inset-top));width:auto;min-height:44px;padding:4px 14px;font-size:15px;background:#0a1424cc;color:var(--paper)}#home{right:8px}#snd{left:8px}
+#aud{position:absolute;inset:auto 0 -8px;display:flex;justify-content:center;gap:5px}#aud b{width:30px;height:36px;flex:none;border-radius:15px 15px 4px 4px;background:#060d18}#aud b.q{background:var(--gold);height:48px;margin-top:-12px}
+.clap #aud b{animation:j .35s ease-in-out 6 alternate}.clap #aud b:nth-child(2n){animation-delay:.12s}.clap #aud b:nth-child(3n){animation-delay:.2s}@keyframes j{to{transform:translateY(-13px)}}
+#box{flex:1;display:flex;flex-direction:column;gap:14px;padding:18px 20px calc(20px + env(safe-area-inset-bottom));animation:f .3s}@keyframes f{from{opacity:0;transform:translateY(14px)}}
+#act{margin-top:auto;display:grid;gap:10px}.tag{align-self:start;font-size:14px;font-weight:700;border-radius:99px;padding:2px 12px;background:#ffffff22}.tag.r{background:var(--ok)}
+.say{background:var(--paper);color:var(--ink);border-radius:18px 18px 18px 4px;padding:14px 16px}.soft{color:#cfd8ea;font-size:16px}
+dl{margin:0;display:grid;gap:10px}dt{font-size:15px;color:var(--gold);font-weight:700}dd{margin:0}dd[dir=ltr]{text-align:left}
+.ck[aria-pressed=true]{background:var(--ok);color:#fff;border-color:var(--ok)}
+.fl{display:grid;gap:8px}.fl h2{font-size:16px;margin:6px 0 0;color:var(--gold)}.st{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:start;background:#ffffff12;color:var(--paper);font-weight:600;min-height:50px}.st.nx{background:var(--gold);color:var(--ink)}.st span{flex:none;font-size:14px;font-weight:700}
+.bar{display:grid;grid-template-columns:84px 1fr 46px;gap:8px;align-items:center;font-weight:700;font-size:16px}.bar u{display:block;height:20px;border-radius:6px;background:var(--gold);text-decoration:none;transition:width .5s}
+.rank{height:10px;border-radius:9px;background:#ffffff22;overflow:hidden}.rank u{display:block;height:100%;background:var(--gold)}
+input[type=range]{width:100%;height:44px;accent-color:var(--gold)}.out{background:#ffffff12;border-radius:14px;padding:12px 14px;font-weight:600}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.two button{font-size:16px;min-height:64px;line-height:1.35;padding:8px}
+#rec{min-height:92px;font-size:20px;background:var(--red);color:#fff}#rec.on{animation:p 1s infinite alternate}@keyframes p{to{box-shadow:0 0 0 12px #98302a66}}audio{width:100%}
+.lv{height:12px;border-radius:9px;background:#ffffff22;overflow:hidden}.lv u{display:block;height:100%;width:0;background:#55c79a}
